@@ -1,3 +1,5 @@
+"""Network and scraping utils"""
+
 import undetected_chromedriver as uc
 import socket
 import math

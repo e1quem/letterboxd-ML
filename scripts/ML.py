@@ -1,3 +1,5 @@
+"""Main learning file : uses 3 catboost models in a Ridge stack to predict users ratings."""
+
 from catboost import CatBoostRegressor, CatBoostClassifier, Pool, CatBoostError
 from sklearn.metrics import mean_absolute_error, r2_score
 from sklearn.model_selection import train_test_split, StratifiedKFold

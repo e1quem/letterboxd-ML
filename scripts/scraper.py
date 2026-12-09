@@ -1,3 +1,8 @@
+"""Scrapes rated movies and the watchlist of a given user.
+
+If the movies that are fetched aren't in the movies.csv database, metadata is added.
+"""
+
 from scripts.utils import force_ipv4, get_driver, parse_number, compute_stats, kill_chrome
 from selenium.webdriver.support import expected_conditions as EC
 from selenium.webdriver.support.ui import WebDriverWait

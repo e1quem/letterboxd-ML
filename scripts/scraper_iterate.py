@@ -1,3 +1,5 @@
+"""Identical to scraper.py, but uses a list of users for iteration instead. Slow process."""
+
 from scripts.utils import force_ipv4, get_driver, parse_number, compute_stats, kill_chrome
 from selenium.webdriver.support import expected_conditions as EC
 from selenium.webdriver.support.ui import WebDriverWait

@@ -1,3 +1,5 @@
+"""Generates figures for a given user"""
+
 from matplotlib.gridspec import GridSpec, GridSpecFromSubplotSpec
 from matplotlib.ticker import FuncFormatter
 from scipy.stats import skew, kurtosis, normaltest

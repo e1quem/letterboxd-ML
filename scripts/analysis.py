@@ -1,3 +1,5 @@
+"""Produces figures from the results of previous scripts"""
+
 from pathlib import Path
 import math
 import matplotlib.pyplot as plt

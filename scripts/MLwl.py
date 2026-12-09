@@ -1,3 +1,5 @@
+"""Trains the model on a user's ratings, then predicts the ratings of the movies in the watchlist of said user"""
+
 from catboost import CatBoostRegressor, CatBoostClassifier, Pool
 from sklearn.metrics import mean_absolute_error, r2_score
 from sklearn.model_selection import train_test_split
