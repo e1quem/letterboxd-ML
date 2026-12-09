@@ -1,4 +1,4 @@
-"""Same as ML.py, for debugging and understanding the process"""
+"""Same as ML_user.py, for debugging and understanding the process"""
 
 from catboost import CatBoostRegressor, CatBoostClassifier, Pool
 from sklearn.metrics import mean_absolute_error, r2_score
@@ -16,6 +16,9 @@ import os
 
 warnings.filterwarnings("ignore")
 
+FIGURE_DIR = Path("out/user_figures")
+FIGURE_DIR.mkdir(parents=True, exist_ok=True)
+
 class CatBoostTqdmCallback: # Visual utils (tqdm loading)
     def __init__(self, iterations):
         self.pbar = tqdm(total=iterations)
@@ -28,8 +31,8 @@ class CatBoostTqdmCallback: # Visual utils (tqdm loading)
 name = input("Pseudo: ")
 
 # Merging data sources
-user_ratings = pd.read_csv(f'out/movies_{name}.csv', sep=None, engine='python')
-metadata = pd.read_csv('out/movies.csv', sep=None, engine='python')
+user_ratings = pd.read_csv(f'out/user_ratings/movies_{name}.csv', sep=None, engine='python')
+metadata = pd.read_csv('out/metadata.csv', sep=None, engine='python')
 df = user_ratings.merge(metadata, on='url', how='left')
 
 # Renaming duplicate columns
@@ -112,7 +115,7 @@ def heatmap_correlation_movies(df, name='user_rating'):
         text.set_fontsize(7)
 
     plt.tight_layout()
-    plt.savefig(f'out/art/{name}_correlation_hm.png', dpi=400, bbox_inches='tight')
+    plt.savefig(FIGURE_DIR / f'{name}_correlation_hm.png', dpi=400, bbox_inches='tight')
     plt.close()
 
     return corr['user_rating'].to_dict()
@@ -447,7 +450,7 @@ for score, feature_name in sorted(zip(feature_importance, X_train.columns), reve
 #fig = plt.figure(figsize=(12, 9))
 #sns.heatmap(_clean.isna().T, cbar=False, yticklabels=True, xticklabels=False, cmap='viridis')
 #plt.title("Missing Features Heatmap")
-#plt.savefig(f'out/art/{name}_missing_features.png', dpi=400, bbox_inches='tight')
+#plt.savefig(FIGURE_DIR / f'{name}_missing_features.png', dpi=400, bbox_inches='tight')
 #plt.close()
 
 def set_stata_like_style():
@@ -503,7 +506,7 @@ def plot_missing_data_heatmap(df: pd.DataFrame, name: str = "dataset") -> Path:
     
     ax.tick_params(axis="y", colors="0.2", labelsize=8)
     
-    output_path = Path(f"out/art/{name}_missing_features.png")
+    output_path = FIGURE_DIR / f"{name}_missing_features.png"
     output_path.parent.mkdir(parents=True, exist_ok=True)
     
     fig.savefig(output_path, dpi=400, bbox_inches="tight")
@@ -522,14 +525,14 @@ explainer = shap.TreeExplainer(model_abs)
 shap_values = explainer.shap_values(pool_train_abs)
 shap.summary_plot(shap_values, X_train, show=False)
 plt.tight_layout()
-plt.savefig(f'out/art/{name}_SHAP_absolute.png', dpi=400, bbox_inches='tight')
+plt.savefig(FIGURE_DIR / f'{name}_SHAP_absolute.png', dpi=400, bbox_inches='tight')
 plt.close()
 
 explainer = shap.TreeExplainer(model_delta)
 shap_values = explainer.shap_values(pool_train_delta)
 shap.summary_plot(shap_values, X_train, show=False)
 plt.tight_layout()
-plt.savefig(f'out/art/{name}_SHAP_delta.png', dpi=400, bbox_inches='tight')
+plt.savefig(FIGURE_DIR / f'{name}_SHAP_delta.png', dpi=400, bbox_inches='tight')
 plt.close()
 
 ## Top 3 features shap dependence plot
@@ -551,7 +554,7 @@ plt.close()
 #        plt.yticks(fontsize=11)
 #        plt.xticks(fontsize=11)
 #        plt.tight_layout()
-#        plt.savefig(f'out/art/{name}_{label}_{feature}_SHAP_dependence.svg')
+#        plt.savefig(FIGURE_DIR / f'{name}_{label}_{feature}_SHAP_dependence.svg')
 
 
 # Observed vs Estimated plot - Version style Stata
@@ -607,7 +610,7 @@ ax.spines['right'].set_visible(False)
 ax.legend(frameon=False, loc='upper left')
 
 plt.tight_layout()
-plt.savefig(f'out/art/{name}_ObservedEstimated.svg')
+plt.savefig(FIGURE_DIR / f'{name}_ObservedEstimated.svg')
 plt.close()
 
 # Second plot - style Stata
@@ -656,5 +659,5 @@ ax2.spines['right'].set_visible(False)
 ax2.legend(frameon=False, loc='upper left')
 
 plt.tight_layout()
-plt.savefig(f'out/art/{name}_ObservedEstimated2.svg')
+plt.savefig(FIGURE_DIR / f'{name}_ObservedEstimated2.svg')
 plt.close()

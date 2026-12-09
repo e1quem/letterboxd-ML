@@ -8,6 +8,7 @@ import seaborn as sns
 import pandas as pd
 import numpy as np
 import os
+from pathlib import Path
 
 
 def set_stata_like_style():
@@ -32,8 +33,10 @@ def set_stata_like_style():
 
 
 name = input("Pseudo: ")
-user_file = f'out/movies_{name}.csv'
-metadata_file = 'out/movies.csv'
+user_file = f'out/user_ratings/movies_{name}.csv'
+metadata_file = 'out/metadata.csv'
+figure_dir = Path("out/user_figures")
+figure_dir.mkdir(parents=True, exist_ok=True)
 
 if not os.path.exists(user_file):
     raise FileNotFoundError(f"File {user_file} not found o_O?")
@@ -126,4 +129,4 @@ ax_br.grid(axis='x', visible=False)
 sns.despine(ax=ax_br)
 
 plt.tight_layout()
-plt.savefig(f'out/art/overview_{name}.svg')
+plt.savefig(figure_dir / f'overview_{name}.svg')

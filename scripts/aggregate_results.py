@@ -8,8 +8,11 @@ import seaborn as sns
 import pandas as pd
 
 
-df_obs = pd.read_csv("out/observations.csv", sep=";")
-df_perf = pd.read_csv("out/performance.csv", sep=";")
+BASE_DIR = Path(__file__).resolve().parent.parent
+OUT_DIR = BASE_DIR / "out"
+
+df_obs = pd.read_csv(OUT_DIR / "predictions.csv", sep=";")
+df_perf = pd.read_csv(OUT_DIR / "performance.csv", sep=";")
 
 
 ## TEXTUAL ANALYSIS
@@ -116,7 +119,7 @@ def build_characteristic_stats(df: pd.DataFrame) -> pd.DataFrame:
 
 ## VISUAL ANALYSIS
 
-FIGURE_DIR = BASE_DIR / "figures"
+FIGURE_DIR = OUT_DIR / "figures"
 FIGURE_DIR.mkdir(parents=True, exist_ok=True)
 
 

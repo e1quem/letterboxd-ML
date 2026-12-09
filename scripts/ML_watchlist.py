@@ -23,9 +23,23 @@ class CatBoostTqdmCallback:
 
 # File loading
 name = input("Pseudo: ")
-df = pd.read_csv(f'out/enriched_movies_' + name +'.csv', sep=None, engine='python')
-df_wl = pd.read_csv(f'out/enriched_watchlist_' + name +'.csv', sep=None, engine='python')
+metadata = pd.read_csv('out/metadata.csv', sep=None, engine='python')
+
+df = pd.read_csv(f'out/user_ratings/movies_{name}.csv', sep=None, engine='python')
+df = df.merge(metadata, on='url', how='left')
+df.rename(columns={
+    'user_rating_x': 'user_rating',
+    'user_like_x': 'user_like',
+    'year_x': 'year_user',
+    'year_y': 'year',
+}, inplace=True)
+df = df.drop(columns=['title_x', 'title_y', 'year_user', 'url'], errors='ignore')
+
+df_wl = pd.read_csv(f'out/watchlists/{name}.csv', sep=None, engine='python')
+df_wl = df_wl.merge(metadata, on='url', how='left')
+df_wl.rename(columns={'title_x': 'title', 'year_x': 'year_user', 'year_y': 'year'}, inplace=True)
 wl_info = df_wl[['title', 'url']].copy()
+df_wl = df_wl.drop(columns=['title_y', 'year_user'], errors='ignore')
 
 # FEATURES ENGINEERING
 # Niche, log, controversy, age

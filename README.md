@@ -16,7 +16,7 @@ Using web-scraping techniques on Letterboxd, we build a database of 32,803 movie
 
 ## I. Web-scraping
 
-```scraper_iterate.py``` uses Selenium and Undetected ChromeDriver to bypass Cloudflare detection to scrape names, URLs, and respective ratings of all rated movies of a given user. When loading these URLs in an automated Chrome browser, we collect all relevant metadata available on Letterboxd pages:
+```scrape_ratings.py``` uses Selenium and Undetected ChromeDriver to bypass Cloudflare detection to scrape names, URLs, and respective ratings of all rated movies of a given user. When loading these URLs in an automated Chrome browser, we collect all relevant metadata available on Letterboxd pages:
 - **Film attributes**: ```title```, ```year```, ```duration_mins```, ```genre```, ```actors```, ```directors```, ```writer```, ```producers```, ```studios```, ```country```, ```primary_language```
 - **Platform metrics**: ```views```, ```likes```, ```fans```, ```avg_rating```, ```total_ratings```, ```rating_count``` (per rating level)
 
@@ -24,9 +24,9 @@ We also compute personalized metrics, such as ```rating_std_dev```, ```rating_ra
 
 We only fetch the first five actors and the main writer: having too many doesn't improve model performance.
 
-With one active browser, metadata scraping is time-consuming (~1.3 sec/movie) since efficiency is limited by Cloudflare's rate limiting. While we could use TMDB's API to instantly fetch movie metadata, Letterboxd scraping is mandatory to obtain platform wide metrics (ratings and likes given by all users). To avoid scraping the same movie twice and to lighten our data, we create individual rating files per user and use mapping to link them to movie metadata stored in ```out/movies.csv```. Hence the more users are added to the database, the fewer new movies need to be scraped. 
+With one active browser, metadata scraping is time-consuming (~1.3 sec/movie) since efficiency is limited by Cloudflare's rate limiting. While we could use TMDB's API to instantly fetch movie metadata, Letterboxd scraping is mandatory to obtain platform wide metrics (ratings and likes given by all users). To avoid scraping the same movie twice and to lighten our data, we create individual rating files per user and use mapping to link them to movie metadata stored in ```out/metadata.csv```. Hence the more users are added to the database, the fewer new movies need to be scraped.
 
-Our sample focuses on the [50 most popular Letterboxd users](https://letterboxd.com/members/popular/): official or amateur cinema critics, writers, podcasters, influencers. Popularity is defined by the platform as the total amount of likes obtained by a user on their film reviews. Our sample has a combined count of 2,626,328 followers and 128,857 rated movies. Most of these movies overlap: our ```movies.csv``` contains 32,803 individual entries **[Figure 1]**.
+Our sample focuses on the [50 most popular Letterboxd users](https://letterboxd.com/members/popular/): official or amateur cinema critics, writers, podcasters, influencers. Popularity is defined by the platform as the total amount of likes obtained by a user on their film reviews. Our sample has a combined count of 2,626,328 followers and 128,857 rated movies. Most of these movies overlap: our ```metadata.csv``` contains 32,803 individual entries **[Figure 1]**.
 
 **Figure 1: Sample characteristics**
 ```
@@ -40,7 +40,7 @@ Followers               2,626,328   52526.560   29635.000   54900.525       2,85
 
 ## II. Machine Learning Models
 
-In ```ML.py```, we first engineer custom features:
+In ```ML_user.py```, we first engineer custom features:
 - rating skewness
 - user average rating per genre, director, writer and actor
 - a binary "niche" factor for movies with less than 500 reviews
@@ -53,7 +53,7 @@ We use an 80/20 split for training and testing samples stratified on ```user_lik
 2. **Delta model** defines the difference between the user rating and the average rating (e.g. +1.679)
 3. **Binary Like model** predicts the probability of a movie being liked by the user (e.g. 0.879)
 
-We use CatBoost instead of XGBoost for its improved performance on small, mixed-type tabular data such as movie metadata. We use the following model parameters: 2000 iterations, 0.005 learning rate, 6 depth, and MAE loss for the delta and absolute models (the heavy penalty of RMSE on outliers pushed towards mean-reverting behavior), with custom weights. We tried adaptive equally weighted and exponentially weighted versions, but a hard-coded strict weighting on extreme values performs better for the delta and absolute models. For the like model, we use adaptive weighting depending on the rated-movies-to-liked-movies ratio. After iteration on all 50 users, the summary per user is exported to ```out/performance.csv``` and each rating forecast is exported to ```out/observations.csv```.
+We use CatBoost instead of XGBoost for its improved performance on small, mixed-type tabular data such as movie metadata. We use the following model parameters: 2000 iterations, 0.005 learning rate, 6 depth, and MAE loss for the delta and absolute models (the heavy penalty of RMSE on outliers pushed towards mean-reverting behavior), with custom weights. We tried adaptive equally weighted and exponentially weighted versions, but a hard-coded strict weighting on extreme values performs better for the delta and absolute models. For the like model, we use adaptive weighting depending on the rated-movies-to-liked-movies ratio. After iteration on all 50 users, the summary per user is exported to ```out/performance.csv``` and each rating forecast is exported to ```out/predictions.csv```.
 
 ## III. Overall results
 
@@ -135,19 +135,19 @@ With 3,976 hours of watchtime, the number one most popular Letterboxd user is a 
 
 **Figure 10: Karsten's rated movies overview**
 <p align="center">
-  <img src=out/art/overview_kurstboy.svg width="800">
+  <img src=out/user_figures/overview_kurstboy.svg width="800">
 </p>
 
 **Figure 11: Karsten's numerical features correlation**
 <p align="center">
-  <img src=out/art/kurstboy_correlation_hm.png width="600">
+  <img src=out/user_figures/kurstboy_correlation_hm.png width="600">
 </p>
 
 **Figure 12** displays missing data in our dataset. We notice that no crucial data, such as `avg_rating`, is missing. In fact, Letterboxd does not compute this metric for low-activity movies: we had to manually calculate the weighted average for these films with fewer ratings to obtain an exploitable dataset. Data cleaning is, as always, a crucial step; this graph allows us to spot missing features that need to be manually obtained.
 
 **Figure 12: Karsten's missing features heatmap**
 <p align="center">
-  <img src=out/art/kurstboy_missing_features.png width="600">
+  <img src=out/user_figures/kurstboy_missing_features.png width="600">
 </p>
 
 After fitting our models, these are the results of the stack **[Figure 13]**: a 0.5911 out-of-sample R-squared with a 0.4851 mean error. Taking into account the granularity of the ratings, 33.48% of 448 out-of-sample ratings fall into the expected range: an acceptable result for a model trained on human sentiment-driven data. The *Relative model* has an average 0.7539 weight in the stack: Karsten's ratings can be defined as some sort of $f(Global Public Ratings)$ function.
@@ -177,8 +177,8 @@ Here are the SHAP values graphs of the *Absolute* and *Delta* models **[Figure 1
 
 **Figure 14: SHAP values for absolute and delta models on Karsten's rated movies**
 <p align="center">
-  <img src=out/art/kurstboy_SHAP_absolute.png width="350">
-  <img src=out/art/kurstboy_SHAP_delta.png width="350">
+  <img src=out/user_figures/kurstboy_SHAP_absolute.png width="350">
+  <img src=out/user_figures/kurstboy_SHAP_delta.png width="350">
 </p>
 
 
@@ -217,12 +217,12 @@ The Father                     -0.018         Set It Up                      +1.
 
 **Figure 17: Estimated vs observed ratings**
 <p align="center">
-  <img src=out/art/kurstboy_ObservedEstimated.svg width="600">
+  <img src=out/user_figures/kurstboy_ObservedEstimated.svg width="600">
 </p>
 
 **Figure 18: Observed vs estimated ratings**
 <p align="center">
-  <img src=out/art/kurstboy_ObservedEstimated2.svg width="600">
+  <img src=out/user_figures/kurstboy_ObservedEstimated2.svg width="600">
 </p>
 
 Finally, the crucial answer. Out of the 527 movies listed in Karsten's watchlist, he can pick between *No Half Measures* (2013), *Come and See* (1985), *A Brighter Summer Day* (1991), *The Cranes Are Flying* (1957), *Nobody Knows* (2004), *The Ascent* (1977), *Fanny and Alexander* (1982), *As I Was Moving Ahead* (2000), *Sansho the Bailiff* (1954) or *The Tatami Galaxy* (2010) if he wants to ensure an agreeable evening. On the other hand, he should imperatively remove *Crocodile Dundee in Los Angeles* (2001), *Dolittle* (2020), *The Birth of a Nation* (1915), *Ed* (1996), *Space Chimps* (2008), *Nature in the Wrong* (1933), *Bum Voyage* (1934), *Sealskins* (1932), *Quiver* (2018) and *Monkey in the Middle* (2014) from his watchlist - these were probably misclicks according to what he usually likes to watch **[Figure 19]**. However, he should watch them if his goal is to improve the performance of our algorithm: his ratings on these movies will further help our models to understand what features makes a good (bad) movie according to this user.

@@ -1,7 +1,5 @@
-"""Scrapes rated movies and the watchlist of a given user.
-
-If the movies that are fetched aren't in the movies.csv database, metadata is added.
-"""
+"""Identical to scrape_user.py, but uses a list of users for iteration instead. Slow process.
+It doesn't scrape metadata, only ratings."""
 
 from scripts.utils import force_ipv4, get_driver, parse_number, compute_stats, kill_chrome
 from selenium.webdriver.support import expected_conditions as EC
@@ -68,59 +66,7 @@ def scrape_letterboxd_user(driver, pseudo):
 
         next_btn = soup.select_one(".paginate-nextprev a.next")
         current_url = base_url + next_btn.get("href") if next_btn else None
-        #time.sleep(random.uniform(0.1, 0.5))
-
-    return films_urls
-
-def scrape_user_wl(driver, pseudo):
-    base_url = "https://letterboxd.com"
-    current_url = f"{base_url}/{pseudo}/watchlist/"
-    films_urls = []
-
-    while current_url:
-        driver.get(current_url)
-        try:
-
-            WebDriverWait(driver, 5).until(
-                EC.any_of(
-                    EC.presence_of_element_located((By.CSS_SELECTOR, "li.griditem")),
-                    EC.presence_of_element_located((By.XPATH, "//*[contains(text(), 'classified')]")) # For private watchlists
-                )
-            )
-
-            if "classified" in driver.page_source.lower():
-                return None
-
-        except TimeoutException:
-            return []
-        
-        soup = BeautifulSoup(driver.page_source, "html.parser")
-        items = soup.select("li.griditem")
-        
-        for item in items:
-            component = item.select_one(".react-component")
-            if not component: continue
-
-            frame = item.select_one("a.frame")
-            title, year = "", ""
-
-            if frame:
-                raw = frame.get("data-original-title") or frame.get_text(strip=True)
-                if raw and "(" in raw and ")" in raw:
-                    title = raw.rsplit("(", 1)[0].strip()
-                    year = raw.rsplit("(", 1)[1].replace(")", "").strip()
-                else:
-                    title = raw
-            
-            films_urls.append({
-                'title': title,
-                'year': year,   
-                'url': base_url + component.get("data-item-link", "")
-            })
-
-        next_btn = soup.select_one(".paginate-nextprev a.next")
-        current_url = base_url + next_btn.get("href") if next_btn else None
-        #time.sleep(random.uniform(0.1, 0.5))
+        time.sleep(random.uniform(0.1, 0.5))
 
     return films_urls
 
@@ -271,7 +217,6 @@ def validate_and_retry(driver, df, max_retries=3):
         
         retry_df = pd.DataFrame(retry_results)
         
-        # Mettre à jour les valeurs correctement
         for idx, row in retry_df.iterrows():
             mask = df['url'] == row['url']
             if mask.any():
@@ -281,70 +226,70 @@ def validate_and_retry(driver, df, max_retries=3):
     
     return df
 
-
 if __name__ == "__main__":
     kill_chrome()
-    username = input("Letterboxd pseudo: ")
+    pseudos_input = input("Letterboxd pseudo(s) (if it's a list, they must be separated by commas): ")
+    usernames = [u.strip() for u in pseudos_input.split(",") if u.strip()]
+    
     driver = get_driver()
 
-    # User scraping
     try:
-        movies = scrape_letterboxd_user(driver, username)
-        df_rated = pd.DataFrame(movies)
-        df_rated.to_csv(f"out/movies_{username}.csv", index=False)
+        for username in usernames:
+            print(f"\n{username}")
+            try:
+                movies = scrape_letterboxd_user(driver, username)
+                
+                if not movies:
+                    print(f"No movies o_O?")
+                    continue
+                    
+                df_rated = pd.DataFrame(movies)
+                df_rated.to_csv(f"out/user_ratings/movies_{username}.csv", index=False)
 
-        wl = scrape_user_wl(driver, username)
-        df_watchlist = pd.DataFrame(wl)
-        df_watchlist.to_csv(f"out/watchlist_{username}.csv", index=False)
+                print(f"{len(df_rated)} rated movies exported to out/user_ratings/movies_{username}.csv")
 
-        print(f"{len(df_rated)} rated movies exported to out/movies_{username}.csv \n{len(df_watchlist)} watchlist movies exported to out/watchlist_{username}.csv")
-
-        # debug to Focus on the data scraping
-        #df_rated = pd.read_csv(f'out/movies_{username}.csv', sep=None, engine='python')
-        #df_watchlist = pd.read_csv(f'out/watchlist_{username}.csv', sep=None, engine='python')
-
-        df = pd.concat([df_rated, df_watchlist], ignore_index=True)
-        df = df.drop_duplicates(subset=['url'], keep='first')
-        
-        # DB and metadata scraping
-        db_path = "out/movies.csv"
-        if Path(db_path).exists():
-            movie_db = pd.read_csv(db_path, sep=None, engine='python')
-            existing_urls = set(movie_db['url'].dropna().values)
-        else:
-            movie_db = pd.DataFrame()
-            existing_urls = set()
-        
-        movies_to_scrape = []
-        already_in_base = 0
-        
-        for idx, row in df.iterrows():
-            if row['url'] not in existing_urls:
-                movies_to_scrape.append(row.to_dict())
-            else:
-                already_in_base += 1
-        
-        print(f"{len(df)} total movies ({already_in_base} in DB, {len(movies_to_scrape)} to scrape)")
-        
-        if not movies_to_scrape:
-            print("No new movies to scrape")
-        else:
-            enriched_results = []
-            for movie_data in tqdm(movies_to_scrape, total=len(movies_to_scrape)):
-                enriched_results.append(extract_movie_details(driver, movie_data))
-            
-            new_df = pd.DataFrame(enriched_results)
-            new_df = validate_and_retry(driver, new_df)
-            if movie_db.empty:
-                updated_db = new_df
-            else:
-                updated_db = pd.concat([movie_db, new_df], ignore_index=True)
-                updated_db = updated_db.drop_duplicates(subset=['url'], keep='last')
-            
-            updated_db.to_csv(db_path, index=False)
-            print(f"Updated DB: {len(updated_db)} movies")
-    except Exception as e:
-        print(f"Error: {e}")
+                df = df_rated.drop_duplicates(subset=['url'], keep='first')
+                
+                db_path = "out/metadata.csv"
+                if Path(db_path).exists():
+                    movie_db = pd.read_csv(db_path, sep=None, engine='python')
+                    existing_urls = set(movie_db['url'].dropna().values)
+                else:
+                    movie_db = pd.DataFrame()
+                    existing_urls = set()
+                
+                movies_to_scrape = []
+                already_in_base = 0
+                
+                for idx, row in df.iterrows():
+                    if row['url'] not in existing_urls:
+                        movies_to_scrape.append(row.to_dict())
+                    else:
+                        already_in_base += 1
+                
+                print(f"{len(df)} total movies ({already_in_base} in DB, {len(movies_to_scrape)} to scrape)")
+                
+                if not movies_to_scrape:
+                    print("No new movies to scrape")
+                else:
+                    enriched_results = []
+                    for movie_data in tqdm(movies_to_scrape, total=len(movies_to_scrape)):
+                        enriched_results.append(extract_movie_details(driver, movie_data))
+                    
+                    new_df = pd.DataFrame(enriched_results)
+                    new_df = validate_and_retry(driver, new_df)
+                    
+                    if movie_db.empty:
+                        updated_db = new_df
+                    else:
+                        updated_db = pd.concat([movie_db, new_df], ignore_index=True)
+                        updated_db = updated_db.drop_duplicates(subset=['url'], keep='last')
+                    
+                    updated_db.to_csv(db_path, index=False)
+                    print(f"Updated DB: {len(updated_db)} movies")
+                    
+            except Exception as e:
+                print(f"Error on {username}: {e}")
 
     finally:
         driver.quit()
