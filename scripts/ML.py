@@ -89,7 +89,7 @@ pseudos_input = input("Letterboxd pseudos list (separated by commas): ")
 usernames = [u.strip() for u in pseudos_input.split(",") if u.strip()]
 
 for name in usernames:
-    print(f"\n  {name}...")
+    print(f"\n  {name}...\n")
     user_file = f'out/movies_{name}.csv'
 
     if not os.path.exists(user_file):
