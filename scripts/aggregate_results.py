@@ -347,7 +347,7 @@ def plot_observations_hit_rates(df: pd.DataFrame) -> Path:
     ax.set_title("Hit rate by sample size", loc="left", pad=10, weight="bold")
     ax.legend(loc="upper right")
 
-    output_path = FIGURE_DIR / "hit_rates_by_sample_size.svg"
+    output_path = FIGURE_DIR / "hit_rates.svg"
     fig.savefig(output_path)
     plt.close(fig)
     return output_path
@@ -530,7 +530,7 @@ def plot_parity_observed_predicted(df: pd.DataFrame) -> Path:
     ax.set_title("Parity plot: observed vs predicted ratings", loc="left", pad=10, weight="bold")
     ax.legend(loc="upper left")
 
-    output_path = FIGURE_DIR / "observations_parity_plot.svg"
+    output_path = FIGURE_DIR / "parity_plot.svg"
     fig.savefig(output_path)
     plt.close(fig)
     return output_path
@@ -568,7 +568,7 @@ def plot_residuals_observed(df: pd.DataFrame) -> Path:
     ax.set_title("Residuals by observed rating", loc="left", pad=10, weight="bold")
     ax.legend(loc="upper left")
 
-    output_path = FIGURE_DIR / "observations_residuals_by_observed.svg"
+    output_path = FIGURE_DIR / "metrics.svg"
     fig.savefig(output_path)
     plt.close(fig)
     return output_path
@@ -603,7 +603,7 @@ def plot_residual_distribution(df: pd.DataFrame) -> Path:
     ax.set_title("Residual distribution", loc="left", pad=10, weight="bold")
     ax.legend(loc="upper right")
 
-    output_path = FIGURE_DIR / "observations_residual_distribution.svg"
+    output_path = FIGURE_DIR / "residuals.svg"
     fig.savefig(output_path)
     plt.close(fig)
     return output_path
@@ -637,7 +637,7 @@ def plot_observed_predicted_histogram(df: pd.DataFrame) -> Path:
     ax.spines["right"].set_visible(False)
     ax.set_title("Observed rating distribution", loc="left", pad=10, weight="bold")
 
-    output_path = FIGURE_DIR / "observations_observed_predicted_histogram.svg"
+    output_path = FIGURE_DIR / "rating_count.svg"
     fig.savefig(output_path)
     plt.close(fig)
     return output_path

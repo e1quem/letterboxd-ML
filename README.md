@@ -1,36 +1,34 @@
 <!-- ![Python](https://img.shields.io/badge/python-3.10+-blue.svg)-->
 <!-- ![CatBoost](https://img.shields.io/badge/ML-CatBoost-yellow.svg)-->
 
-# Letterboxd Machine Learning (LML)
+# Predictable ratings ?
 
 ## Abstract
-Using web-scraping techniques on Letterboxd, we build a database of 32,803 movies metadata and extract ratings of the platform's 50 most popular members. We forecast absolute and relative ratings as well as like probability using Ridge stacking on CatBoost models based on various features: user metrics, movie metadata and platform-level signals. Our model achieves a 0.47 R², a 0.56 points mean error and a 30% hit rate across 128,857 observations. Accuracy improves to 55% and 84% within ±0.5 and ±1.0 stars respectively. Results suggest that prediction quality depends less on sample size than on user rating style, with more structured rating distributions and lower excess kurtosis associated with better performance. Measurable variables and social reception of movies can be used to estimate user tastes, but limitations of this model underline that outcome remains affected by unobserved variables such as individual sentiment.
+Can movie tastes of people be understood, modeled and forecasted by a cold-hearted machine ? We rely on Letterboxd data — a platform where users log and rate all the movies they've watched — and machine learning methods to answer this question. Using web-scraping techniques, we build a database of 32,803 movies metadata and extract ratings of the platform's 50 most popular members. We forecast absolute and relative ratings as well as like probability using Ridge stacking on CatBoost models based on various features: user metrics, movie metadata and platform-level signals. Our model achieves a 0.47 R², a 0.56 points mean error and a 30% hit rate across 128,857 observations. Accuracy improves to 55% and 84% within ±0.5 and ±1.0 stars respectively. Results suggest that prediction quality depends less on sample size than on user rating style, with more structured rating distributions and lower excess kurtosis associated with better performance. Measurable variables and social reception of movies can be used to estimate user tastes, but limitations of this model underline that outcome remains affected by unobserved variables such as individual sentiment.
 
 <!-- Your Letterboxd watchlist is too long? No idea of which movie to pick for tonight? Don't worry, use this machine learning algorithm to artificially replicate your cinematographic taste in order to choose the perfect statistical match! No passion, only numbers. -->
 
 ## Introduction
 
-[Letterboxd](https://letterboxd.com) is an online social network for movie enthusiasts. Users can keep track of movies they've seen and rate them on a 0.5 to 5-star scale with the option to "like" a movie: a binary independent variable. <!--When a user adds any movie to its top-four all-time favorites, he becomes a "fan" of said movie. Finally, users can save movies they want to see in their "watchlist". --> All of this data is transparent: rating distribution and user reviews are accessible to anyone online.
+[Letterboxd](https://letterboxd.com) is an online social network for movie enthusiasts. Users keep track of movies they've seen and rate them on a 0.5 to 5-star scale, with the option to "like" a movie: a binary independent variable. <!--When a user adds any movie to its top-four all-time favorites, he becomes a "fan" of said movie. Finally, users can save movies they want to see in their "watchlist". --> Rating distributions and user reviews are accessible to anyone online.
 
 <!-- **Disclaimer**: Rated movies have a lot of varied features. On a small sample, this algorithm will struggle to learn anything different than the mean rating. To ensure good performance and algorithmic confidence for high and low ratings, a profile with consistent ratings of 1000+ movies is recommended. In this example, we obtain high performances using [Karsten's Letterboxd profile](https://letterboxd.com/Kurstboy/) (2225 rated movies). -->
 
 ## I. Web-scraping
 
-```scrape_ratings.py``` uses Selenium and Undetected ChromeDriver to bypass Cloudflare detection to scrape names, URLs, and respective ratings of all rated movies of a given user. When loading these URLs in an automated Chrome browser, we collect all relevant metadata available on Letterboxd pages:
+We extract users history and movies metadata from Letterboxd using web-scraping. ```scrape_ratings.py``` uses Selenium and Undetected ChromeDriver to bypass Cloudflare detection. Starting from a given user, it scrapes the name, URL and rating of every movie this member has assigned a note to. Those ratings are saved in a user specific file.
+
+ We then extract relevant metadata of those movies by loading fetched URLs in an automated Chrome browser, including:
 - **Film attributes**: ```title```, ```year```, ```duration_mins```, ```genre```, ```actors```, ```directors```, ```writer```, ```producers```, ```studios```, ```country```, ```primary_language```
 - **Platform metrics**: ```views```, ```likes```, ```fans```, ```avg_rating```, ```total_ratings```, ```rating_count``` (per rating level)
 
-We also compute personalized metrics, such as ```rating_std_dev```, ```rating_ratio``` (ratings to view ratio) and ```like_view_ratio``` (like-to-view ratio).
+We only fetch the first five actors and the main writer of the film. We also compute metrics, such as ```rating_std_dev```, ```rating_ratio``` (ratings to view ratio) and ```like_view_ratio``` (like-to-view ratio). This process is time-consuming (~1.3 sec/movie) to stay within Cloudflare restrictions. We do note use use TMDB's API since Letterboxd scraping is mandatory to obtain platform-specific metrics. When a movie's metadata has been extracted once, we store it in ```out/metadata.csv``` in order to avoid scraping it twice: the more users are added to the database, the fewer new movies need to be scraped as their histories often overlap.
 
-We only fetch the first five actors and the main writer: having too many doesn't improve model performance.
-
-With one active browser, metadata scraping is time-consuming (~1.3 sec/movie) since efficiency is limited by Cloudflare's rate limiting. While we could use TMDB's API to instantly fetch movie metadata, Letterboxd scraping is mandatory to obtain platform wide metrics (ratings and likes given by all users). To avoid scraping the same movie twice and to lighten our data, we create individual rating files per user and use mapping to link them to movie metadata stored in ```out/metadata.csv```. Hence the more users are added to the database, the fewer new movies need to be scraped.
-
-Our sample focuses on the [50 most popular Letterboxd users](https://letterboxd.com/members/popular/): official or amateur cinema critics, writers, podcasters, influencers. Popularity is defined by the platform as the total amount of likes obtained by a user on their film reviews. Our sample has a combined count of 2,626,328 followers and 128,857 rated movies. Most of these movies overlap: our ```metadata.csv``` contains 32,803 individual entries **[Figure 1]**.
+Our sample focuses on the [50 most popular Letterboxd users](https://letterboxd.com/members/popular/) (cinema critics, writers, podcasters and influencers) whose popularity is defined by the platform as the total amount of likes obtained by a user on their film reviews. Our combined sample tallies 2,626,328 followers and 128,857 rated movies, of which many overlap: there are 32,803 individual entries **[Figure 1]**.
 
 **Figure 1: Sample characteristics**
 ```
-N=50 users, 127535 observations
+N=50, 127535 observations
 
                             Total        Mean      Median         Std         Min         Max
 Rated movies              128,857    2577.140    2094.000    1850.418         313      10,168
@@ -38,22 +36,16 @@ Observations (5-fold)     127,535    2550.700    2087.500    1820.317         31
 Followers               2,626,328   52526.560   29635.000   54900.525       2,854     245,138
 ```
 
-## II. Machine Learning Models
+## II. Machine Learning
 
-In ```ML_user.py```, we first engineer custom features:
-- rating skewness
-- user average rating per genre, director, writer and actor
-- a binary "niche" factor for movies with less than 500 reviews
-- a controversy indicator ($RatingSD \times TotalRatings$).
-
-For user averages, we use a leave-one-out mechanism to avoid data leakage. For large scale features (views, likes, fans, ratings), we use log-scaling. For hierarchical textual values, such as `director_1`, `director_2` and `director_3`, we discard ranking by turning them into "bag of words", giving more flexibility to the model. Custom features, such as $Director + Writer$ or $Genre + Country$ combos, are too scarce and not optimal for our sample scale. We discarded low-performing features (themes, technical crew, alternative titles, release data). We do not use sentiment analysis of top-reviews, neither do we use keyword analysis of movie synopsis.
+We begin by engineer custom features in our main pipeline ```ML_user.py```, including rating skewness, user average rating per genre, director, writer and actor, a binary "niche" factor for movies with less than 500 review, and a controversy indicator ($RatingSD \times TotalRatings$). Those features are computed after data is split, and user averages rely on a leave-one-out mechanism to avoid data leakage. We use log-scaling for large scale features (views, likes, fans, ratings), we use log-scaling. For hierarchical textual values, such as `director_1`, `director_2` and `director_3`, we discard ranking by turning them into "bag of words", giving more flexibility to the model. Custom features, such as $Director + Writer$ or $Genre + Country$ combos, are too scarce and not optimal for our sample scale. We discarded low-performing features (themes, technical crew, alternative titles, release data). We do not use sentiment analysis of top-reviews, neither do we use keyword analysis of movie synopsis.
 
 We use an 80/20 split for training and testing samples stratified on ```user_like```, combined with a 5-fold cross-validation per user. We use Ridge stacking to combine the outputs of three ML models trained on different targets: stacking can, and does, outperform the prediction performance of each individual model.
 1. **Absolute model** seeks the precise user rating (e.g. 3.562)
 2. **Delta model** defines the difference between the user rating and the average rating (e.g. +1.679)
 3. **Binary Like model** predicts the probability of a movie being liked by the user (e.g. 0.879)
 
-We use CatBoost instead of XGBoost for its improved performance on small, mixed-type tabular data such as movie metadata. We use the following model parameters: 2000 iterations, 0.005 learning rate, 6 depth, and MAE loss for the delta and absolute models (the heavy penalty of RMSE on outliers pushed towards mean-reverting behavior), with custom weights. We tried adaptive equally weighted and exponentially weighted versions, but a hard-coded strict weighting on extreme values performs better for the delta and absolute models. For the like model, we use adaptive weighting depending on the rated-movies-to-liked-movies ratio. After iteration on all 50 users, the summary per user is exported to ```out/performance.csv``` and each rating forecast is exported to ```out/predictions.csv```.
+We use CatBoost for its improved performance on small, mixed-type tabular data such as movie metadata. We use the following model parameters: 2000 iterations, 0.005 learning rate, 6 depth, and MAE loss for the delta and absolute models (the heavy penalty of RMSE on outliers pushed towards mean-reverting behavior), with custom weights. We tried adaptive equally weighted and exponentially weighted versions, but a hard-coded strict weighting on extreme values performs better for the delta and absolute models. For the like model, we use adaptive weighting depending on the rated-movies-to-liked-movies ratio. After iteration on all 50 users, the summary per user is exported to ```out/performance.csv``` and each rating forecast is exported to ```out/predictions.csv```.
 
 ## III. Overall results
 
@@ -92,7 +84,7 @@ In **Figure 4**, we observe that neither performance nor hit rate increases with
 **Figure 4: R², mean error and hit rate by sample size**
 <p align="center">
   <img src=out/figures/performance_sample_size.svg width="350">
-  <img src=out/figures/hit_rates_by_sample_size.svg width="350">
+  <img src=out/figures/hit_rates.svg width="350">
 </p>
 
 To test this hypothesis, we compare user rating-distribution metrics, such as skewness, kurtosis, extreme frequency $(len(0.5)+len(5.0))/len(ratings)$, and entropy **[Figure 5]**. We notice that negative excess kurtosis and high entropy are correlated with higher R². However, the relative frequency of extreme ratings and the skewness of ratings do not play a significant role in improving the model's performance.
@@ -106,20 +98,20 @@ With a violin parity plot **[Figure 6]**, we notice the positive trend in predic
 
 **Figure 6: Violin parity plot**
 <p align="center">
-  <img src=out/figures/observations_parity_plot.svg width="600">
+  <img src=out/figures/parity_plot.svg width="600">
 </p>
 
 **Figure 7: Sample observed rating distribution**
 <p align="center">
-  <img src=out/figures/observations_observed_predicted_histogram.svg width="600">
+  <img src=out/figures/rating_count.svg width="600">
 </p>
 
 **Figure 8** further emphasizes this mean-reverting behavior of our model with a residual analysis that reflects our previous finding. Overall, the residual distribution is slightly negatively skewed.
 
 **Figure 8: Residuals analysis**
 <p align="center">
-  <img src=out/figures/observations_residuals_by_observed.svg width="350">
-  <img src=out/figures/observations_residual_distribution.svg width="350">
+  <img src=out/figures/metrics.svg width="350">
+  <img src=out/figures/residuals.svg width="350">
 </p>
 
 To assess the accuracy of our like model, which outputs a like likelihood between 0 and 1, we compute the F1 score of the model per user, with like thresholds varying from 0.99 to 0.90 **[Figure 9]**. Overall, our model obtains low F1 scores except for rare outliers, with a noticeable trend towards improvement as the like threshold is lowered.
