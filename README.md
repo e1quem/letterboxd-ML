@@ -1,10 +1,13 @@
 <!-- ![Python](https://img.shields.io/badge/python-3.10+-blue.svg)-->
 <!-- ![CatBoost](https://img.shields.io/badge/ML-CatBoost-yellow.svg)-->
 
-# Predictable ratings ?
+# Predictable taste ?
 
 ## Abstract
-Can movie tastes of people be understood, modeled and forecasted by a cold-hearted machine ? We rely on Letterboxd data — a platform where users log and rate all the movies they've watched — and machine learning methods to answer this question. Using web-scraping techniques, we build a database of 32,803 movies metadata and extract ratings of the platform's 50 most popular members. We forecast absolute and relative ratings as well as like probability using Ridge stacking on CatBoost models based on various features: user metrics, movie metadata and platform-level signals. Our model achieves a 0.47 R², a 0.56 points mean error and a 30% hit rate across 128,857 observations. Accuracy improves to 55% and 84% within ±0.5 and ±1.0 stars respectively. Results suggest that prediction quality depends less on sample size than on user rating style, with more structured rating distributions and lower excess kurtosis associated with better performance. Measurable variables and social reception of movies can be used to estimate user tastes, but limitations of this model underline that outcome remains affected by unobserved variables such as individual sentiment.
+Can someone's movie taste be understood, modeled and forecasted by a cold-hearted machine ? We apply machine learning methods to Letterboxd data to answer this question. Using web-scraping techniques on this platform where users log and rate every movie they've watched, we fetch the ratings of fifty users and compile a set of xx,xxx movies metadata. 
+
+
+. We forecast absolute and relative ratings as well as like probability using Ridge stacking on CatBoost models based on various features: user metrics, movie metadata and platform-level signals. Our model achieves a 0.47 R², a 0.56 points mean error and a 30% hit rate across 128,857 observations. Accuracy improves to 55% and 84% within ±0.5 and ±1.0 stars respectively. Results suggest that prediction quality depends less on sample size than on user rating style, with more structured rating distributions and lower excess kurtosis associated with better performance. Measurable variables and social reception of movies can be used to estimate user tastes, but limitations of this model underline that outcome remains affected by unobserved variables such as individual sentiment.
 
 <!-- Your Letterboxd watchlist is too long? No idea of which movie to pick for tonight? Don't worry, use this machine learning algorithm to artificially replicate your cinematographic taste in order to choose the perfect statistical match! No passion, only numbers. -->
 
@@ -16,15 +19,13 @@ Can movie tastes of people be understood, modeled and forecasted by a cold-heart
 
 ## I. Web-scraping
 
-We extract users history and movies metadata from Letterboxd using web-scraping. ```scrape_ratings.py``` uses Selenium and Undetected ChromeDriver to bypass Cloudflare detection. Starting from a given user, it scrapes the name, URL and rating of every movie this member has assigned a note to. Those ratings are saved in a user specific file.
-
- We then extract relevant metadata of those movies by loading fetched URLs in an automated Chrome browser, including:
+We extract users history and movie metadata from Letterboxd trough web-scraping, relying on Selenium and Undetected ChromeDriver to bypass Cloudflare detection. We save in a user-specific file the name, URL and rating of each and every movie this user has assigned a note to. We then extract relevant metadata of those movies by loading fetched URLs in an automated Chrome browser, including:
 - **Film attributes**: ```title```, ```year```, ```duration_mins```, ```genre```, ```actors```, ```directors```, ```writer```, ```producers```, ```studios```, ```country```, ```primary_language```
 - **Platform metrics**: ```views```, ```likes```, ```fans```, ```avg_rating```, ```total_ratings```, ```rating_count``` (per rating level)
 
-We only fetch the first five actors and the main writer of the film. We also compute metrics, such as ```rating_std_dev```, ```rating_ratio``` (ratings to view ratio) and ```like_view_ratio``` (like-to-view ratio). This process is time-consuming (~1.3 sec/movie) to stay within Cloudflare restrictions. We do note use use TMDB's API since Letterboxd scraping is mandatory to obtain platform-specific metrics. When a movie's metadata has been extracted once, we store it in ```out/metadata.csv``` in order to avoid scraping it twice: the more users are added to the database, the fewer new movies need to be scraped as their histories often overlap.
+We only fetch the first five actors and the main writer of the film. We also compute metrics, such as ```rating_std_dev```, ```rating_ratio``` (ratings to view ratio) and ```like_view_ratio``` (like-to-view ratio). This metadata scraping is time-consuming (~1.3 sec/movie) to stay within Cloudflare restrictions. We do note use use TMDB's API since Letterboxd scraping is mandatory to obtain platform-specific metrics. When a movie's metadata has been extracted once, we store it in ```metadata.csv``` in order to avoid scraping it twice: the more users are added to the database, the fewer movies need to be scraped.
 
-Our sample focuses on the [50 most popular Letterboxd users](https://letterboxd.com/members/popular/) (cinema critics, writers, podcasters and influencers) whose popularity is defined by the platform as the total amount of likes obtained by a user on their film reviews. Our combined sample tallies 2,626,328 followers and 128,857 rated movies, of which many overlap: there are 32,803 individual entries **[Figure 1]**.
+Our sample focuses on the [50 most popular Letterboxd users](https://letterboxd.com/members/popular/) (cinema critics, writers, podcasters and influencers) whose popularity is defined as the total amount of likes they obtained on their film reviews. Our combined sample tallies 2,626,328 followers and 128,857 rated movies, of which many overlap: there are 32,803 individual entries **[Figure 1]**.
 
 **Figure 1: Sample characteristics**
 ```

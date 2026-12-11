@@ -1,7 +1,6 @@
 """Network and scraping utils"""
 
 import undetected_chromedriver as uc
-import socket
 import math
 import subprocess
 import time
@@ -12,14 +11,6 @@ def kill_chrome():
         subprocess.run(["pkill", "-9", "chromedriver"], stderr=subprocess.DEVNULL)
     except Exception:
         pass
-
-# Network
-def force_ipv4():
-    old_getaddrinfo = socket.getaddrinfo
-    def new_getaddrinfo(*args, **kwargs):
-        responses = old_getaddrinfo(*args, **kwargs)
-        return [r for r in responses if r[0] == socket.AF_INET]
-    socket.getaddrinfo = new_getaddrinfo
 
 # UC settings. option --headless is caught by Cloudflare
 def get_driver():

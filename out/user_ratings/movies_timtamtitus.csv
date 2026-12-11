@@ -1,256 +1,297 @@
 title,year,url,user_rating,user_like
-The Devil Wears Prada 2,2026,https://letterboxd.com/film/the-devil-wears-prada-2/,3.0,0
-Michael,2026,https://letterboxd.com/film/michael-2026/,3.0,0
-Mother Mary,2026,https://letterboxd.com/film/mother-mary-2026/,3.0,0
-The Super Mario Galaxy Movie,2026,https://letterboxd.com/film/the-super-mario-galaxy-movie/,2.5,0
-The Drama,2026,https://letterboxd.com/film/the-drama/,4.0,0
-Ready or Not 2: Here I Come,2026,https://letterboxd.com/film/ready-or-not-2-here-i-come/,2.5,0
-Project Hail Mary,2026,https://letterboxd.com/film/project-hail-mary/,5.0,1
-The Bride!,2026,https://letterboxd.com/film/the-bride-2026/,1.0,0
-Scream 7,2026,https://letterboxd.com/film/scream-7/,2.5,0
-Hoppers,2026,https://letterboxd.com/film/hoppers/,4.0,0
-GOAT,2026,https://letterboxd.com/film/goat-2026/,3.5,0
-Wuthering Heights,2026,https://letterboxd.com/film/wuthering-heights-2026/,1.5,0
-Send Help,2026,https://letterboxd.com/film/send-help/,3.0,0
-28 Years Later: The Bone Temple,2026,https://letterboxd.com/film/28-years-later-the-bone-temple/,3.5,0
-Ella McCay,2025,https://letterboxd.com/film/ella-mccay/,3.0,0
-Five Nights at Freddy's 2,2025,https://letterboxd.com/film/five-nights-at-freddys-2/,2.5,0
-The Housemaid,2025,https://letterboxd.com/film/the-housemaid-2025/,3.0,0
-Avatar: Fire and Ash,2025,https://letterboxd.com/film/avatar-fire-and-ash/,3.0,0
-Zootopia 2,2025,https://letterboxd.com/film/zootopia-2/,4.5,0
-Wicked: For Good,2025,https://letterboxd.com/film/wicked-for-good/,3.5,0
-The Running Man,2025,https://letterboxd.com/film/the-running-man-2025/,4.0,0
-Now You See Me: Now You Don't,2025,https://letterboxd.com/film/now-you-see-me-now-you-dont-2025/,3.5,0
-Predator: Badlands,2025,https://letterboxd.com/film/predator-badlands/,4.0,0
-The Twits,2025,https://letterboxd.com/film/the-twits/,2.0,0
-Regretting You,2025,https://letterboxd.com/film/regretting-you/,2.0,0
-Marty Supreme,2025,https://letterboxd.com/film/marty-supreme/,4.0,0
-Black Phone 2,2025,https://letterboxd.com/film/black-phone-2/,3.5,0
-HIM,2025,https://letterboxd.com/film/him-2025/,2.0,0
-The Long Walk,2025,https://letterboxd.com/film/the-long-walk-2025/,3.0,0
-One Battle After Another,2025,https://letterboxd.com/film/one-battle-after-another/,4.0,0
-Eternity,2025,https://letterboxd.com/film/eternity-2025-1/,4.5,1
-Wake Up Dead Man,2025,https://letterboxd.com/film/wake-up-dead-man/,5.0,1
-Roofman,2025,https://letterboxd.com/film/roofman/,3.0,0
-The Voice of Hind Rajab,2025,https://letterboxd.com/film/the-voice-of-hind-rajab/,4.5,0
-The Conjuring: Last Rites,2025,https://letterboxd.com/film/the-conjuring-last-rites/,3.0,0
-The Smashing Machine,2025,https://letterboxd.com/film/the-smashing-machine-2025/,3.5,0
-Frankenstein,2025,https://letterboxd.com/film/frankenstein-2025/,4.0,0
-Hamnet,2025,https://letterboxd.com/film/hamnet/,2.5,0
-No Other Choice,2025,https://letterboxd.com/film/no-other-choice-2025/,2.5,0
-Love Untangled,2025,https://letterboxd.com/film/love-untangled/,3.5,0
+Mother Mary,2026.0,https://letterboxd.com/film/mother-mary-2026/,3.0,0
+Ella McCay,2025.0,https://letterboxd.com/film/ella-mccay/,3.0,0
+Black Phone 2,2025.0,https://letterboxd.com/film/black-phone-2/,3.5,0
+HIM,2025.0,https://letterboxd.com/film/him-2025/,2.0,0
+Roofman,2025.0,https://letterboxd.com/film/roofman/,3.0,0
+Dune: Part Three,2026,https://letterboxd.com/film/dune-part-three/,4.0,0
+The Further Mis-Adventures of Cliff Booth,2026,https://letterboxd.com/film/the-further-mis-adventures-of-cliff-booth/,4.0,0
+The Hunger Games: Sunrise on the Reaping,2026,https://letterboxd.com/film/the-hunger-games-sunrise-on-the-reaping/,3.0,0
+Clayface,2026,https://letterboxd.com/film/clayface/,4.0,0
+Street Fighter,2026,https://letterboxd.com/film/street-fighter-2026/,3.5,0
+Wildwood,2026,https://letterboxd.com/film/wildwood-2026/,4.0,0
+The Social Reckoning,2026,https://letterboxd.com/film/the-social-reckoning/,3.0,0
+Digger,2026,https://letterboxd.com/film/digger-2026/,3.0,0
+,,https://letterboxd.com/film/resident-evil-2026/,4.5,0
+,,https://letterboxd.com/film/shaun-the-sheep-the-beast-of-mossy-bottom/,3.0,0
+,,https://letterboxd.com/film/you-can-see-everything/,4.5,0
+,,https://letterboxd.com/film/primetime-2026/,3.0,0
+,,https://letterboxd.com/film/the-debut-2026/,4.5,0
+,,https://letterboxd.com/film/wild-horse-nine/,4.0,0
+,,https://letterboxd.com/film/coyote-vs-acme/,4.0,0
+,,https://letterboxd.com/film/tony-2026/,3.5,0
+,,https://letterboxd.com/film/the-end-of-oak-street/,3.0,0
+,,https://letterboxd.com/film/forgotten-island-2026/,3.0,0
+,,https://letterboxd.com/film/spider-man-brand-new-day/,4.0,0
+,,https://letterboxd.com/film/avatar-aang-the-last-airbender/,2.0,0
+,,https://letterboxd.com/film/moana/,2.0,0
+,,https://letterboxd.com/film/the-odyssey-2026/,4.5,0
+,,https://letterboxd.com/film/supergirl-2026/,3.5,0
+,,https://letterboxd.com/film/minions-monsters-2026/,3.0,0
+,,https://letterboxd.com/film/toy-story-5/,4.0,0
+,,https://letterboxd.com/film/scary-movie-2026/,2.0,0
+,,https://letterboxd.com/film/disclosure-day/,1.0,0
+,,https://letterboxd.com/film/masters-of-the-universe-2026/,3.5,0
+,,https://letterboxd.com/film/club-kid/,4.5,0
+,,https://letterboxd.com/film/the-mandalorian-and-grogu/,2.0,0
+,,https://letterboxd.com/film/backrooms-2026/,2.5,0
+,,https://letterboxd.com/film/the-devil-wears-prada-2/,2.0,0
+,,https://letterboxd.com/film/the-sheep-detectives/,3.0,0
+,,https://letterboxd.com/film/dear-you-2026/,4.0,0
+,,https://letterboxd.com/film/michael-2026/,3.5,0
+,,https://letterboxd.com/film/the-super-mario-galaxy-movie/,1.0,0
+,,https://letterboxd.com/film/the-drama/,4.0,0
+,,https://letterboxd.com/film/ready-or-not-2-here-i-come/,2.5,0
+,,https://letterboxd.com/film/i-love-boosters/,3.0,0
+,,https://letterboxd.com/film/project-hail-mary/,5.0,1
+,,https://letterboxd.com/film/the-bride-2026/,1.0,0
+,,https://letterboxd.com/film/scream-7/,2.5,0
+,,https://letterboxd.com/film/hoppers/,4.0,0
+,,https://letterboxd.com/film/goat-2026/,2.5,0
+,,https://letterboxd.com/film/wuthering-heights-2026/,1.5,0
+,,https://letterboxd.com/film/the-invite-2026/,4.5,1
+,,https://letterboxd.com/film/send-help/,3.0,0
+,,https://letterboxd.com/film/28-years-later-the-bone-temple/,3.0,0
+,,https://letterboxd.com/film/five-nights-at-freddys-2/,2.5,0
+,,https://letterboxd.com/film/the-housemaid-2025/,3.0,0
+,,https://letterboxd.com/film/avatar-fire-and-ash/,3.0,0
+,,https://letterboxd.com/film/zootopia-2/,4.5,0
+,,https://letterboxd.com/film/wicked-for-good/,3.5,0
+,,https://letterboxd.com/film/the-running-man-2025/,3.5,0
+,,https://letterboxd.com/film/now-you-see-me-now-you-dont-2025/,1.5,0
+,,https://letterboxd.com/film/predator-badlands/,4.0,0
+,,https://letterboxd.com/film/the-twits/,2.0,0
+,,https://letterboxd.com/film/regretting-you/,2.0,0
+,,https://letterboxd.com/film/marty-supreme/,4.0,0
+,,https://letterboxd.com/film/the-long-walk-2025/,3.0,0
+,,https://letterboxd.com/film/one-battle-after-another/,4.0,0
+,,https://letterboxd.com/film/i-swear/,3.5,0
+,,https://letterboxd.com/film/eternity-2025-1/,4.5,1
+,,https://letterboxd.com/film/wake-up-dead-man/,4.5,1
+,,https://letterboxd.com/film/obsession-2025/,4.5,1
+,,https://letterboxd.com/film/the-voice-of-hind-rajab/,4.5,0
+,,https://letterboxd.com/film/the-conjuring-last-rites/,3.0,0
+,,https://letterboxd.com/film/the-smashing-machine-2025/,3.5,0
+,,https://letterboxd.com/film/frankenstein-2025/,4.0,0
+,,https://letterboxd.com/film/hamnet/,2.5,0
+,,https://letterboxd.com/film/no-other-choice-2025/,2.5,0
+,,https://letterboxd.com/film/love-untangled/,3.5,0
 Bugonia,2025,https://letterboxd.com/film/bugonia/,4.0,0
 The Thursday Murder Club,2025,https://letterboxd.com/film/the-thursday-murder-club/,2.5,0
-The Roses,2025,https://letterboxd.com/film/the-roses-2025/,4.0,0
+The Roses,2025,https://letterboxd.com/film/the-roses-2025/,2.0,0
 Eenie Meanie,2025,https://letterboxd.com/film/eenie-meanie/,3.0,0
 Weapons,2025,https://letterboxd.com/film/weapons-2025/,4.5,0
 The Bad Guys 2,2025,https://letterboxd.com/film/the-bad-guys-2/,3.5,0
 The Naked Gun,2025,https://letterboxd.com/film/the-naked-gun/,2.0,0
 Happy Gilmore 2,2025,https://letterboxd.com/film/happy-gilmore-2/,1.0,0
-The Fantastic 4: First Steps,2025,https://letterboxd.com/film/the-fantastic-4-first-steps/,4.0,0
-I Know What You Did Last Summer,2025,https://letterboxd.com/film/i-know-what-you-did-last-summer-2025/,2.0,0
-Sore: A Wife from the Future,2025,https://letterboxd.com/film/sore-a-wife-from-the-future/,4.0,0
-Smurfs,2025,https://letterboxd.com/film/smurfs/,1.5,0
-Superman,2025,https://letterboxd.com/film/superman-2025/,4.5,1
-KPop Demon Hunters,2025,https://letterboxd.com/film/kpop-demon-hunters/,4.0,0
-28 Years Later,2025,https://letterboxd.com/film/28-years-later/,3.0,0
-Jurassic World Rebirth,2025,https://letterboxd.com/film/jurassic-world-rebirth/,2.5,0
-F1,2025,https://letterboxd.com/film/f1/,4.5,0
-Fixed,2025,https://letterboxd.com/film/fixed-2025/,2.5,0
-Elio,2025,https://letterboxd.com/film/elio/,3.0,0
-Materialists,2025,https://letterboxd.com/film/materialists/,2.5,0
-How to Train Your Dragon,2025,https://letterboxd.com/film/how-to-train-your-dragon-2025/,3.0,0
-Predator: Killer of Killers,2025,https://letterboxd.com/film/predator-killer-of-killers/,4.0,0
-Lost in Starlight,2025,https://letterboxd.com/film/lost-in-starlight/,4.0,0
-Ballerina,2025,https://letterboxd.com/film/ballerina-2025/,2.5,0
-Fear Street: Prom Queen,2025,https://letterboxd.com/film/fear-street-prom-queen/,2.0,0
-Sentimental Value,2025,https://letterboxd.com/film/sentimental-value-2025/,1.5,0
-The Secret Agent,2025,https://letterboxd.com/film/the-secret-agent-2025/,1.0,0
-The Phoenician Scheme,2025,https://letterboxd.com/film/the-phoenician-scheme/,2.5,0
-Lilo & Stitch,2025,https://letterboxd.com/film/lilo-stitch-2025/,3.0,0
-Left-Handed Girl,2025,https://letterboxd.com/film/left-handed-girl/,4.0,0
+,,https://letterboxd.com/film/the-fantastic-4-first-steps/,4.0,0
+,,https://letterboxd.com/film/i-know-what-you-did-last-summer-2025/,2.0,0
+,,https://letterboxd.com/film/sore-a-wife-from-the-future/,4.0,0
+,,https://letterboxd.com/film/smurfs/,1.5,0
+,,https://letterboxd.com/film/superman-2025/,4.5,1
+,,https://letterboxd.com/film/kpop-demon-hunters/,4.0,0
+,,https://letterboxd.com/film/28-years-later/,3.0,0
+,,https://letterboxd.com/film/jurassic-world-rebirth/,2.5,0
+,,https://letterboxd.com/film/f1/,4.5,0
+,,https://letterboxd.com/film/fixed-2025/,2.5,0
+,,https://letterboxd.com/film/elio/,3.0,0
+,,https://letterboxd.com/film/materialists/,2.5,0
+,,https://letterboxd.com/film/predator-killer-of-killers/,3.5,0
+,,https://letterboxd.com/film/lost-in-starlight/,4.0,0
+,,https://letterboxd.com/film/how-to-train-your-dragon-2025/,3.0,0
+,,https://letterboxd.com/film/ballerina-2025/,2.5,0
+,,https://letterboxd.com/film/fear-street-prom-queen/,2.0,0
+,,https://letterboxd.com/film/sentimental-value-2025/,1.5,0
+,,https://letterboxd.com/film/the-secret-agent-2025/,1.0,0
+,,https://letterboxd.com/film/the-phoenician-scheme/,2.5,0
+,,https://letterboxd.com/film/lilo-stitch-2025/,3.0,0
+,,https://letterboxd.com/film/left-handed-girl/,4.0,0
 ,,https://letterboxd.com/film/bring-her-back/,4.5,1
 ,,https://letterboxd.com/film/hurry-up-tomorrow/,2.5,0
-Final Destination Bloodlines,2025,https://letterboxd.com/film/final-destination-bloodlines/,4.0,0
-Karate Kid: Legends,2025,https://letterboxd.com/film/karate-kid-legends/,2.0,0
-Mission: Impossible – The Final Reckoning,2025,https://letterboxd.com/film/mission-impossible-the-final-reckoning/,3.5,0
-Until Dawn,2025,https://letterboxd.com/film/until-dawn-2025/,1.5,0
-Thunderbolts*,2025,https://letterboxd.com/film/thunderbolts/,3.5,0
-Sinners,2025,https://letterboxd.com/film/sinners-2025/,4.0,0
-A Minecraft Movie,2025,https://letterboxd.com/film/a-minecraft-movie/,3.0,0
-Snow White,2025,https://letterboxd.com/film/snow-white-2025/,2.5,0
-Borderline,2025,https://letterboxd.com/film/borderline-2025/,4.0,0
-Novocaine,2025,https://letterboxd.com/film/novocaine-2025/,3.0,0
-Death of a Unicorn,2025,https://letterboxd.com/film/death-of-a-unicorn/,3.5,0
-Plankton: The Movie,2025,https://letterboxd.com/film/plankton-the-movie/,1.5,0
-The Electric State,2025,https://letterboxd.com/film/the-electric-state/,1.5,0
-Lesbian Space Princess,2025,https://letterboxd.com/film/lesbian-space-princess/,2.5,0
-Mickey 17,2025,https://letterboxd.com/film/mickey-17/,4.0,0
-The Monkey,2025,https://letterboxd.com/film/the-monkey-2025/,2.0,0
-The Gorge,2025,https://letterboxd.com/film/the-gorge-2025/,4.0,0
-Captain America: Brave New World,2025,https://letterboxd.com/film/captain-america-brave-new-world/,3.0,0
-Ne Zha 2,2025,https://letterboxd.com/film/ne-zha-2/,4.5,0
-Train Dreams,2025,https://letterboxd.com/film/train-dreams/,3.0,0
-If I Had Legs I'd Kick You,2025,https://letterboxd.com/film/if-i-had-legs-id-kick-you/,4.0,0
-Companion,2025,https://letterboxd.com/film/companion-2025/,4.0,0
-Back in Action,2025,https://letterboxd.com/film/back-in-action-2025/,1.0,0
-Dog Man,2025,https://letterboxd.com/film/dog-man/,3.0,0
-Wolf Man,2025,https://letterboxd.com/film/wolf-man-2025/,3.0,0
-One of Them Days,2025,https://letterboxd.com/film/one-of-them-days/,4.0,0
-A Complete Unknown,2024,https://letterboxd.com/film/a-complete-unknown/,2.5,0
-Sonic the Hedgehog 3,2024,https://letterboxd.com/film/sonic-the-hedgehog-3/,3.5,0
-Mufasa: The Lion King,2024,https://letterboxd.com/film/mufasa-the-lion-king/,3.0,0
-Kraven the Hunter,2024,https://letterboxd.com/film/kraven-the-hunter/,1.0,0
-Carry-On,2024,https://letterboxd.com/film/carry-on-2024/,3.5,0
-Moana 2,2024,https://letterboxd.com/film/moana-2/,2.5,0
-Spellbound,2024,https://letterboxd.com/film/spellbound-2024/,3.5,0
-Nosferatu,2024,https://letterboxd.com/film/nosferatu-2024/,3.5,0
-Paddington in Peru,2024,https://letterboxd.com/film/paddington-in-peru/,3.5,0
-Red One,2024,https://letterboxd.com/film/red-one/,3.0,0
-Time Cut,2024,https://letterboxd.com/film/time-cut/,3.0,0
+,,https://letterboxd.com/film/final-destination-bloodlines/,4.0,0
+,,https://letterboxd.com/film/karate-kid-legends/,2.0,0
+,,https://letterboxd.com/film/mission-impossible-the-final-reckoning/,3.5,0
+,,https://letterboxd.com/film/until-dawn-2025/,1.5,0
+,,https://letterboxd.com/film/thunderbolts/,3.5,0
+,,https://letterboxd.com/film/sinners-2025/,4.0,0
+,,https://letterboxd.com/film/a-minecraft-movie/,3.0,0
+,,https://letterboxd.com/film/snow-white-2025/,2.5,0
+,,https://letterboxd.com/film/borderline-2025/,4.0,0
+,,https://letterboxd.com/film/nirvanna-the-band-the-show-the-movie/,3.5,0
+,,https://letterboxd.com/film/death-of-a-unicorn/,3.5,0
+,,https://letterboxd.com/film/it-ends/,4.0,0
+,,https://letterboxd.com/film/plankton-the-movie/,1.5,0
+,,https://letterboxd.com/film/novocaine-2025/,3.0,0
+,,https://letterboxd.com/film/the-electric-state/,1.5,0
+,,https://letterboxd.com/film/lesbian-space-princess/,2.5,0
+,,https://letterboxd.com/film/mickey-17/,4.0,0
+,,https://letterboxd.com/film/the-monkey-2025/,2.0,0
+,,https://letterboxd.com/film/the-gorge-2025/,4.0,0
+,,https://letterboxd.com/film/captain-america-brave-new-world/,3.0,0
+,,https://letterboxd.com/film/ne-zha-2/,4.5,0
+,,https://letterboxd.com/film/train-dreams/,3.0,0
+,,https://letterboxd.com/film/if-i-had-legs-id-kick-you/,4.0,0
+,,https://letterboxd.com/film/companion-2025/,4.0,0
+,,https://letterboxd.com/film/wolf-man-2025/,0.5,0
+,,https://letterboxd.com/film/back-in-action-2025/,1.0,0
+,,https://letterboxd.com/film/dog-man/,3.0,0
+,,https://letterboxd.com/film/one-of-them-days/,4.0,0
+,,https://letterboxd.com/film/a-complete-unknown/,2.5,0
+,,https://letterboxd.com/film/sonic-the-hedgehog-3/,3.5,0
+,,https://letterboxd.com/film/mufasa-the-lion-king/,3.0,0
+,,https://letterboxd.com/film/kraven-the-hunter/,1.0,0
+,,https://letterboxd.com/film/carry-on-2024/,3.5,0
+,,https://letterboxd.com/film/moana-2/,2.5,0
+,,https://letterboxd.com/film/spellbound-2024/,3.5,0
+,,https://letterboxd.com/film/nosferatu-2024/,3.5,0
+,,https://letterboxd.com/film/paddington-in-peru/,3.5,0
+,,https://letterboxd.com/film/wicked-2024/,4.0,0
+,,https://letterboxd.com/film/red-one/,3.0,0
+,,https://letterboxd.com/film/time-cut/,3.0,0
 Wallace & Gromit: Vengeance Most Fowl,2024,https://letterboxd.com/film/wallace-gromit-vengeance-most-fowl/,4.0,0
 Spermageddon,2024,https://letterboxd.com/film/spermageddon/,3.5,1
 Don't Move,2024,https://letterboxd.com/film/dont-move-2024/,4.0,0
 Venom: The Last Dance,2024,https://letterboxd.com/film/venom-the-last-dance/,2.0,0
 That Christmas,2024,https://letterboxd.com/film/that-christmas/,1.5,0
-Gladiator II,2024,https://letterboxd.com/film/gladiator-ii/,3.5,0
-Wicked,2024,https://letterboxd.com/film/wicked-2024/,4.0,0
-Smile 2,2024,https://letterboxd.com/film/smile-2-2024/,3.5,0
-Sunshine,2024,https://letterboxd.com/film/sunshine-2024/,3.5,0
-Heretic,2024,https://letterboxd.com/film/heretic-2024/,4.0,0
-The Wild Robot,2024,https://letterboxd.com/film/the-wild-robot/,4.5,0
-Eden,2024,https://letterboxd.com/film/eden-2024/,1.0,0
-Transformers One,2024,https://letterboxd.com/film/transformers-one/,4.0,0
-We Live in Time,2024,https://letterboxd.com/film/we-live-in-time/,4.0,0
-Speak No Evil,2024,https://letterboxd.com/film/speak-no-evil-2024/,3.0,0
-Joker: Folie à Deux,2024,https://letterboxd.com/film/joker-folie-a-deux/,3.5,0
-Queer,2024,https://letterboxd.com/film/queer-2024/,1.0,0
-I'm Still Here,2024,https://letterboxd.com/film/im-still-here-2024/,2.5,0
-The Brutalist,2024,https://letterboxd.com/film/the-brutalist/,2.5,0
-Saturday Night,2024,https://letterboxd.com/film/saturday-night-2024/,2.0,0
-Nickel Boys,2024,https://letterboxd.com/film/nickel-boys/,2.0,0
-Better Man,2024,https://letterboxd.com/film/better-man-2024/,4.5,0
-Conclave,2024,https://letterboxd.com/film/conclave/,3.5,0
-Beetlejuice Beetlejuice,2024,https://letterboxd.com/film/beetlejuice-beetlejuice/,3.0,0
-Alien: Romulus,2024,https://letterboxd.com/film/alien-romulus/,4.5,0
-Blink Twice,2024,https://letterboxd.com/film/blink-twice/,3.5,0
-Deadpool & Wolverine,2024,https://letterboxd.com/film/deadpool-wolverine/,4.5,1
-Trap,2024,https://letterboxd.com/film/trap-2024/,3.0,0
-Longlegs,2024,https://letterboxd.com/film/longlegs/,4.0,0
-Dead Talents Society,2024,https://letterboxd.com/film/dead-talents-society/,4.0,0
-A Quiet Place: Day One,2024,https://letterboxd.com/film/a-quiet-place-day-one/,3.0,0
-MaXXXine,2024,https://letterboxd.com/film/maxxxine/,3.0,0
-Despicable Me 4,2024,https://letterboxd.com/film/despicable-me-4/,2.0,0
-The Day the Earth Blew Up: A Looney Tunes Movie,2024,https://letterboxd.com/film/the-day-the-earth-blew-up-a-looney-tunes-movie/,4.5,1
-Memoir of a Snail,2024,https://letterboxd.com/film/memoir-of-a-snail/,4.5,0
-Inside Out 2,2024,https://letterboxd.com/film/inside-out-2-2024/,4.5,0
-Flow,2024,https://letterboxd.com/film/flow-2024/,3.5,0
-Anora,2024,https://letterboxd.com/film/anora/,4.5,0
-The Apprentice,2024,https://letterboxd.com/film/the-apprentice-2024/,3.5,0
-The Substance,2024,https://letterboxd.com/film/the-substance/,5.0,1
-The Balconettes,2024,https://letterboxd.com/film/the-balconettes/,2.5,0
-Emilia Pérez,2024,https://letterboxd.com/film/emilia-perez/,1.5,0
-Kinds of Kindness,2024,https://letterboxd.com/film/kinds-of-kindness/,1.0,0
-IF,2024,https://letterboxd.com/film/if-2024/,4.0,0
-Furiosa: A Mad Max Saga,2024,https://letterboxd.com/film/furiosa-a-mad-max-saga/,3.5,0
-Kingdom of the Planet of the Apes,2024,https://letterboxd.com/film/kingdom-of-the-planet-of-the-apes/,4.5,0
-Turtles All the Way Down,2024,https://letterboxd.com/film/turtles-all-the-way-down/,2.5,0
-How to Make Millions Before Grandma Dies,2024,https://letterboxd.com/film/how-to-make-millions-before-grandma-dies/,5.0,1
-Challengers,2024,https://letterboxd.com/film/challengers/,4.0,0
-Immaculate,2024,https://letterboxd.com/film/immaculate-2024/,3.0,0
-Kung Fu Panda 4,2024,https://letterboxd.com/film/kung-fu-panda-4/,3.0,0
-Megamind vs. the Doom Syndicate,2024,https://letterboxd.com/film/megamind-vs-the-doom-syndicate/,1.0,0
-Madame Web,2024,https://letterboxd.com/film/madame-web/,1.5,0
-Dune: Part Two,2024,https://letterboxd.com/film/dune-part-two/,4.0,0
-Lisa Frankenstein,2024,https://letterboxd.com/film/lisa-frankenstein/,3.5,0
-Money No Enough 3,2024,https://letterboxd.com/film/money-no-enough-3/,1.5,0
-Orion and the Dark,2024,https://letterboxd.com/film/orion-and-the-dark/,2.5,0
-A Different Man,2024,https://letterboxd.com/film/a-different-man/,3.5,0
-My Old Ass,2024,https://letterboxd.com/film/my-old-ass/,3.5,0
-A Real Pain,2024,https://letterboxd.com/film/a-real-pain/,4.5,1
-Love Lies Bleeding,2024,https://letterboxd.com/film/love-lies-bleeding-2024/,1.5,0
-Dìdi (弟弟),2024,https://letterboxd.com/film/didi-2024/,4.5,1
-It's What's Inside,2024,https://letterboxd.com/film/its-whats-inside/,2.0,0
-Thelma,2024,https://letterboxd.com/film/thelma-2024/,4.0,0
-I Saw the TV Glow,2024,https://letterboxd.com/film/i-saw-the-tv-glow/,2.5,0
-Aquaman and the Lost Kingdom,2023,https://letterboxd.com/film/aquaman-and-the-lost-kingdom/,2.0,0
-Anyone But You,2023,https://letterboxd.com/film/anyone-but-you/,2.5,0
-Merry Little Batman,2023,https://letterboxd.com/film/merry-little-batman/,4.0,0
-Wonka,2023,https://letterboxd.com/film/wonka/,4.0,0
-Leo,2023,https://letterboxd.com/film/leo-2023/,2.0,0
-The Iron Claw,2023,https://letterboxd.com/film/the-iron-claw-2023/,3.5,0
-Wish,2023,https://letterboxd.com/film/wish-2023/,1.5,0
+,,https://letterboxd.com/film/gladiator-ii/,3.5,0
+,,https://letterboxd.com/film/smile-2-2024/,3.5,0
+,,https://letterboxd.com/film/sunshine-2024/,4.0,0
+,,https://letterboxd.com/film/heretic-2024/,4.0,0
+,,https://letterboxd.com/film/the-wild-robot/,4.5,0
+,,https://letterboxd.com/film/eden-2024/,1.0,0
+,,https://letterboxd.com/film/we-live-in-time/,4.0,0
+,,https://letterboxd.com/film/speak-no-evil-2024/,3.0,0
+,,https://letterboxd.com/film/joker-folie-a-deux/,3.5,0
+,,https://letterboxd.com/film/queer-2024/,1.0,0
+,,https://letterboxd.com/film/im-still-here-2024/,2.5,0
+,,https://letterboxd.com/film/the-brutalist/,2.5,0
+,,https://letterboxd.com/film/saturday-night-2024/,2.0,0
+,,https://letterboxd.com/film/nickel-boys/,2.0,0
+,,https://letterboxd.com/film/better-man-2024/,4.5,0
+,,https://letterboxd.com/film/conclave/,3.5,0
+,,https://letterboxd.com/film/beetlejuice-beetlejuice/,3.0,0
+,,https://letterboxd.com/film/alien-romulus/,4.5,0
+,,https://letterboxd.com/film/blink-twice/,3.5,0
+,,https://letterboxd.com/film/transformers-one/,4.0,0
+,,https://letterboxd.com/film/deadpool-wolverine/,4.5,1
+,,https://letterboxd.com/film/trap-2024/,3.0,0
+,,https://letterboxd.com/film/longlegs/,4.0,0
+,,https://letterboxd.com/film/dead-talents-society/,4.0,0
+,,https://letterboxd.com/film/a-quiet-place-day-one/,3.0,0
+,,https://letterboxd.com/film/maxxxine/,3.0,0
+,,https://letterboxd.com/film/despicable-me-4/,2.0,0
+,,https://letterboxd.com/film/the-day-the-earth-blew-up-a-looney-tunes-movie/,4.5,1
+,,https://letterboxd.com/film/memoir-of-a-snail/,4.5,0
+,,https://letterboxd.com/film/inside-out-2-2024/,4.5,0
+,,https://letterboxd.com/film/flow-2024/,3.5,0
+,,https://letterboxd.com/film/anora/,4.5,0
+,,https://letterboxd.com/film/the-apprentice-2024/,3.5,0
+,,https://letterboxd.com/film/the-substance/,5.0,1
+,,https://letterboxd.com/film/the-balconettes/,2.5,0
+,,https://letterboxd.com/film/emilia-perez/,1.5,0
+,,https://letterboxd.com/film/kinds-of-kindness/,1.0,0
+,,https://letterboxd.com/film/if-2024/,4.0,0
+,,https://letterboxd.com/film/furiosa-a-mad-max-saga/,3.5,0
+,,https://letterboxd.com/film/kingdom-of-the-planet-of-the-apes/,4.5,0
+,,https://letterboxd.com/film/turtles-all-the-way-down/,2.5,0
+,,https://letterboxd.com/film/how-to-make-millions-before-grandma-dies/,5.0,1
+,,https://letterboxd.com/film/challengers/,4.0,0
+,,https://letterboxd.com/film/immaculate-2024/,3.0,0
+,,https://letterboxd.com/film/kung-fu-panda-4/,3.0,0
+,,https://letterboxd.com/film/megamind-vs-the-doom-syndicate/,1.0,0
+,,https://letterboxd.com/film/18x2-beyond-youthful-days/,4.0,0
+,,https://letterboxd.com/film/madame-web/,1.5,0
+,,https://letterboxd.com/film/dune-part-two/,4.0,0
+,,https://letterboxd.com/film/lisa-frankenstein/,3.5,0
+,,https://letterboxd.com/film/money-no-enough-3/,1.5,0
+,,https://letterboxd.com/film/orion-and-the-dark/,2.5,0
+,,https://letterboxd.com/film/a-different-man/,3.5,0
+,,https://letterboxd.com/film/my-old-ass/,3.5,0
+,,https://letterboxd.com/film/a-real-pain/,4.5,1
+,,https://letterboxd.com/film/love-lies-bleeding-2024/,1.5,0
+,,https://letterboxd.com/film/didi-2024/,4.5,1
+,,https://letterboxd.com/film/its-whats-inside/,2.0,0
+,,https://letterboxd.com/film/thelma-2024/,4.0,0
+,,https://letterboxd.com/film/i-saw-the-tv-glow/,2.5,0
+,,https://letterboxd.com/film/aquaman-and-the-lost-kingdom/,2.0,0
+,,https://letterboxd.com/film/anyone-but-you/,2.5,0
+,,https://letterboxd.com/film/merry-little-batman/,4.0,0
+,,https://letterboxd.com/film/wonka/,4.0,0
+,,https://letterboxd.com/film/leo-2023/,2.0,0
+,,https://letterboxd.com/film/the-iron-claw-2023/,3.5,0
+,,https://letterboxd.com/film/wish-2023/,1.5,0
 The Marvels,2023,https://letterboxd.com/film/the-marvels/,2.5,0
 The Hunger Games: The Ballad of Songbirds & Snakes,2023,https://letterboxd.com/film/the-hunger-games-the-ballad-of-songbirds-snakes/,3.5,0
 Godzilla Minus One,2023,https://letterboxd.com/film/godzilla-minus-one/,4.0,0
 Under the Boardwalk,2023,https://letterboxd.com/film/under-the-boardwalk-2023/,3.0,0
+Five Nights at Freddy's,2023,https://letterboxd.com/film/five-nights-at-freddys/,0.5,0
 Leave the World Behind,2023,https://letterboxd.com/film/leave-the-world-behind-2023/,2.5,0
-Chicken Run: Dawn of the Nugget,2023,https://letterboxd.com/film/chicken-run-dawn-of-the-nugget/,3.5,0
-Migration,2023,https://letterboxd.com/film/migration-2023/,2.0,0
-Trolls Band Together,2023,https://letterboxd.com/film/trolls-band-together/,2.5,0
-Taylor Swift: The Eras Tour,2023,https://letterboxd.com/film/taylor-swift-the-eras-tour/,5.0,1
-When Evil Lurks,2023,https://letterboxd.com/film/when-evil-lurks/,2.0,0
-A Haunting in Venice,2023,https://letterboxd.com/film/a-haunting-in-venice/,3.0,0
-Sing Sing,2023,https://letterboxd.com/film/sing-sing-2023/,3.0,0
-Next Goal Wins,2023,https://letterboxd.com/film/next-goal-wins-2023/,2.5,0
-His Three Daughters,2023,https://letterboxd.com/film/his-three-daughters/,4.0,0
-Society of the Snow,2023,https://letterboxd.com/film/society-of-the-snow/,4.0,1
-Woman of the Hour,2023,https://letterboxd.com/film/woman-of-the-hour/,4.5,1
-Hit Man,2023,https://letterboxd.com/film/hit-man-2023/,3.5,0
-Humanist Vampire Seeking Consenting Suicidal Person,2023,https://letterboxd.com/film/humanist-vampire-seeking-consenting-suicidal-person/,4.0,0
-The Killer,2023,https://letterboxd.com/film/the-killer-2023/,1.5,0
-Poor Things,2023,https://letterboxd.com/film/poor-things-2023/,4.0,0
-Saltburn,2023,https://letterboxd.com/film/saltburn/,2.0,0
-The Holdovers,2023,https://letterboxd.com/film/the-holdovers/,5.0,1
-12th Fail,2023,https://letterboxd.com/film/12th-fail/,4.0,0
-No More Bets,2023,https://letterboxd.com/film/no-more-bets/,3.5,0
-The Monkey King,2023,https://letterboxd.com/film/the-monkey-king-2023/,1.5,0
-Teenage Mutant Ninja Turtles: Mutant Mayhem,2023,https://letterboxd.com/film/teenage-mutant-ninja-turtles-mutant-mayhem/,4.0,0
-Blue Beetle,2023,https://letterboxd.com/film/blue-beetle/,3.0,0
-The Boy and the Heron,2023,https://letterboxd.com/film/the-boy-and-the-heron/,2.5,0
-Oppenheimer,2023,https://letterboxd.com/film/oppenheimer-2023/,3.0,0
-Barbie,2023,https://letterboxd.com/film/barbie/,4.0,0
-Mission: Impossible – Dead Reckoning,2023,https://letterboxd.com/film/mission-impossible-dead-reckoning/,4.0,0
-"Ruby Gillman, Teenage Kraken",2023,https://letterboxd.com/film/ruby-gillman-teenage-kraken/,2.5,0
-No Hard Feelings,2023,https://letterboxd.com/film/no-hard-feelings-2023/,2.5,0
-Nimona,2023,https://letterboxd.com/film/nimona-2023/,3.0,0
-The Flash,2023,https://letterboxd.com/film/the-flash/,2.0,0
-Meg 2: The Trench,2023,https://letterboxd.com/film/meg-2-the-trench/,2.0,0
-Spider-Man: Across the Spider-Verse,2023,https://letterboxd.com/film/spider-man-across-the-spider-verse/,5.0,1
-Transformers: Rise of the Beasts,2023,https://letterboxd.com/film/transformers-rise-of-the-beasts/,2.0,0
-Elemental,2023,https://letterboxd.com/film/elemental-2023/,2.5,0
-Asteroid City,2023,https://letterboxd.com/film/asteroid-city/,1.5,0
-Anatomy of a Fall,2023,https://letterboxd.com/film/anatomy-of-a-fall/,4.5,0
-Killers of the Flower Moon,2023,https://letterboxd.com/film/killers-of-the-flower-moon/,3.5,0
-Robot Dreams,2023,https://letterboxd.com/film/robot-dreams/,3.5,0
-How to Have Sex,2023,https://letterboxd.com/film/how-to-have-sex/,4.0,0
-The Zone of Interest,2023,https://letterboxd.com/film/the-zone-of-interest/,1.5,0
-The Little Mermaid,2023,https://letterboxd.com/film/the-little-mermaid-2023/,2.5,0
-Guardians of the Galaxy Vol. 3,2023,https://letterboxd.com/film/guardians-of-the-galaxy-vol-3/,4.0,0
-Hunger,2023,https://letterboxd.com/film/hunger-2023/,3.0,0
-The Super Mario Bros. Movie,2023,https://letterboxd.com/film/the-super-mario-bros-movie/,3.0,0
-Murder Mystery 2,2023,https://letterboxd.com/film/murder-mystery-2/,1.5,0
-"Are You There God? It's Me, Margaret.",2023,https://letterboxd.com/film/are-you-there-god-its-me-margaret/,4.0,0
-Shazam! Fury of the Gods,2023,https://letterboxd.com/film/shazam-fury-of-the-gods/,2.0,0
-Bottoms,2023,https://letterboxd.com/film/bottoms/,3.5,1
-Late Night with the Devil,2023,https://letterboxd.com/film/late-night-with-the-devil/,4.5,0
-Dungeons & Dragons: Honor Among Thieves,2023,https://letterboxd.com/film/dungeons-dragons-honor-among-thieves/,4.0,0
-Scream VI,2023,https://letterboxd.com/film/scream-vi/,4.0,0
-John Wick: Chapter 4,2023,https://letterboxd.com/film/john-wick-chapter-4/,4.0,0
-Ant-Man and the Wasp: Quantumania,2023,https://letterboxd.com/film/ant-man-and-the-wasp-quantumania/,1.5,0
-Rye Lane,2023,https://letterboxd.com/film/rye-lane/,4.5,1
-Past Lives,2023,https://letterboxd.com/film/past-lives/,3.5,0
-Mummies,2023,https://letterboxd.com/film/mummies-2023/,2.0,0
-Babylon,2022,https://letterboxd.com/film/babylon-2022/,3.0,0
-M3GAN,2022,https://letterboxd.com/film/m3gan/,2.0,0
-Avatar: The Way of Water,2022,https://letterboxd.com/film/avatar-the-way-of-water/,3.5,0
-Puss in Boots: The Last Wish,2022,https://letterboxd.com/film/puss-in-boots-the-last-wish/,4.0,0
-The Guardians of the Galaxy Holiday Special,2022,https://letterboxd.com/film/the-guardians-of-the-galaxy-holiday-special/,3.0,0
-Strange World,2022,https://letterboxd.com/film/strange-world-2022/,2.5,0
-Talk to Me,2022,https://letterboxd.com/film/talk-to-me-2022/,2.5,0
-Black Panther: Wakanda Forever,2022,https://letterboxd.com/film/black-panther-wakanda-forever/,3.5,0
-Guillermo del Toro's Pinocchio,2022,https://letterboxd.com/film/guillermo-del-toros-pinocchio/,4.0,0
-Black Adam,2022,https://letterboxd.com/film/black-adam/,2.5,0
+,,https://letterboxd.com/film/chicken-run-dawn-of-the-nugget/,3.5,0
+,,https://letterboxd.com/film/migration-2023/,2.0,0
+,,https://letterboxd.com/film/trolls-band-together/,2.5,0
+,,https://letterboxd.com/film/taylor-swift-the-eras-tour/,5.0,1
+,,https://letterboxd.com/film/when-evil-lurks/,2.0,0
+,,https://letterboxd.com/film/a-haunting-in-venice/,3.0,0
+,,https://letterboxd.com/film/sing-sing-2023/,3.0,0
+,,https://letterboxd.com/film/next-goal-wins-2023/,2.5,0
+,,https://letterboxd.com/film/his-three-daughters/,4.0,0
+,,https://letterboxd.com/film/society-of-the-snow/,4.0,1
+,,https://letterboxd.com/film/woman-of-the-hour/,4.5,1
+,,https://letterboxd.com/film/hit-man-2023/,3.5,0
+,,https://letterboxd.com/film/humanist-vampire-seeking-consenting-suicidal-person/,4.0,0
+,,https://letterboxd.com/film/the-killer-2023/,1.5,0
+,,https://letterboxd.com/film/poor-things-2023/,4.0,0
+,,https://letterboxd.com/film/saltburn/,2.0,0
+,,https://letterboxd.com/film/the-holdovers/,5.0,1
+,,https://letterboxd.com/film/12th-fail/,4.0,0
+,,https://letterboxd.com/film/no-more-bets/,3.5,0
+,,https://letterboxd.com/film/the-monkey-king-2023/,1.5,0
+,,https://letterboxd.com/film/teenage-mutant-ninja-turtles-mutant-mayhem/,4.0,0
+,,https://letterboxd.com/film/blue-beetle/,3.0,0
+,,https://letterboxd.com/film/the-boy-and-the-heron/,2.5,0
+,,https://letterboxd.com/film/oppenheimer-2023/,3.0,0
+,,https://letterboxd.com/film/barbie/,4.0,0
+,,https://letterboxd.com/film/mission-impossible-dead-reckoning/,4.0,0
+,,https://letterboxd.com/film/ruby-gillman-teenage-kraken/,2.5,0
+,,https://letterboxd.com/film/no-hard-feelings-2023/,2.5,0
+,,https://letterboxd.com/film/nimona-2023/,3.0,0
+,,https://letterboxd.com/film/the-flash/,2.0,0
+,,https://letterboxd.com/film/meg-2-the-trench/,2.0,0
+,,https://letterboxd.com/film/spider-man-across-the-spider-verse/,5.0,1
+,,https://letterboxd.com/film/transformers-rise-of-the-beasts/,2.0,0
+,,https://letterboxd.com/film/elemental-2023/,2.5,0
+,,https://letterboxd.com/film/asteroid-city/,1.5,0
+,,https://letterboxd.com/film/anatomy-of-a-fall/,4.5,0
+,,https://letterboxd.com/film/killers-of-the-flower-moon/,3.5,0
+,,https://letterboxd.com/film/robot-dreams/,3.5,0
+,,https://letterboxd.com/film/how-to-have-sex/,4.0,0
+,,https://letterboxd.com/film/the-zone-of-interest/,1.5,0
+,,https://letterboxd.com/film/the-little-mermaid-2023/,2.5,0
+,,https://letterboxd.com/film/guardians-of-the-galaxy-vol-3/,4.0,0
+,,https://letterboxd.com/film/hunger-2023/,3.0,0
+,,https://letterboxd.com/film/the-super-mario-bros-movie/,3.0,0
+,,https://letterboxd.com/film/murder-mystery-2/,1.5,0
+,,https://letterboxd.com/film/are-you-there-god-its-me-margaret/,4.0,0
+,,https://letterboxd.com/film/shazam-fury-of-the-gods/,2.0,0
+,,https://letterboxd.com/film/bottoms/,3.5,1
+,,https://letterboxd.com/film/late-night-with-the-devil/,4.5,0
+,,https://letterboxd.com/film/dungeons-dragons-honor-among-thieves/,4.0,0
+,,https://letterboxd.com/film/scream-vi/,4.0,0
+,,https://letterboxd.com/film/john-wick-chapter-4/,4.0,0
+,,https://letterboxd.com/film/ant-man-and-the-wasp-quantumania/,1.5,0
+,,https://letterboxd.com/film/rye-lane/,4.5,1
+,,https://letterboxd.com/film/past-lives/,3.5,0
+,,https://letterboxd.com/film/mummies-2023/,2.0,0
+,,https://letterboxd.com/film/babylon-2022/,3.0,0
+,,https://letterboxd.com/film/m3gan/,2.0,0
+,,https://letterboxd.com/film/avatar-the-way-of-water/,3.5,0
+,,https://letterboxd.com/film/puss-in-boots-the-last-wish/,4.0,0
+,,https://letterboxd.com/film/the-guardians-of-the-galaxy-holiday-special/,3.0,0
+,,https://letterboxd.com/film/strange-world-2022/,2.5,0
+,,https://letterboxd.com/film/talk-to-me-2022/,2.5,0
+,,https://letterboxd.com/film/black-panther-wakanda-forever/,3.5,0
+,,https://letterboxd.com/film/guillermo-del-toros-pinocchio/,4.0,0
+,,https://letterboxd.com/film/black-adam/,2.5,0
 "Lyle, Lyle, Crocodile",2022,https://letterboxd.com/film/lyle-lyle-crocodile/,2.0,0
 Hundreds of Beavers,2022,https://letterboxd.com/film/hundreds-of-beavers/,1.5,0
 Entergalactic,2022,https://letterboxd.com/film/entergalactic/,3.0,0
@@ -265,131 +306,136 @@ Glass Onion,2022,https://letterboxd.com/film/glass-onion/,4.5,1
 The Woman King,2022,https://letterboxd.com/film/the-woman-king/,3.5,0
 See How They Run,2022,https://letterboxd.com/film/see-how-they-run-2022/,2.0,0
 Weird: The Al Yankovic Story,2022,https://letterboxd.com/film/weird-the-al-yankovic-story-2022/,3.0,0
+Don't Worry Darling,2022,https://letterboxd.com/film/dont-worry-darling/,3.0,0
 The Banshees of Inisherin,2022,https://letterboxd.com/film/the-banshees-of-inisherin/,3.5,0
 Pearl,2022,https://letterboxd.com/film/pearl-2022/,4.0,0
-Bones and All,2022,https://letterboxd.com/film/bones-and-all/,4.0,0
-Barbarian,2022,https://letterboxd.com/film/barbarian-2022/,3.5,0
-DC League of Super-Pets,2022,https://letterboxd.com/film/dc-league-of-super-pets/,2.5,0
-Bullet Train,2022,https://letterboxd.com/film/bullet-train/,3.0,0
-Nope,2022,https://letterboxd.com/film/nope/,2.5,0
-Mrs. Harris Goes to Paris,2022,https://letterboxd.com/film/mrs-harris-goes-to-paris/,3.0,0
-Minions: The Rise of Gru,2022,https://letterboxd.com/film/minions-the-rise-of-gru/,2.0,0
-Thor: Love and Thunder,2022,https://letterboxd.com/film/thor-love-and-thunder/,3.0,0
-The Sea Beast,2022,https://letterboxd.com/film/the-sea-beast-2022/,2.5,0
-Lightyear,2022,https://letterboxd.com/film/lightyear-2022/,2.5,0
-Hustle,2022,https://letterboxd.com/film/hustle-2022/,3.0,0
-The Bob's Burgers Movie,2022,https://letterboxd.com/film/the-bobs-burgers-movie/,3.0,0
-Close,2022,https://letterboxd.com/film/close-2022/,3.5,0
-Decision to Leave,2022,https://letterboxd.com/film/decision-to-leave/,3.0,0
-Triangle of Sadness,2022,https://letterboxd.com/film/triangle-of-sadness/,4.5,0
-Aftersun,2022,https://letterboxd.com/film/aftersun/,4.0,0
-Firestarter,2022,https://letterboxd.com/film/firestarter-1/,0.5,0
-Top Gun: Maverick,2022,https://letterboxd.com/film/top-gun-maverick/,4.5,0
-Doctor Strange in the Multiverse of Madness,2022,https://letterboxd.com/film/doctor-strange-in-the-multiverse-of-madness/,3.0,0
-Sonic the Hedgehog 2,2022,https://letterboxd.com/film/sonic-the-hedgehog-2/,3.5,0
-The Northman,2022,https://letterboxd.com/film/the-northman/,3.0,0
-RRR,2022,https://letterboxd.com/film/rrr/,4.0,0
-Morbius,2022,https://letterboxd.com/film/morbius/,1.5,0
-Incantation,2022,https://letterboxd.com/film/incantation-2022/,3.5,0
-The Bad Guys,2022,https://letterboxd.com/film/the-bad-guys-2022/,3.5,0
-Bodies Bodies Bodies,2022,https://letterboxd.com/film/bodies-bodies-bodies/,4.0,0
-X,2022,https://letterboxd.com/film/x-2022/,3.5,0
-Everything Everywhere All at Once,2022,https://letterboxd.com/film/everything-everywhere-all-at-once/,4.5,0
-The Batman,2022,https://letterboxd.com/film/the-batman/,4.0,0
-Turning Red,2022,https://letterboxd.com/film/turning-red/,2.5,0
-Death on the Nile,2022,https://letterboxd.com/film/death-on-the-nile-2022/,4.0,0
-Ah Girls Go Army,2022,https://letterboxd.com/film/ah-girls-go-army/,0.5,0
-Cha Cha Real Smooth,2022,https://letterboxd.com/film/cha-cha-real-smooth/,2.5,0
-Hotel Transylvania: Transformania,2022,https://letterboxd.com/film/hotel-transylvania-transformania/,2.0,0
-Scream,2022,https://letterboxd.com/film/scream-2022/,3.5,0
-Spider-Man: No Way Home,2021,https://letterboxd.com/film/spider-man-no-way-home/,4.0,0
-Don't Look Up,2021,https://letterboxd.com/film/dont-look-up-2021/,2.5,0
-West Side Story,2021,https://letterboxd.com/film/west-side-story-2021/,4.0,0
-A Boy Called Christmas,2021,https://letterboxd.com/film/a-boy-called-christmas/,2.0,0
-Licorice Pizza,2021,https://letterboxd.com/film/licorice-pizza/,2.0,0
-Sing 2,2021,https://letterboxd.com/film/sing-2/,2.5,0
-"tick, tick... BOOM!",2021,https://letterboxd.com/film/tick-tick-boom-2021/,3.5,0
-Red Notice,2021,https://letterboxd.com/film/red-notice/,3.0,0
-Eternals,2021,https://letterboxd.com/film/eternals/,3.0,0
-Encanto,2021,https://letterboxd.com/film/encanto/,3.5,0
-Ron's Gone Wrong,2021,https://letterboxd.com/film/rons-gone-wrong/,3.0,0
-No Time to Die,2021,https://letterboxd.com/film/no-time-to-die-2021/,4.5,0
-The Black Phone,2021,https://letterboxd.com/film/the-black-phone/,2.0,0
-Venom: Let There Be Carnage,2021,https://letterboxd.com/film/venom-let-there-be-carnage/,1.5,0
-Last Night in Soho,2021,https://letterboxd.com/film/last-night-in-soho/,1.5,0
-Marcel the Shell with Shoes On,2021,https://letterboxd.com/film/marcel-the-shell-with-shoes-on-2021/,3.5,0
-Dune,2021,https://letterboxd.com/film/dune-2021/,3.5,0
-Ghostbusters: Afterlife,2021,https://letterboxd.com/film/ghostbusters-afterlife/,2.5,0
-Shang-Chi and the Legend of the Ten Rings,2021,https://letterboxd.com/film/shang-chi-and-the-legend-of-the-ten-rings/,4.0,0
+,,https://letterboxd.com/film/bones-and-all/,4.0,0
+,,https://letterboxd.com/film/barbarian-2022/,3.5,0
+,,https://letterboxd.com/film/prey-2022/,3.0,0
+,,https://letterboxd.com/film/dc-league-of-super-pets/,2.5,0
+,,https://letterboxd.com/film/bullet-train/,3.0,0
+,,https://letterboxd.com/film/nope/,2.5,0
+,,https://letterboxd.com/film/mrs-harris-goes-to-paris/,3.0,0
+,,https://letterboxd.com/film/minions-the-rise-of-gru/,2.0,0
+,,https://letterboxd.com/film/thor-love-and-thunder/,3.0,0
+,,https://letterboxd.com/film/the-sea-beast-2022/,2.5,0
+,,https://letterboxd.com/film/lightyear-2022/,2.5,0
+,,https://letterboxd.com/film/hustle-2022/,3.0,0
+,,https://letterboxd.com/film/the-bobs-burgers-movie/,3.0,0
+,,https://letterboxd.com/film/close-2022/,3.5,0
+,,https://letterboxd.com/film/decision-to-leave/,3.0,0
+,,https://letterboxd.com/film/triangle-of-sadness/,4.5,0
+,,https://letterboxd.com/film/aftersun/,4.0,0
+,,https://letterboxd.com/film/firestarter-1/,0.5,0
+,,https://letterboxd.com/film/top-gun-maverick/,4.5,0
+,,https://letterboxd.com/film/doctor-strange-in-the-multiverse-of-madness/,3.0,0
+,,https://letterboxd.com/film/sonic-the-hedgehog-2/,3.5,0
+,,https://letterboxd.com/film/the-northman/,3.0,0
+,,https://letterboxd.com/film/rrr/,4.0,0
+,,https://letterboxd.com/film/morbius/,1.5,0
+,,https://letterboxd.com/film/incantation-2022/,3.5,0
+,,https://letterboxd.com/film/the-bad-guys-2022/,3.5,0
+,,https://letterboxd.com/film/bodies-bodies-bodies/,4.0,0
+,,https://letterboxd.com/film/x-2022/,3.5,0
+,,https://letterboxd.com/film/everything-everywhere-all-at-once/,4.5,0
+,,https://letterboxd.com/film/the-batman/,4.0,0
+,,https://letterboxd.com/film/turning-red/,2.5,0
+,,https://letterboxd.com/film/death-on-the-nile-2022/,4.0,0
+,,https://letterboxd.com/film/ah-girls-go-army/,0.5,0
+,,https://letterboxd.com/film/cha-cha-real-smooth/,2.5,0
+,,https://letterboxd.com/film/hotel-transylvania-transformania/,2.0,0
+,,https://letterboxd.com/film/scream-2022/,3.5,0
+,,https://letterboxd.com/film/spider-man-no-way-home/,4.0,0
+,,https://letterboxd.com/film/dont-look-up-2021/,2.5,0
+,,https://letterboxd.com/film/west-side-story-2021/,4.0,0
+,,https://letterboxd.com/film/a-boy-called-christmas/,2.0,0
+,,https://letterboxd.com/film/licorice-pizza/,2.0,0
+,,https://letterboxd.com/film/sing-2/,2.5,0
+,,https://letterboxd.com/film/tick-tick-boom-2021/,3.5,0
+,,https://letterboxd.com/film/red-notice/,3.0,0
+,,https://letterboxd.com/film/encanto/,3.5,0
+,,https://letterboxd.com/film/eternals/,3.0,0
+,,https://letterboxd.com/film/rons-gone-wrong/,3.0,0
+,,https://letterboxd.com/film/no-time-to-die-2021/,4.5,0
+,,https://letterboxd.com/film/the-black-phone/,2.0,0
+,,https://letterboxd.com/film/venom-let-there-be-carnage/,1.5,0
+,,https://letterboxd.com/film/last-night-in-soho/,1.5,0
+,,https://letterboxd.com/film/marcel-the-shell-with-shoes-on-2021/,3.5,0
+,,https://letterboxd.com/film/dune-2021/,3.5,0
+,,https://letterboxd.com/film/ghostbusters-afterlife/,2.5,0
+,,https://letterboxd.com/film/shang-chi-and-the-legend-of-the-ten-rings/,4.0,0
 Free Guy,2021,https://letterboxd.com/film/free-guy/,3.5,0
 The Suicide Squad,2021,https://letterboxd.com/film/the-suicide-squad/,4.5,1
 Jungle Cruise,2021,https://letterboxd.com/film/jungle-cruise/,2.5,0
 Fear Street: 1666,2021,https://letterboxd.com/film/fear-street-1666/,3.5,0
 Red Rocket,2021,https://letterboxd.com/film/red-rocket-2021/,4.0,0
-Pig,2021,https://letterboxd.com/film/pig-2021/,3.5,0
-"The French Dispatch of the Liberty, Kansas Evening Sun",2021,https://letterboxd.com/film/the-french-dispatch-of-the-liberty-kansas/,2.0,0
-The Summit of the Gods,2021,https://letterboxd.com/film/the-summit-of-the-gods/,2.5,0
-Fear Street: 1978,2021,https://letterboxd.com/film/fear-street-1978/,4.0,0
-The Worst Person in the World,2021,https://letterboxd.com/film/the-worst-person-in-the-world/,3.0,0
-Black Widow,2021,https://letterboxd.com/film/black-widow-2021/,2.0,0
-Fear Street: 1994,2021,https://letterboxd.com/film/fear-street-1994/,4.0,0
-Luca,2021,https://letterboxd.com/film/luca-2021/,4.0,0
-Plan B,2021,https://letterboxd.com/film/plan-b-2021/,3.5,0
-Cruella,2021,https://letterboxd.com/film/cruella/,2.0,0
-The Mitchells vs. the Machines,2021,https://letterboxd.com/film/the-mitchells-vs-the-machines/,4.0,0
-Thunder Force,2021,https://letterboxd.com/film/thunder-force/,1.0,0
-Peter Rabbit 2: The Runaway,2021,https://letterboxd.com/film/peter-rabbit-2-the-runaway/,3.0,0
-Godzilla vs. Kong,2021,https://letterboxd.com/film/godzilla-vs-kong/,1.0,0
-Zack Snyder's Justice League,2021,https://letterboxd.com/film/zack-snyders-justice-league/,3.5,0
-Raya and the Last Dragon,2021,https://letterboxd.com/film/raya-and-the-last-dragon/,2.5,0
-Petite Maman,2021,https://letterboxd.com/film/petite-maman/,3.5,0
-Tom & Jerry,2021,https://letterboxd.com/film/tom-jerry-2021/,2.5,0
-Wonder Woman 1984,2020,https://letterboxd.com/film/wonder-woman-1984/,2.0,0
-The Croods: A New Age,2020,https://letterboxd.com/film/the-croods-a-new-age/,3.5,0
-The Christmas Chronicles: Part Two,2020,https://letterboxd.com/film/the-christmas-chronicles-part-two/,2.5,0
-Over the Moon,2020,https://letterboxd.com/film/over-the-moon-2020/,1.5,0
-Soul,2020,https://letterboxd.com/film/soul-2020/,4.0,0
-Hubie Halloween,2020,https://letterboxd.com/film/hubie-halloween/,2.0,0
-Little Fish,2020,https://letterboxd.com/film/little-fish-2020/,4.5,0
-Jiang Ziya,2020,https://letterboxd.com/film/jiang-ziya/,2.5,0
-Enola Holmes,2020,https://letterboxd.com/film/enola-holmes/,2.5,0
-Wolfwalkers,2020,https://letterboxd.com/film/wolfwalkers/,2.5,0
-Nomadland,2020,https://letterboxd.com/film/nomadland/,2.5,0
-The Babysitter: Killer Queen,2020,https://letterboxd.com/film/the-babysitter-killer-queen/,2.5,0
-I'm Thinking of Ending Things,2020,https://letterboxd.com/film/im-thinking-of-ending-things/,2.5,0
-Phineas and Ferb the Movie: Candace Against the Universe,2020,https://letterboxd.com/film/phineas-and-ferb-the-movie-candace-against/,3.5,0
-Tenet,2020,https://letterboxd.com/film/tenet/,1.0,0
-#Alive,2020,https://letterboxd.com/film/alive-2020/,2.5,0
-Nobody Sleeps in the Woods Tonight,2020,https://letterboxd.com/film/nobody-sleeps-in-the-woods-tonight/,2.0,0
-Shiva Baby,2020,https://letterboxd.com/film/shiva-baby-2020/,3.0,0
-Trolls World Tour,2020,https://letterboxd.com/film/trolls-world-tour/,1.5,0
-Mulan,2020,https://letterboxd.com/film/mulan-2020/,2.0,0
-A Quiet Place Part II,2020,https://letterboxd.com/film/a-quiet-place-part-ii/,3.5,0
-The Invisible Man,2020,https://letterboxd.com/film/the-invisible-man-2020/,4.5,0
-Onward,2020,https://letterboxd.com/film/onward-2020/,3.5,0
-To All the Boys: P.S. I Still Love You,2020,https://letterboxd.com/film/to-all-the-boys-ps-i-still-love-you/,1.5,0
-The Father,2020,https://letterboxd.com/film/the-father-2020/,3.5,0
-Minari,2020,https://letterboxd.com/film/minari/,3.5,0
-Palm Springs,2020,https://letterboxd.com/film/palm-springs-2020/,3.5,0
-Sonic the Hedgehog,2020,https://letterboxd.com/film/sonic-the-hedgehog/,3.5,0
-Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn),2020,https://letterboxd.com/film/birds-of-prey-and-the-fantabulous-emancipation-of-one-harley-quinn/,3.0,0
-Masameer: The Movie,2020,https://letterboxd.com/film/masameer-the-movie/,1.5,0
-Dolittle,2020,https://letterboxd.com/film/dolittle/,2.0,0
-Ip Man 4: The Finale,2019,https://letterboxd.com/film/ip-man-4-the-finale/,3.5,0
-Cats,2019,https://letterboxd.com/film/cats-2019/,2.0,0
-Little Women,2019,https://letterboxd.com/film/little-women-2019/,4.0,0
-1917,2019,https://letterboxd.com/film/1917/,4.5,0
-Spies in Disguise,2019,https://letterboxd.com/film/spies-in-disguise/,2.5,0
-Jumanji: The Next Level,2019,https://letterboxd.com/film/jumanji-the-next-level/,4.5,0
-Charlie's Angels,2019,https://letterboxd.com/film/charlies-angels-2019/,2.0,0
-Frozen II,2019,https://letterboxd.com/film/frozen-2/,2.5,0
-Klaus,2019,https://letterboxd.com/film/klaus/,5.0,1
-Playing with Fire,2019,https://letterboxd.com/film/playing-with-fire-2019/,3.5,0
-Doctor Sleep,2019,https://letterboxd.com/film/doctor-sleep/,2.5,0
-El Camino: A Breaking Bad Movie,2019,https://letterboxd.com/film/el-camino-a-breaking-bad-movie/,4.0,0
-Zombieland: Double Tap,2019,https://letterboxd.com/film/zombieland-double-tap/,2.5,0
-Gemini Man,2019,https://letterboxd.com/film/gemini-man-2019/,1.5,0
-Maleficent: Mistress of Evil,2019,https://letterboxd.com/film/maleficent-mistress-of-evil/,2.5,0
+,,https://letterboxd.com/film/pig-2021/,3.5,0
+,,https://letterboxd.com/film/the-french-dispatch-of-the-liberty-kansas/,2.0,0
+,,https://letterboxd.com/film/the-summit-of-the-gods/,2.5,0
+,,https://letterboxd.com/film/fear-street-1978/,4.0,0
+,,https://letterboxd.com/film/the-worst-person-in-the-world/,3.0,0
+,,https://letterboxd.com/film/black-widow-2021/,2.0,0
+,,https://letterboxd.com/film/fear-street-1994/,4.0,0
+,,https://letterboxd.com/film/luca-2021/,4.0,0
+,,https://letterboxd.com/film/plan-b-2021/,3.5,0
+,,https://letterboxd.com/film/cruella/,2.0,0
+,,https://letterboxd.com/film/the-mitchells-vs-the-machines/,4.0,0
+,,https://letterboxd.com/film/thunder-force/,1.0,0
+,,https://letterboxd.com/film/peter-rabbit-2-the-runaway/,3.0,0
+,,https://letterboxd.com/film/godzilla-vs-kong/,1.0,0
+,,https://letterboxd.com/film/zack-snyders-justice-league/,3.5,0
+,,https://letterboxd.com/film/the-fallout/,3.0,0
+,,https://letterboxd.com/film/raya-and-the-last-dragon/,2.5,0
+,,https://letterboxd.com/film/petite-maman/,3.5,0
+,,https://letterboxd.com/film/tom-jerry-2021/,2.5,0
+,,https://letterboxd.com/film/wonder-woman-1984/,2.0,0
+,,https://letterboxd.com/film/the-croods-a-new-age/,3.5,0
+,,https://letterboxd.com/film/the-christmas-chronicles-part-two/,2.5,0
+,,https://letterboxd.com/film/over-the-moon-2020/,1.5,0
+,,https://letterboxd.com/film/soul-2020/,4.0,0
+,,https://letterboxd.com/film/hubie-halloween/,2.0,0
+,,https://letterboxd.com/film/little-fish-2020/,4.5,0
+,,https://letterboxd.com/film/jiang-ziya/,2.5,0
+,,https://letterboxd.com/film/enola-holmes/,2.5,0
+,,https://letterboxd.com/film/wolfwalkers/,2.5,0
+,,https://letterboxd.com/film/nomadland/,2.5,0
+,,https://letterboxd.com/film/the-babysitter-killer-queen/,2.5,0
+,,https://letterboxd.com/film/im-thinking-of-ending-things/,2.5,0
+,,https://letterboxd.com/film/tenet/,1.0,0
+,,https://letterboxd.com/film/shithouse/,1.5,0
+,,https://letterboxd.com/film/alive-2020/,2.5,0
+,,https://letterboxd.com/film/phineas-and-ferb-the-movie-candace-against/,3.5,0
+,,https://letterboxd.com/film/nobody-sleeps-in-the-woods-tonight/,2.0,0
+,,https://letterboxd.com/film/shiva-baby-2020/,3.0,0
+,,https://letterboxd.com/film/trolls-world-tour/,1.5,0
+,,https://letterboxd.com/film/mulan-2020/,2.0,0
+,,https://letterboxd.com/film/a-quiet-place-part-ii/,3.5,0
+,,https://letterboxd.com/film/the-invisible-man-2020/,4.5,0
+,,https://letterboxd.com/film/onward-2020/,3.5,0
+,,https://letterboxd.com/film/to-all-the-boys-ps-i-still-love-you/,1.5,0
+,,https://letterboxd.com/film/the-father-2020/,3.5,0
+,,https://letterboxd.com/film/minari/,3.5,0
+,,https://letterboxd.com/film/palm-springs-2020/,3.5,0
+,,https://letterboxd.com/film/sonic-the-hedgehog/,3.5,0
+,,https://letterboxd.com/film/birds-of-prey-and-the-fantabulous-emancipation-of-one-harley-quinn/,3.0,0
+,,https://letterboxd.com/film/black-bear/,2.0,0
+,,https://letterboxd.com/film/masameer-the-movie/,1.5,0
+,,https://letterboxd.com/film/dolittle/,2.0,0
+,,https://letterboxd.com/film/ip-man-4-the-finale/,3.5,0
+,,https://letterboxd.com/film/cats-2019/,2.0,0
+,,https://letterboxd.com/film/little-women-2019/,4.0,0
+,,https://letterboxd.com/film/1917/,4.5,0
+,,https://letterboxd.com/film/spies-in-disguise/,2.5,0
+,,https://letterboxd.com/film/jumanji-the-next-level/,4.5,0
+,,https://letterboxd.com/film/charlies-angels-2019/,2.0,0
+,,https://letterboxd.com/film/frozen-2/,2.5,0
+,,https://letterboxd.com/film/klaus/,5.0,1
+,,https://letterboxd.com/film/playing-with-fire-2019/,3.5,0
+,,https://letterboxd.com/film/doctor-sleep/,2.5,0
+,,https://letterboxd.com/film/el-camino-a-breaking-bad-movie/,4.0,0
+,,https://letterboxd.com/film/zombieland-double-tap/,2.5,0
+,,https://letterboxd.com/film/gemini-man-2019/,1.5,0
+,,https://letterboxd.com/film/maleficent-mistress-of-evil/,2.5,0
 A Shaun the Sheep Movie: Farmageddon,2019,https://letterboxd.com/film/a-shaun-the-sheep-movie-farmageddon/,3.0,0
 Tall Girl,2019,https://letterboxd.com/film/tall-girl/,0.5,0
 Jojo Rabbit,2019,https://letterboxd.com/film/jojo-rabbit/,5.0,1
@@ -437,30 +483,31 @@ Mary Poppins Returns,2018,https://letterboxd.com/film/mary-poppins-returns/,2.5,
 Aquaman,2018,https://letterboxd.com/film/aquaman-2018/,2.0,0
 The Christmas Chronicles,2018,https://letterboxd.com/film/the-christmas-chronicles/,3.0,0
 Bumblebee,2018,https://letterboxd.com/film/bumblebee/,2.5,0
-Instant Family,2018,https://letterboxd.com/film/instant-family/,4.0,0
-Fantastic Beasts: The Crimes of Grindelwald,2018,https://letterboxd.com/film/fantastic-beasts-the-crimes-of-grindelwald/,2.0,0
-The Grinch,2018,https://letterboxd.com/film/the-grinch/,4.0,1
-Ralph Breaks the Internet,2018,https://letterboxd.com/film/ralph-breaks-the-internet/,3.5,0
-The Nutcracker and the Four Realms,2018,https://letterboxd.com/film/the-nutcracker-and-the-four-realms/,1.0,0
-Master Z: Ip Man Legacy,2018,https://letterboxd.com/film/master-z-ip-man-legacy/,3.0,0
-Venom,2018,https://letterboxd.com/film/venom-2018/,2.0,0
-Smallfoot,2018,https://letterboxd.com/film/smallfoot/,3.5,0
-Johnny English Strikes Again,2018,https://letterboxd.com/film/johnny-english-strikes-again/,3.5,0
-Once Upon a Deadpool,2018,https://letterboxd.com/film/once-upon-a-deadpool/,3.0,0
-mid90s,2018,https://letterboxd.com/film/mid90s/,4.5,0
-Tumbbad,2018,https://letterboxd.com/film/tumbbad/,4.5,0
-The Favourite,2018,https://letterboxd.com/film/the-favourite/,3.5,0
-The Ballad of Buster Scruggs,2018,https://letterboxd.com/film/the-ballad-of-buster-scruggs/,3.0,0
-Little Italy,2018,https://letterboxd.com/film/little-italy-2018/,1.5,0
-To All the Boys I've Loved Before,2018,https://letterboxd.com/film/to-all-the-boys-ive-loved-before/,2.0,0
-Crazy Rich Asians,2018,https://letterboxd.com/film/crazy-rich-asians/,3.0,0
-The Meg,2018,https://letterboxd.com/film/the-meg/,3.0,0
-Mission: Impossible – Fallout,2018,https://letterboxd.com/film/mission-impossible-fallout/,4.5,0
-Mamma Mia! Here We Go Again,2018,https://letterboxd.com/film/mamma-mia-here-we-go-again/,2.0,0
-Skyscraper,2018,https://letterboxd.com/film/skyscraper-2018/,2.0,0
-Hotel Transylvania 3: Summer Vacation,2018,https://letterboxd.com/film/hotel-transylvania-3-summer-vacation/,2.0,0
-Ant-Man and the Wasp,2018,https://letterboxd.com/film/ant-man-and-the-wasp/,3.5,0
-Jurassic World: Fallen Kingdom,2018,https://letterboxd.com/film/jurassic-world-fallen-kingdom/,2.0,0
+,,https://letterboxd.com/film/instant-family/,4.0,0
+,,https://letterboxd.com/film/fantastic-beasts-the-crimes-of-grindelwald/,2.0,0
+,,https://letterboxd.com/film/the-grinch/,4.0,1
+,,https://letterboxd.com/film/ralph-breaks-the-internet/,3.5,0
+,,https://letterboxd.com/film/the-nutcracker-and-the-four-realms/,1.0,0
+,,https://letterboxd.com/film/master-z-ip-man-legacy/,3.0,0
+,,https://letterboxd.com/film/venom-2018/,2.0,0
+,,https://letterboxd.com/film/smallfoot/,3.5,0
+,,https://letterboxd.com/film/a-simple-favor/,3.0,0
+,,https://letterboxd.com/film/once-upon-a-deadpool/,3.0,0
+,,https://letterboxd.com/film/mid90s/,4.5,0
+,,https://letterboxd.com/film/tumbbad/,4.5,0
+,,https://letterboxd.com/film/the-favourite/,3.5,0
+,,https://letterboxd.com/film/the-ballad-of-buster-scruggs/,3.0,0
+,,https://letterboxd.com/film/johnny-english-strikes-again/,3.5,0
+,,https://letterboxd.com/film/little-italy-2018/,1.5,0
+,,https://letterboxd.com/film/to-all-the-boys-ive-loved-before/,2.0,0
+,,https://letterboxd.com/film/crazy-rich-asians/,3.0,0
+,,https://letterboxd.com/film/the-meg/,3.0,0
+,,https://letterboxd.com/film/mission-impossible-fallout/,4.5,0
+,,https://letterboxd.com/film/mamma-mia-here-we-go-again/,2.0,0
+,,https://letterboxd.com/film/skyscraper-2018/,2.0,0
+,,https://letterboxd.com/film/hotel-transylvania-3-summer-vacation/,2.0,0
+,,https://letterboxd.com/film/ant-man-and-the-wasp/,3.5,0
+,,https://letterboxd.com/film/jurassic-world-fallen-kingdom/,2.0,0
 Incredibles 2,2018,https://letterboxd.com/film/incredibles-2/,4.0,0
 Deadpool 2,2018,https://letterboxd.com/film/deadpool-2/,3.5,0
 BlacKkKlansman,2018,https://letterboxd.com/film/blackkklansman/,3.5,0
@@ -469,69 +516,70 @@ Rampage,2018,https://letterboxd.com/film/rampage-2018/,2.0,0
 Ready Player One,2018,https://letterboxd.com/film/ready-player-one/,3.5,0
 A Quiet Place,2018,https://letterboxd.com/film/a-quiet-place-2018/,4.0,0
 Tomb Raider,2018,https://letterboxd.com/film/tomb-raider/,2.5,0
-Isle of Dogs,2018,https://letterboxd.com/film/isle-of-dogs-2018/,2.5,0
-Peter Rabbit,2018,https://letterboxd.com/film/peter-rabbit/,3.5,0
-Black Panther,2018,https://letterboxd.com/film/black-panther/,4.0,0
-Hereditary,2018,https://letterboxd.com/film/hereditary/,2.0,0
-Early Man,2018,https://letterboxd.com/film/early-man/,3.5,0
-Eighth Grade,2018,https://letterboxd.com/film/eighth-grade/,4.0,0
-Searching,2018,https://letterboxd.com/film/searching-2018/,4.5,0
-Pitch Perfect 3,2017,https://letterboxd.com/film/pitch-perfect-3/,2.0,0
-Phantom Thread,2017,https://letterboxd.com/film/phantom-thread/,4.0,0
-The Greatest Showman,2017,https://letterboxd.com/film/the-greatest-showman/,4.5,0
-Jumanji: Welcome to the Jungle,2017,https://letterboxd.com/film/jumanji-welcome-to-the-jungle/,4.5,0
-Wonder,2017,https://letterboxd.com/film/wonder-2017/,2.5,0
-Ferdinand,2017,https://letterboxd.com/film/ferdinand/,2.5,0
-Ah Boys to Men 4,2017,https://letterboxd.com/film/ah-boys-to-men-4/,2.0,0
-Paddington 2,2017,https://letterboxd.com/film/paddington-2/,4.5,0
-Murder on the Orient Express,2017,https://letterboxd.com/film/murder-on-the-orient-express-2017/,4.0,0
-Justice League,2017,https://letterboxd.com/film/justice-league/,2.0,0
-Coco,2017,https://letterboxd.com/film/coco-2017/,4.5,0
-The Babysitter,2017,https://letterboxd.com/film/the-babysitter-2017/,2.5,0
-Blade Runner 2049,2017,https://letterboxd.com/film/blade-runner-2049/,3.5,1
-Thor: Ragnarok,2017,https://letterboxd.com/film/thor-ragnarok/,4.5,1
-1922,2017,https://letterboxd.com/film/1922-2017/,0.5,0
-Kingsman: The Golden Circle,2017,https://letterboxd.com/film/kingsman-the-golden-circle/,4.0,0
-Revenge,2017,https://letterboxd.com/film/revenge-2017/,3.5,0
-"I, Tonya",2017,https://letterboxd.com/film/i-tonya/,4.0,0
-It,2017,https://letterboxd.com/film/it-2017/,2.5,0
-"Three Billboards Outside Ebbing, Missouri",2017,https://letterboxd.com/film/three-billboards-outside-ebbing-missouri/,4.5,0
-Lady Bird,2017,https://letterboxd.com/film/lady-bird/,4.0,0
-The Shape of Water,2017,https://letterboxd.com/film/the-shape-of-water/,3.5,0
-First Reformed,2017,https://letterboxd.com/film/first-reformed/,2.0,0
-The Emoji Movie,2017,https://letterboxd.com/film/the-emoji-movie/,1.5,0
-Dunkirk,2017,https://letterboxd.com/film/dunkirk-2017/,3.0,0
-War for the Planet of the Apes,2017,https://letterboxd.com/film/war-for-the-planet-of-the-apes/,4.0,0
-Spider-Man: Homecoming,2017,https://letterboxd.com/film/spider-man-homecoming/,4.0,0
-Transformers: The Last Knight,2017,https://letterboxd.com/film/transformers-the-last-knight/,1.0,0
-The Big Bad Fox and Other Tales,2017,https://letterboxd.com/film/the-big-bad-fox-and-other-tales/,4.0,0
-Despicable Me 3,2017,https://letterboxd.com/film/despicable-me-3/,2.5,0
-Captain Underpants: The First Epic Movie,2017,https://letterboxd.com/film/captain-underpants-the-first-epic-movie/,4.5,1
-Good Time,2017,https://letterboxd.com/film/good-time/,3.5,0
-Cars 3,2017,https://letterboxd.com/film/cars-3/,2.5,0
-The Florida Project,2017,https://letterboxd.com/film/the-florida-project/,3.5,0
-The Mummy,2017,https://letterboxd.com/film/the-mummy-2017/,1.5,0
-The Rider,2017,https://letterboxd.com/film/the-rider/,2.5,0
-Diary of a Wimpy Kid: The Long Haul,2017,https://letterboxd.com/film/diary-of-a-wimpy-kid-the-long-haul/,1.0,0
-Baywatch,2017,https://letterboxd.com/film/baywatch/,3.0,0
-Wonder Woman,2017,https://letterboxd.com/film/wonder-woman-2017/,3.5,0
-Bad Genius,2017,https://letterboxd.com/film/bad-genius/,4.0,0
-Guardians of the Galaxy Vol. 2,2017,https://letterboxd.com/film/guardians-of-the-galaxy-vol-2/,4.0,0
-Sandy Wexler,2017,https://letterboxd.com/film/sandy-wexler/,2.0,0
-Ghost in the Shell,2017,https://letterboxd.com/film/ghost-in-the-shell-2017/,2.0,0
-Power Rangers,2017,https://letterboxd.com/film/power-rangers/,2.0,0
-The Boss Baby,2017,https://letterboxd.com/film/the-boss-baby/,1.5,0
-Baby Driver,2017,https://letterboxd.com/film/baby-driver/,3.5,0
-Beauty and the Beast,2017,https://letterboxd.com/film/beauty-and-the-beast-2017/,5.0,1
-Logan,2017,https://letterboxd.com/film/logan-2017/,4.0,0
-The Lego Batman Movie,2017,https://letterboxd.com/film/the-lego-batman-movie/,4.0,0
-John Wick: Chapter 2,2017,https://letterboxd.com/film/john-wick-chapter-2/,3.5,0
-Get Out,2017,https://letterboxd.com/film/get-out-2017/,5.0,1
-A Ghost Story,2017,https://letterboxd.com/film/a-ghost-story-2017/,2.5,0
-Call Me by Your Name,2017,https://letterboxd.com/film/call-me-by-your-name/,3.0,0
-The Big Sick,2017,https://letterboxd.com/film/the-big-sick/,3.0,0
-Passengers,2016,https://letterboxd.com/film/passengers-2016/,3.0,0
-Rogue One: A Star Wars Story,2016,https://letterboxd.com/film/rogue-one-a-star-wars-story/,3.0,0
+Game Night,2018,https://letterboxd.com/film/game-night/,3.5,0
+,,https://letterboxd.com/film/isle-of-dogs-2018/,2.5,0
+,,https://letterboxd.com/film/peter-rabbit/,3.5,0
+,,https://letterboxd.com/film/black-panther/,4.0,0
+,,https://letterboxd.com/film/hereditary/,2.0,0
+,,https://letterboxd.com/film/early-man/,3.5,0
+,,https://letterboxd.com/film/eighth-grade/,4.0,0
+,,https://letterboxd.com/film/searching-2018/,4.5,0
+,,https://letterboxd.com/film/pitch-perfect-3/,2.0,0
+,,https://letterboxd.com/film/phantom-thread/,4.0,0
+,,https://letterboxd.com/film/the-greatest-showman/,4.5,0
+,,https://letterboxd.com/film/jumanji-welcome-to-the-jungle/,4.5,0
+,,https://letterboxd.com/film/wonder-2017/,2.5,0
+,,https://letterboxd.com/film/ferdinand/,2.5,0
+,,https://letterboxd.com/film/ah-boys-to-men-4/,2.0,0
+,,https://letterboxd.com/film/paddington-2/,4.5,0
+,,https://letterboxd.com/film/murder-on-the-orient-express-2017/,4.0,0
+,,https://letterboxd.com/film/justice-league/,2.0,0
+,,https://letterboxd.com/film/coco-2017/,4.5,0
+,,https://letterboxd.com/film/the-babysitter-2017/,2.5,0
+,,https://letterboxd.com/film/thor-ragnarok/,4.5,1
+,,https://letterboxd.com/film/blade-runner-2049/,3.5,1
+,,https://letterboxd.com/film/1922-2017/,0.5,0
+,,https://letterboxd.com/film/kingsman-the-golden-circle/,4.0,0
+,,https://letterboxd.com/film/revenge-2017/,3.5,0
+,,https://letterboxd.com/film/i-tonya/,4.0,0
+,,https://letterboxd.com/film/it-2017/,2.5,0
+,,https://letterboxd.com/film/three-billboards-outside-ebbing-missouri/,4.5,0
+,,https://letterboxd.com/film/lady-bird/,4.0,0
+,,https://letterboxd.com/film/the-shape-of-water/,3.5,0
+,,https://letterboxd.com/film/first-reformed/,2.0,0
+,,https://letterboxd.com/film/the-emoji-movie/,1.5,0
+,,https://letterboxd.com/film/dunkirk-2017/,3.0,0
+,,https://letterboxd.com/film/war-for-the-planet-of-the-apes/,4.0,0
+,,https://letterboxd.com/film/spider-man-homecoming/,4.0,0
+,,https://letterboxd.com/film/transformers-the-last-knight/,1.0,0
+,,https://letterboxd.com/film/the-big-bad-fox-and-other-tales/,4.0,0
+,,https://letterboxd.com/film/despicable-me-3/,2.5,0
+,,https://letterboxd.com/film/captain-underpants-the-first-epic-movie/,4.5,1
+,,https://letterboxd.com/film/good-time/,3.5,0
+,,https://letterboxd.com/film/cars-3/,2.5,0
+,,https://letterboxd.com/film/the-florida-project/,4.0,0
+,,https://letterboxd.com/film/the-mummy-2017/,1.5,0
+,,https://letterboxd.com/film/the-rider/,2.5,0
+,,https://letterboxd.com/film/diary-of-a-wimpy-kid-the-long-haul/,1.0,0
+,,https://letterboxd.com/film/baywatch/,3.0,0
+,,https://letterboxd.com/film/wonder-woman-2017/,3.5,0
+,,https://letterboxd.com/film/bad-genius/,4.0,0
+,,https://letterboxd.com/film/sandy-wexler/,2.0,0
+,,https://letterboxd.com/film/guardians-of-the-galaxy-vol-2/,4.0,0
+,,https://letterboxd.com/film/ghost-in-the-shell-2017/,2.0,0
+,,https://letterboxd.com/film/power-rangers/,2.0,0
+,,https://letterboxd.com/film/the-boss-baby/,1.5,0
+,,https://letterboxd.com/film/baby-driver/,3.5,0
+,,https://letterboxd.com/film/beauty-and-the-beast-2017/,5.0,1
+,,https://letterboxd.com/film/logan-2017/,4.0,0
+,,https://letterboxd.com/film/the-lego-batman-movie/,4.0,0
+,,https://letterboxd.com/film/john-wick-chapter-2/,3.5,0
+,,https://letterboxd.com/film/get-out-2017/,5.0,1
+,,https://letterboxd.com/film/a-ghost-story-2017/,2.5,0
+,,https://letterboxd.com/film/call-me-by-your-name/,3.0,0
+,,https://letterboxd.com/film/the-big-sick/,3.0,0
+,,https://letterboxd.com/film/passengers-2016/,3.0,0
+,,https://letterboxd.com/film/rogue-one-a-star-wars-story/,3.0,0
 The Founder,2016,https://letterboxd.com/film/the-founder/,3.0,0
 Fantastic Beasts and Where to Find Them,2016,https://letterboxd.com/film/fantastic-beasts-and-where-to-find-them/,2.5,0
 Doctor Strange,2016,https://letterboxd.com/film/doctor-strange-2016/,3.5,0
@@ -539,138 +587,143 @@ Inferno,2016,https://letterboxd.com/film/inferno-2016/,1.5,0
 Moana,2016,https://letterboxd.com/film/moana-2016/,4.5,0
 Trolls,2016,https://letterboxd.com/film/trolls/,2.0,0
 Split,2016,https://letterboxd.com/film/split-2016/,4.0,0
-Storks,2016,https://letterboxd.com/film/storks/,2.5,0
-The Edge of Seventeen,2016,https://letterboxd.com/film/the-edge-of-seventeen/,4.5,0
-Sing,2016,https://letterboxd.com/film/sing-2016/,4.5,1
-Hacksaw Ridge,2016,https://letterboxd.com/film/hacksaw-ridge/,4.0,0
-Moonlight,2016,https://letterboxd.com/film/moonlight-2016/,4.5,0
-Arrival,2016,https://letterboxd.com/film/arrival-2016/,3.0,0
-La La Land,2016,https://letterboxd.com/film/la-la-land/,5.0,1
-Kubo and the Two Strings,2016,https://letterboxd.com/film/kubo-and-the-two-strings/,2.5,0
-Suicide Squad,2016,https://letterboxd.com/film/suicide-squad-2016/,2.0,0
-Ghostbusters,2016,https://letterboxd.com/film/ghostbusters-2016/,2.0,0
-Star Trek Beyond,2016,https://letterboxd.com/film/star-trek-beyond/,3.0,0
-Your Name.,2016,https://letterboxd.com/film/your-name/,3.5,0
-Ice Age: Collision Course,2016,https://letterboxd.com/film/ice-age-collision-course/,1.5,0
-The Secret Life of Pets,2016,https://letterboxd.com/film/the-secret-life-of-pets/,2.5,0
-Central Intelligence,2016,https://letterboxd.com/film/central-intelligence/,4.0,0
-Finding Dory,2016,https://letterboxd.com/film/finding-dory/,4.5,0
-Now You See Me 2,2016,https://letterboxd.com/film/now-you-see-me-2/,3.0,0
-Popstar: Never Stop Never Stopping,2016,https://letterboxd.com/film/popstar-never-stop-never-stopping/,4.5,0
-Warcraft,2016,https://letterboxd.com/film/warcraft/,2.0,0
-Teenage Mutant Ninja Turtles: Out of the Shadows,2016,https://letterboxd.com/film/teenage-mutant-ninja-turtles-out-of-the-shadows/,2.0,0
-Hell or High Water,2016,https://letterboxd.com/film/hell-or-high-water/,3.0,0
-My Life as a Zucchini,2016,https://letterboxd.com/film/my-life-as-a-zucchini/,4.5,0
-The Handmaiden,2016,https://letterboxd.com/film/the-handmaiden/,4.5,0
-Train to Busan,2016,https://letterboxd.com/film/train-to-busan/,4.0,0
-The Nice Guys,2016,https://letterboxd.com/film/the-nice-guys/,4.0,0
-X-Men: Apocalypse,2016,https://letterboxd.com/film/x-men-apocalypse/,2.5,0
-The Angry Birds Movie,2016,https://letterboxd.com/film/the-angry-birds-movie/,2.5,0
-Captain America: Civil War,2016,https://letterboxd.com/film/captain-america-civil-war/,4.0,0
-The Jungle Book,2016,https://letterboxd.com/film/the-jungle-book-2016/,4.5,0
-Sausage Party,2016,https://letterboxd.com/film/sausage-party/,3.0,0
-Batman v Superman: Dawn of Justice,2016,https://letterboxd.com/film/batman-v-superman-dawn-of-justice/,2.0,0
-10 Cloverfield Lane,2016,https://letterboxd.com/film/10-cloverfield-lane/,3.0,0
-Grimsby,2016,https://letterboxd.com/film/grimsby/,3.5,0
-Gods of Egypt,2016,https://letterboxd.com/film/gods-of-egypt/,2.0,0
-The Mermaid,2016,https://letterboxd.com/film/the-mermaid-2016/,4.0,0
-Deadpool,2016,https://letterboxd.com/film/deadpool/,4.0,0
-Zootopia,2016,https://letterboxd.com/film/zootopia/,5.0,1
-The Finest Hours,2016,https://letterboxd.com/film/the-finest-hours-2016/,2.5,0
-Manchester by the Sea,2016,https://letterboxd.com/film/manchester-by-the-sea/,2.5,0
-Kung Fu Panda 3,2016,https://letterboxd.com/film/kung-fu-panda-3/,4.0,0
-Swiss Army Man,2016,https://letterboxd.com/film/swiss-army-man/,4.0,0
-Hunt for the Wilderpeople,2016,https://letterboxd.com/film/hunt-for-the-wilderpeople/,4.5,0
-Ip Man 3,2015,https://letterboxd.com/film/ip-man-3/,3.5,0
-The Revenant,2015,https://letterboxd.com/film/the-revenant-2015/,3.0,0
-Star Wars: The Force Awakens,2015,https://letterboxd.com/film/star-wars-the-force-awakens/,3.0,0
-The Hateful Eight,2015,https://letterboxd.com/film/the-hateful-eight/,4.0,0
-The Big Short,2015,https://letterboxd.com/film/the-big-short/,3.5,0
-The Good Dinosaur,2015,https://letterboxd.com/film/the-good-dinosaur/,2.5,0
-The Hunger Games: Mockingjay – Part 2,2015,https://letterboxd.com/film/the-hunger-games-mockingjay-part-2/,3.0,0
-Spectre,2015,https://letterboxd.com/film/spectre-2015/,4.0,0
-The Peanuts Movie,2015,https://letterboxd.com/film/the-peanuts-movie/,2.5,0
-Invisible Sister,2015,https://letterboxd.com/film/invisible-sister/,1.5,0
-Hotel Transylvania 2,2015,https://letterboxd.com/film/hotel-transylvania-2/,2.5,0
-Regression,2015,https://letterboxd.com/film/regression/,2.5,0
-The Intern,2015,https://letterboxd.com/film/the-intern-2015/,4.0,0
-Colonia,2015,https://letterboxd.com/film/colonia/,2.0,0
-The Martian,2015,https://letterboxd.com/film/the-martian/,4.0,0
-Room,2015,https://letterboxd.com/film/room-2015/,4.0,0
-Goosebumps,2015,https://letterboxd.com/film/goosebumps/,2.0,0
-Fantastic Four,2015,https://letterboxd.com/film/fantastic-four/,1.0,0
-Mission: Impossible – Rogue Nation,2015,https://letterboxd.com/film/mission-impossible-rogue-nation/,4.5,0
-Pixels,2015,https://letterboxd.com/film/pixels-2015/,3.5,0
+The Invisible Guest,2016,https://letterboxd.com/film/the-invisible-guest/,4.0,0
+,,https://letterboxd.com/film/storks/,2.5,0
+,,https://letterboxd.com/film/the-edge-of-seventeen/,4.5,0
+,,https://letterboxd.com/film/sing-2016/,4.5,1
+,,https://letterboxd.com/film/hacksaw-ridge/,4.0,0
+,,https://letterboxd.com/film/moonlight-2016/,4.5,0
+,,https://letterboxd.com/film/arrival-2016/,3.0,0
+,,https://letterboxd.com/film/la-la-land/,5.0,1
+,,https://letterboxd.com/film/kubo-and-the-two-strings/,2.5,0
+,,https://letterboxd.com/film/war-dogs-2016/,3.5,0
+,,https://letterboxd.com/film/suicide-squad-2016/,2.0,0
+,,https://letterboxd.com/film/ghostbusters-2016/,2.0,0
+,,https://letterboxd.com/film/star-trek-beyond/,3.0,0
+,,https://letterboxd.com/film/your-name/,3.5,0
+,,https://letterboxd.com/film/ice-age-collision-course/,1.5,0
+,,https://letterboxd.com/film/the-secret-life-of-pets/,2.5,0
+,,https://letterboxd.com/film/central-intelligence/,4.0,0
+,,https://letterboxd.com/film/finding-dory/,4.5,0
+,,https://letterboxd.com/film/now-you-see-me-2/,3.0,0
+,,https://letterboxd.com/film/popstar-never-stop-never-stopping/,4.5,0
+,,https://letterboxd.com/film/warcraft/,2.0,0
+,,https://letterboxd.com/film/teenage-mutant-ninja-turtles-out-of-the-shadows/,2.0,0
+,,https://letterboxd.com/film/hell-or-high-water/,3.0,0
+,,https://letterboxd.com/film/my-life-as-a-zucchini/,4.5,0
+,,https://letterboxd.com/film/the-handmaiden/,4.5,0
+,,https://letterboxd.com/film/train-to-busan/,4.0,0
+,,https://letterboxd.com/film/the-nice-guys/,4.0,0
+,,https://letterboxd.com/film/x-men-apocalypse/,2.5,0
+,,https://letterboxd.com/film/the-angry-birds-movie/,2.5,0
+,,https://letterboxd.com/film/captain-america-civil-war/,4.0,0
+,,https://letterboxd.com/film/the-jungle-book-2016/,4.5,0
+,,https://letterboxd.com/film/sausage-party/,3.0,0
+,,https://letterboxd.com/film/batman-v-superman-dawn-of-justice/,2.0,0
+,,https://letterboxd.com/film/10-cloverfield-lane/,3.0,0
+,,https://letterboxd.com/film/grimsby/,3.5,0
+,,https://letterboxd.com/film/gods-of-egypt/,2.0,0
+,,https://letterboxd.com/film/the-mermaid-2016/,4.0,0
+,,https://letterboxd.com/film/deadpool/,4.0,0
+,,https://letterboxd.com/film/zootopia/,5.0,1
+,,https://letterboxd.com/film/the-finest-hours-2016/,2.5,0
+,,https://letterboxd.com/film/sing-street/,2.5,0
+,,https://letterboxd.com/film/manchester-by-the-sea/,2.5,0
+,,https://letterboxd.com/film/kung-fu-panda-3/,4.0,0
+,,https://letterboxd.com/film/swiss-army-man/,4.0,0
+,,https://letterboxd.com/film/hunt-for-the-wilderpeople/,4.5,0
+,,https://letterboxd.com/film/ip-man-3/,3.5,0
+,,https://letterboxd.com/film/the-revenant-2015/,3.0,0
+,,https://letterboxd.com/film/star-wars-the-force-awakens/,3.0,0
+,,https://letterboxd.com/film/the-hateful-eight/,4.0,0
+,,https://letterboxd.com/film/the-big-short/,3.5,0
+,,https://letterboxd.com/film/the-good-dinosaur/,2.5,0
+,,https://letterboxd.com/film/the-hunger-games-mockingjay-part-2/,3.0,0
+,,https://letterboxd.com/film/spectre-2015/,4.0,0
+,,https://letterboxd.com/film/the-peanuts-movie/,2.5,0
+,,https://letterboxd.com/film/invisible-sister/,1.5,0
+,,https://letterboxd.com/film/hotel-transylvania-2/,2.5,0
+,,https://letterboxd.com/film/regression/,2.5,0
+,,https://letterboxd.com/film/the-intern-2015/,4.0,0
+,,https://letterboxd.com/film/colonia/,2.0,0
+,,https://letterboxd.com/film/the-martian/,4.0,0
+,,https://letterboxd.com/film/room-2015/,4.0,0
+,,https://letterboxd.com/film/goosebumps/,2.0,0
+,,https://letterboxd.com/film/fantastic-four/,1.0,0
+,,https://letterboxd.com/film/mission-impossible-rogue-nation/,4.5,0
+,,https://letterboxd.com/film/pixels-2015/,3.5,0
 Ant-Man,2015,https://letterboxd.com/film/ant-man/,4.0,0
 Ted 2,2015,https://letterboxd.com/film/ted-2/,3.0,0
+April and the Extraordinary World,2015,https://letterboxd.com/film/april-and-the-extraordinary-world/,2.0,0
 Minions,2015,https://letterboxd.com/film/minions/,2.5,0
 Jurassic World,2015,https://letterboxd.com/film/jurassic-world/,4.0,0
 San Andreas,2015,https://letterboxd.com/film/san-andreas/,2.0,0
 Mustang,2015,https://letterboxd.com/film/mustang-2015/,4.0,0
 Inside Out,2015,https://letterboxd.com/film/inside-out-2015/,4.5,0
-Carol,2015,https://letterboxd.com/film/carol-2015/,3.5,0
-The Lobster,2015,https://letterboxd.com/film/the-lobster/,3.0,0
-Mad Max: Fury Road,2015,https://letterboxd.com/film/mad-max-fury-road/,4.0,0
-Pitch Perfect 2,2015,https://letterboxd.com/film/pitch-perfect-2/,2.0,0
-Spy,2015,https://letterboxd.com/film/spy/,4.5,0
-Avengers: Age of Ultron,2015,https://letterboxd.com/film/avengers-age-of-ultron/,3.0,0
-The Age of Adaline,2015,https://letterboxd.com/film/the-age-of-adaline/,1.5,0
-Paul Blart: Mall Cop 2,2015,https://letterboxd.com/film/paul-blart-mall-cop-2/,2.5,0
-Home,2015,https://letterboxd.com/film/home-2015/,2.0,0
-Ah Boys to Men 3: Frogmen,2015,https://letterboxd.com/film/ah-boys-to-men-3-frogmen/,4.0,1
-Focus,2015,https://letterboxd.com/film/focus-2015/,3.0,0
-The SpongeBob Movie: Sponge Out of Water,2015,https://letterboxd.com/film/the-spongebob-movie-sponge-out-of-water/,1.5,0
-Brooklyn,2015,https://letterboxd.com/film/brooklyn/,4.0,0
-Me and Earl and the Dying Girl,2015,https://letterboxd.com/film/me-and-earl-and-the-dying-girl/,3.5,0
-Shaun the Sheep Movie,2015,https://letterboxd.com/film/shaun-the-sheep-movie/,4.5,0
-Tangerine,2015,https://letterboxd.com/film/tangerine/,3.5,0
-The Witch,2015,https://letterboxd.com/film/the-witch-2015/,0.5,0
-Ex Machina,2015,https://letterboxd.com/film/ex-machina-2015/,4.5,0
-Kingsman: The Secret Service,2014,https://letterboxd.com/film/kingsman-the-secret-service/,4.0,0
-Night at the Museum: Secret of the Tomb,2014,https://letterboxd.com/film/night-at-the-museum-secret-of-the-tomb/,2.5,0
-Paddington,2014,https://letterboxd.com/film/paddington/,4.0,0
-Dumb and Dumber To,2014,https://letterboxd.com/film/dumb-and-dumber-to/,2.5,0
-The Hunger Games: Mockingjay – Part 1,2014,https://letterboxd.com/film/the-hunger-games-mockingjay-part-1/,3.0,0
-Pants on Fire,2014,https://letterboxd.com/film/pants-on-fire/,2.0,0
-Penguins of Madagascar,2014,https://letterboxd.com/film/penguins-of-madagascar-2014/,2.5,0
-Interstellar,2014,https://letterboxd.com/film/interstellar/,4.0,0
-Big Hero 6,2014,https://letterboxd.com/film/big-hero-6/,4.0,0
-The Book of Life,2014,https://letterboxd.com/film/the-book-of-life-2014/,2.5,0
-Gone Girl,2014,https://letterboxd.com/film/gone-girl/,4.0,0
-John Wick,2014,https://letterboxd.com/film/john-wick/,3.0,0
-The Maze Runner,2014,https://letterboxd.com/film/the-maze-runner/,3.5,0
-The Theory of Everything,2014,https://letterboxd.com/film/the-theory-of-everything-2014/,2.5,0
-Nightcrawler,2014,https://letterboxd.com/film/nightcrawler/,3.0,0
-Birdman or (The Unexpected Virtue of Ignorance),2014,https://letterboxd.com/film/birdman-or-the-unexpected-virtue-of-ignorance/,3.5,0
-Guardians of the Galaxy,2014,https://letterboxd.com/film/guardians-of-the-galaxy/,4.0,0
-Teenage Mutant Ninja Turtles,2014,https://letterboxd.com/film/teenage-mutant-ninja-turtles-2014/,2.5,0
-Lucy,2014,https://letterboxd.com/film/lucy-2014/,2.0,0
-Dawn of the Planet of the Apes,2014,https://letterboxd.com/film/dawn-of-the-planet-of-the-apes/,4.0,0
-Transformers: Age of Extinction,2014,https://letterboxd.com/film/transformers-age-of-extinction/,2.5,0
-Song of the Sea,2014,https://letterboxd.com/film/song-of-the-sea/,4.5,0
-22 Jump Street,2014,https://letterboxd.com/film/22-jump-street/,3.5,0
-Maleficent,2014,https://letterboxd.com/film/maleficent/,3.0,0
-Edge of Tomorrow,2014,https://letterboxd.com/film/edge-of-tomorrow/,4.0,0
-How to Train Your Dragon 2,2014,https://letterboxd.com/film/how-to-train-your-dragon-2/,3.5,0
-X-Men: Days of Future Past,2014,https://letterboxd.com/film/x-men-days-of-future-past/,4.0,0
-The Amazing Spider-Man 2,2014,https://letterboxd.com/film/the-amazing-spider-man-2/,2.5,0
-Rio 2,2014,https://letterboxd.com/film/rio-2/,2.5,0
-Divergent,2014,https://letterboxd.com/film/divergent/,2.5,0
-Captain America: The Winter Soldier,2014,https://letterboxd.com/film/captain-america-the-winter-soldier/,4.0,0
-Noah,2014,https://letterboxd.com/film/noah/,2.0,0
-Chef,2014,https://letterboxd.com/film/chef/,3.0,0
-Mr. Peabody & Sherman,2014,https://letterboxd.com/film/mr-peabody-sherman/,3.5,0
-The Grand Budapest Hotel,2014,https://letterboxd.com/film/the-grand-budapest-hotel/,4.0,0
-The Lego Movie,2014,https://letterboxd.com/film/the-lego-movie/,3.5,0
-What We Do in the Shadows,2014,https://letterboxd.com/film/what-we-do-in-the-shadows/,4.5,1
-Whiplash,2014,https://letterboxd.com/film/whiplash-2014/,4.5,0
-The Nut Job,2014,https://letterboxd.com/film/the-nut-job/,2.0,0
-The Wolf of Wall Street,2013,https://letterboxd.com/film/the-wolf-of-wall-street/,5.0,1
-Frozen,2013,https://letterboxd.com/film/frozen-2013/,4.0,0
-The Hunger Games: Catching Fire,2013,https://letterboxd.com/film/the-hunger-games-catching-fire/,4.0,0
-Thor: The Dark World,2013,https://letterboxd.com/film/thor-the-dark-world/,2.5,0
-Free Birds,2013,https://letterboxd.com/film/free-birds/,2.5,0
-Her,2013,https://letterboxd.com/film/her/,4.0,0
+,,https://letterboxd.com/film/carol-2015/,3.5,0
+,,https://letterboxd.com/film/the-lobster/,3.0,0
+,,https://letterboxd.com/film/mad-max-fury-road/,4.0,0
+,,https://letterboxd.com/film/pitch-perfect-2/,2.0,0
+,,https://letterboxd.com/film/spy/,4.5,0
+,,https://letterboxd.com/film/the-age-of-adaline/,1.5,0
+,,https://letterboxd.com/film/avengers-age-of-ultron/,3.0,0
+,,https://letterboxd.com/film/paul-blart-mall-cop-2/,2.5,0
+,,https://letterboxd.com/film/home-2015/,2.0,0
+,,https://letterboxd.com/film/ah-boys-to-men-3-frogmen/,4.0,1
+,,https://letterboxd.com/film/focus-2015/,3.0,0
+,,https://letterboxd.com/film/the-spongebob-movie-sponge-out-of-water/,1.5,0
+,,https://letterboxd.com/film/brooklyn/,4.0,0
+,,https://letterboxd.com/film/me-and-earl-and-the-dying-girl/,3.5,0
+,,https://letterboxd.com/film/shaun-the-sheep-movie/,4.5,0
+,,https://letterboxd.com/film/tangerine/,3.5,0
+,,https://letterboxd.com/film/the-witch-2015/,0.5,0
+,,https://letterboxd.com/film/ex-machina-2015/,4.5,0
+,,https://letterboxd.com/film/kingsman-the-secret-service/,4.0,0
+,,https://letterboxd.com/film/night-at-the-museum-secret-of-the-tomb/,2.5,0
+,,https://letterboxd.com/film/paddington/,4.0,0
+,,https://letterboxd.com/film/dumb-and-dumber-to/,2.5,0
+,,https://letterboxd.com/film/the-hunger-games-mockingjay-part-1/,3.0,0
+,,https://letterboxd.com/film/pants-on-fire/,2.0,0
+,,https://letterboxd.com/film/penguins-of-madagascar-2014/,2.5,0
+,,https://letterboxd.com/film/big-hero-6/,4.0,0
+,,https://letterboxd.com/film/interstellar/,4.0,0
+,,https://letterboxd.com/film/the-book-of-life-2014/,2.5,0
+,,https://letterboxd.com/film/gone-girl/,4.0,0
+,,https://letterboxd.com/film/john-wick/,3.0,0
+,,https://letterboxd.com/film/the-maze-runner/,3.5,0
+,,https://letterboxd.com/film/the-theory-of-everything-2014/,2.5,0
+,,https://letterboxd.com/film/nightcrawler/,3.0,0
+,,https://letterboxd.com/film/birdman-or-the-unexpected-virtue-of-ignorance/,3.5,0
+,,https://letterboxd.com/film/teenage-mutant-ninja-turtles-2014/,2.5,0
+,,https://letterboxd.com/film/lucy-2014/,2.0,0
+,,https://letterboxd.com/film/guardians-of-the-galaxy/,4.0,0
+,,https://letterboxd.com/film/dawn-of-the-planet-of-the-apes/,4.0,0
+,,https://letterboxd.com/film/transformers-age-of-extinction/,2.5,0
+,,https://letterboxd.com/film/song-of-the-sea/,4.5,0
+,,https://letterboxd.com/film/22-jump-street/,3.5,0
+,,https://letterboxd.com/film/maleficent/,3.0,0
+,,https://letterboxd.com/film/edge-of-tomorrow/,4.0,0
+,,https://letterboxd.com/film/it-follows/,2.0,0
+,,https://letterboxd.com/film/how-to-train-your-dragon-2/,3.5,0
+,,https://letterboxd.com/film/x-men-days-of-future-past/,4.0,0
+,,https://letterboxd.com/film/the-amazing-spider-man-2/,2.5,0
+,,https://letterboxd.com/film/rio-2/,2.5,0
+,,https://letterboxd.com/film/divergent/,2.5,0
+,,https://letterboxd.com/film/captain-america-the-winter-soldier/,4.0,0
+,,https://letterboxd.com/film/noah/,2.0,0
+,,https://letterboxd.com/film/chef/,3.0,0
+,,https://letterboxd.com/film/mr-peabody-sherman/,3.5,0
+,,https://letterboxd.com/film/the-grand-budapest-hotel/,4.0,0
+,,https://letterboxd.com/film/the-lego-movie/,3.5,0
+,,https://letterboxd.com/film/what-we-do-in-the-shadows/,4.5,1
+,,https://letterboxd.com/film/whiplash-2014/,4.5,0
+,,https://letterboxd.com/film/the-nut-job/,2.0,0
+,,https://letterboxd.com/film/the-wolf-of-wall-street/,4.5,1
+,,https://letterboxd.com/film/frozen-2013/,4.0,0
+,,https://letterboxd.com/film/the-hunger-games-catching-fire/,4.0,0
+,,https://letterboxd.com/film/thor-the-dark-world/,2.5,0
+,,https://letterboxd.com/film/free-birds/,2.5,0
+,,https://letterboxd.com/film/her/,4.0,0
 The Secret Life of Walter Mitty,2013,https://letterboxd.com/film/the-secret-life-of-walter-mitty-2013/,3.5,0
 Captain Phillips,2013,https://letterboxd.com/film/captain-phillips/,4.5,0
 Cloudy with a Chance of Meatballs 2,2013,https://letterboxd.com/film/cloudy-with-a-chance-of-meatballs-2/,3.0,0
@@ -687,477 +740,494 @@ Grown Ups 2,2013,https://letterboxd.com/film/grown-ups-2/,1.5,0
 The World's End,2013,https://letterboxd.com/film/the-worlds-end/,3.5,0
 About Time,2013,https://letterboxd.com/film/about-time/,4.5,0
 Despicable Me 2,2013,https://letterboxd.com/film/despicable-me-2/,3.0,0
-Man of Steel,2013,https://letterboxd.com/film/man-of-steel/,3.0,0
-The Conjuring,2013,https://letterboxd.com/film/the-conjuring/,2.0,0
-Monsters University,2013,https://letterboxd.com/film/monsters-university/,3.5,0
-This Is the End,2013,https://letterboxd.com/film/this-is-the-end/,3.0,0
-Now You See Me,2013,https://letterboxd.com/film/now-you-see-me/,2.5,0
-Turbo,2013,https://letterboxd.com/film/turbo/,2.5,0
-Ilo Ilo,2013,https://letterboxd.com/film/ilo-ilo/,3.0,0
-The Bling Ring,2013,https://letterboxd.com/film/the-bling-ring/,1.5,0
-Epic,2013,https://letterboxd.com/film/epic/,2.0,0
-Star Trek Into Darkness,2013,https://letterboxd.com/film/star-trek-into-darkness/,4.0,0
-The Great Gatsby,2013,https://letterboxd.com/film/the-great-gatsby-2013/,2.0,0
-Iron Man 3,2013,https://letterboxd.com/film/iron-man-3/,3.0,0
-The Croods,2013,https://letterboxd.com/film/the-croods/,4.5,1
-Escape from Planet Earth,2013,https://letterboxd.com/film/escape-from-planet-earth/,2.0,0
-Journey to the West: Conquering the Demons,2013,https://letterboxd.com/film/journey-to-the-west-conquering-the-demons/,4.5,1
-Ah Boys To Men 2,2013,https://letterboxd.com/film/ah-boys-to-men-2/,3.5,0
-Before Midnight,2013,https://letterboxd.com/film/before-midnight/,4.5,0
-Fruitvale Station,2013,https://letterboxd.com/film/fruitvale-station/,2.0,0
-Django Unchained,2012,https://letterboxd.com/film/django-unchained/,5.0,1
-Rise of the Guardians,2012,https://letterboxd.com/film/rise-of-the-guardians/,4.0,0
-Ah Boys To Men,2012,https://letterboxd.com/film/ah-boys-to-men/,3.5,0
-Wreck-It Ralph,2012,https://letterboxd.com/film/wreck-it-ralph/,4.5,1
-Skyfall,2012,https://letterboxd.com/film/skyfall/,4.5,1
-Life of Pi,2012,https://letterboxd.com/film/life-of-pi/,4.0,0
-Pitch Perfect,2012,https://letterboxd.com/film/pitch-perfect/,4.0,0
-The Perks of Being a Wallflower,2012,https://letterboxd.com/film/the-perks-of-being-a-wallflower/,3.5,0
-Hotel Transylvania,2012,https://letterboxd.com/film/hotel-transylvania/,2.5,0
-Seven Psychopaths,2012,https://letterboxd.com/film/seven-psychopaths/,2.5,0
-Spring Breakers,2012,https://letterboxd.com/film/spring-breakers/,3.5,0
-It's Such a Beautiful Day,2012,https://letterboxd.com/film/its-such-a-beautiful-day/,3.5,0
-ParaNorman,2012,https://letterboxd.com/film/paranorman/,3.0,0
-Diary of a Wimpy Kid: Dog Days,2012,https://letterboxd.com/film/diary-of-a-wimpy-kid-dog-days/,3.0,0
-The Dark Knight Rises,2012,https://letterboxd.com/film/the-dark-knight-rises/,3.5,0
-The Amazing Spider-Man,2012,https://letterboxd.com/film/the-amazing-spider-man/,3.0,0
-Ted,2012,https://letterboxd.com/film/ted/,3.5,0
-Brave,2012,https://letterboxd.com/film/brave-2012/,3.5,0
-The Suicide Shop,2012,https://letterboxd.com/film/the-suicide-shop/,3.5,0
-Ernest & Celestine,2012,https://letterboxd.com/film/ernest-celestine/,4.0,0
-The Hunt,2012,https://letterboxd.com/film/the-hunt-2012/,3.5,0
-Madagascar 3: Europe's Most Wanted,2012,https://letterboxd.com/film/madagascar-3-europes-most-wanted/,2.5,0
-Moonrise Kingdom,2012,https://letterboxd.com/film/moonrise-kingdom/,4.0,0
-The Dictator,2012,https://letterboxd.com/film/the-dictator-2012/,2.5,0
-Men in Black 3,2012,https://letterboxd.com/film/men-in-black-3/,3.5,0
-The Avengers,2012,https://letterboxd.com/film/the-avengers-2012/,4.0,0
-Mirror Mirror,2012,https://letterboxd.com/film/mirror-mirror-2012/,3.0,0
-21 Jump Street,2012,https://letterboxd.com/film/21-jump-street/,4.0,0
-The Pirates! In an Adventure with Scientists!,2012,https://letterboxd.com/film/the-pirates-in-an-adventure-with-scientists/,4.5,1
-The Hunger Games,2012,https://letterboxd.com/film/the-hunger-games/,4.0,0
-A Thousand Words,2012,https://letterboxd.com/film/a-thousand-words/,2.5,0
-The Lorax,2012,https://letterboxd.com/film/the-lorax-2012/,3.0,0
-Journey 2: The Mysterious Island,2012,https://letterboxd.com/film/journey-2-the-mysterious-island/,1.0,0
-The Cabin in the Woods,2011,https://letterboxd.com/film/the-cabin-in-the-woods/,4.0,0
-Mission: Impossible – Ghost Protocol,2011,https://letterboxd.com/film/mission-impossible-ghost-protocol/,4.0,0
-Arthur Christmas,2011,https://letterboxd.com/film/arthur-christmas/,2.5,0
-Max Adventures: The Movie,2011,https://letterboxd.com/film/max-adventures-the-movie/,3.0,0
-Puss in Boots,2011,https://letterboxd.com/film/puss-in-boots/,4.0,0
+,,https://letterboxd.com/film/man-of-steel/,3.0,0
+,,https://letterboxd.com/film/the-conjuring/,2.0,0
+,,https://letterboxd.com/film/monsters-university/,3.5,0
+,,https://letterboxd.com/film/this-is-the-end/,3.0,0
+,,https://letterboxd.com/film/now-you-see-me/,2.5,0
+,,https://letterboxd.com/film/turbo/,2.5,0
+,,https://letterboxd.com/film/ilo-ilo/,3.0,0
+,,https://letterboxd.com/film/the-bling-ring/,1.5,0
+,,https://letterboxd.com/film/epic/,2.0,0
+,,https://letterboxd.com/film/star-trek-into-darkness/,4.0,0
+,,https://letterboxd.com/film/the-great-gatsby-2013/,2.0,0
+,,https://letterboxd.com/film/iron-man-3/,3.0,0
+,,https://letterboxd.com/film/the-croods/,4.5,1
+,,https://letterboxd.com/film/escape-from-planet-earth/,2.0,0
+,,https://letterboxd.com/film/journey-to-the-west-conquering-the-demons/,4.5,1
+,,https://letterboxd.com/film/ah-boys-to-men-2/,3.5,0
+,,https://letterboxd.com/film/before-midnight/,4.5,0
+,,https://letterboxd.com/film/fruitvale-station/,2.0,0
+,,https://letterboxd.com/film/django-unchained/,5.0,1
+,,https://letterboxd.com/film/rise-of-the-guardians/,4.0,0
+,,https://letterboxd.com/film/ah-boys-to-men/,3.5,0
+,,https://letterboxd.com/film/wreck-it-ralph/,4.5,1
+,,https://letterboxd.com/film/skyfall/,4.5,1
+,,https://letterboxd.com/film/life-of-pi/,4.0,0
+,,https://letterboxd.com/film/pitch-perfect/,4.0,0
+,,https://letterboxd.com/film/the-perks-of-being-a-wallflower/,3.5,0
+,,https://letterboxd.com/film/hotel-transylvania/,2.5,0
+,,https://letterboxd.com/film/seven-psychopaths/,2.5,0
+,,https://letterboxd.com/film/spring-breakers/,3.5,0
+,,https://letterboxd.com/film/its-such-a-beautiful-day/,3.5,0
+,,https://letterboxd.com/film/paranorman/,3.0,0
+,,https://letterboxd.com/film/diary-of-a-wimpy-kid-dog-days/,3.0,0
+,,https://letterboxd.com/film/the-dark-knight-rises/,3.5,0
+,,https://letterboxd.com/film/the-amazing-spider-man/,3.0,0
+,,https://letterboxd.com/film/ted/,3.5,0
+,,https://letterboxd.com/film/brave-2012/,3.5,0
+,,https://letterboxd.com/film/the-suicide-shop/,3.5,0
+,,https://letterboxd.com/film/ernest-celestine/,4.0,0
+,,https://letterboxd.com/film/the-hunt-2012/,3.5,0
+,,https://letterboxd.com/film/madagascar-3-europes-most-wanted/,3.5,0
+,,https://letterboxd.com/film/moonrise-kingdom/,4.0,0
+,,https://letterboxd.com/film/the-dictator-2012/,2.5,0
+,,https://letterboxd.com/film/men-in-black-3/,3.5,0
+,,https://letterboxd.com/film/the-avengers-2012/,4.0,0
+,,https://letterboxd.com/film/mirror-mirror-2012/,3.0,0
+,,https://letterboxd.com/film/21-jump-street/,4.0,0
+,,https://letterboxd.com/film/the-pirates-in-an-adventure-with-scientists/,4.5,1
+,,https://letterboxd.com/film/the-hunger-games/,4.0,0
+,,https://letterboxd.com/film/starlet/,3.5,0
+,,https://letterboxd.com/film/a-thousand-words/,2.5,0
+,,https://letterboxd.com/film/the-lorax-2012/,3.0,0
+,,https://letterboxd.com/film/journey-2-the-mysterious-island/,1.0,0
+,,https://letterboxd.com/film/the-cabin-in-the-woods/,4.0,0
+,,https://letterboxd.com/film/mission-impossible-ghost-protocol/,4.0,0
+,,https://letterboxd.com/film/arthur-christmas/,2.5,0
+,,https://letterboxd.com/film/puss-in-boots/,4.0,0
 In Time,2011,https://letterboxd.com/film/in-time/,3.0,0
+A Monster in Paris,2011,https://letterboxd.com/film/a-monster-in-paris/,3.0,0
 Real Steel,2011,https://letterboxd.com/film/real-steel/,3.5,0
-The Intouchables,2011,https://letterboxd.com/film/the-intouchables/,5.0,1
+The Intouchables,2011,https://letterboxd.com/film/the-intouchables/,4.5,1
 Silenced,2011,https://letterboxd.com/film/silenced/,4.5,0
-Johnny English Reborn,2011,https://letterboxd.com/film/johnny-english-reborn/,3.0,0
-Phineas and Ferb The Movie: Across the 2nd Dimension,2011,https://letterboxd.com/film/phineas-and-ferb-the-movie-across-the-2nd/,4.0,0
-Rise of the Planet of the Apes,2011,https://letterboxd.com/film/rise-of-the-planet-of-the-apes/,4.5,0
-The Smurfs,2011,https://letterboxd.com/film/the-smurfs/,2.0,0
-Captain America: The First Avenger,2011,https://letterboxd.com/film/captain-america-the-first-avenger/,3.5,0
-Friends with Benefits,2011,https://letterboxd.com/film/friends-with-benefits/,2.5,0
-"Crazy, Stupid, Love.",2011,https://letterboxd.com/film/crazy-stupid-love/,4.5,0
-Harry Potter and the Deathly Hallows: Part 2,2011,https://letterboxd.com/film/harry-potter-and-the-deathly-hallows-part-2/,4.0,0
-Transformers: Dark of the Moon,2011,https://letterboxd.com/film/transformers-dark-of-the-moon/,2.5,0
-Mr. Popper's Penguins,2011,https://letterboxd.com/film/mr-poppers-penguins/,1.5,0
-Green Lantern,2011,https://letterboxd.com/film/green-lantern/,1.5,0
-Cars 2,2011,https://letterboxd.com/film/cars-2/,2.0,0
-Kung Fu Panda 2,2011,https://letterboxd.com/film/kung-fu-panda-2/,3.5,0
-X-Men: First Class,2011,https://letterboxd.com/film/x-men-first-class/,4.0,0
-Drive,2011,https://letterboxd.com/film/drive-2011/,3.5,0
-Thor,2011,https://letterboxd.com/film/thor/,3.0,0
-Scream 4,2011,https://letterboxd.com/film/scream-4/,4.0,0
-Soul Surfer,2011,https://letterboxd.com/film/soul-surfer/,2.5,0
-Rio,2011,https://letterboxd.com/film/rio-2011/,4.5,1
-Hop,2011,https://letterboxd.com/film/hop/,2.0,0
-Diary of a Wimpy Kid: Rodrick Rules,2011,https://letterboxd.com/film/diary-of-a-wimpy-kid-rodrick-rules/,3.0,0
-Rango,2011,https://letterboxd.com/film/rango/,5.0,1
-Just Go with It,2011,https://letterboxd.com/film/just-go-with-it/,3.5,0
-Gulliver's Travels,2010,https://letterboxd.com/film/gullivers-travels-2010/,1.0,0
-True Grit,2010,https://letterboxd.com/film/true-grit-2010/,3.0,0
-Tangled,2010,https://letterboxd.com/film/tangled-2010/,5.0,1
-Love & Other Drugs,2010,https://letterboxd.com/film/love-other-drugs/,1.5,0
-Harry Potter and the Deathly Hallows: Part 1,2010,https://letterboxd.com/film/harry-potter-and-the-deathly-hallows-part-1/,4.0,0
-Megamind,2010,https://letterboxd.com/film/megamind/,4.0,0
-The Social Network,2010,https://letterboxd.com/film/the-social-network/,3.5,0
-Easy A,2010,https://letterboxd.com/film/easy-a/,2.0,0
-Super,2010,https://letterboxd.com/film/super-2010/,4.0,0
-Incendies,2010,https://letterboxd.com/film/incendies/,3.0,0
-Black Swan,2010,https://letterboxd.com/film/black-swan/,4.0,0
-Scott Pilgrim vs. the World,2010,https://letterboxd.com/film/scott-pilgrim-vs-the-world/,3.0,0
-Inception,2010,https://letterboxd.com/film/inception/,4.0,0
-Grown Ups,2010,https://letterboxd.com/film/grown-ups/,3.5,0
-Toy Story 3,2010,https://letterboxd.com/film/toy-story-3/,4.5,1
-Knight and Day,2010,https://letterboxd.com/film/knight-and-day/,2.0,0
-The Karate Kid,2010,https://letterboxd.com/film/the-karate-kid-2010/,4.5,0
-Despicable Me,2010,https://letterboxd.com/film/despicable-me/,4.0,0
-Shrek Forever After,2010,https://letterboxd.com/film/shrek-forever-after/,3.5,0
-Ip Man 2,2010,https://letterboxd.com/film/ip-man-2/,4.5,0
-Iron Man 2,2010,https://letterboxd.com/film/iron-man-2/,3.0,0
-Diary of a Wimpy Kid,2010,https://letterboxd.com/film/diary-of-a-wimpy-kid/,3.0,0
-How to Train Your Dragon,2010,https://letterboxd.com/film/how-to-train-your-dragon/,5.0,1
-Kick-Ass,2010,https://letterboxd.com/film/kick-ass/,4.0,0
-She's Out of My League,2010,https://letterboxd.com/film/shes-out-of-my-league/,2.5,0
-Shutter Island,2010,https://letterboxd.com/film/shutter-island/,3.5,0
-Barbie in A Mermaid Tale,2010,https://letterboxd.com/film/barbie-in-a-mermaid-tale/,2.5,0
-Boy,2010,https://letterboxd.com/film/boy-2010/,4.0,0
-Tooth Fairy,2010,https://letterboxd.com/film/tooth-fairy-2010/,0.5,0
-3 Idiots,2009,https://letterboxd.com/film/3-idiots/,3.5,0
-Avatar,2009,https://letterboxd.com/film/avatar/,4.0,0
-The Princess and the Frog,2009,https://letterboxd.com/film/the-princess-and-the-frog/,3.5,0
-A Christmas Carol,2009,https://letterboxd.com/film/a-christmas-carol-2009/,1.5,0
-Astro Boy,2009,https://letterboxd.com/film/astro-boy/,2.5,0
-Fantastic Mr. Fox,2009,https://letterboxd.com/film/fantastic-mr-fox/,4.5,0
-Zombieland,2009,https://letterboxd.com/film/zombieland/,3.5,0
-Cloudy with a Chance of Meatballs,2009,https://letterboxd.com/film/cloudy-with-a-chance-of-meatballs/,4.5,1
-Jennifer's Body,2009,https://letterboxd.com/film/jennifers-body/,3.5,0
-Green Lantern: First Flight,2009,https://letterboxd.com/film/green-lantern-first-flight/,3.5,0
-Harry Potter and the Half-Blood Prince,2009,https://letterboxd.com/film/harry-potter-and-the-half-blood-prince/,4.0,0
-Imagine That,2009,https://letterboxd.com/film/imagine-that/,2.0,0
-Transformers: Revenge of the Fallen,2009,https://letterboxd.com/film/transformers-revenge-of-the-fallen/,2.5,0
+,,https://letterboxd.com/film/johnny-english-reborn/,3.0,0
+,,https://letterboxd.com/film/phineas-and-ferb-the-movie-across-the-2nd/,4.0,0
+,,https://letterboxd.com/film/rise-of-the-planet-of-the-apes/,4.5,0
+,,https://letterboxd.com/film/the-smurfs/,2.0,0
+,,https://letterboxd.com/film/captain-america-the-first-avenger/,3.5,0
+,,https://letterboxd.com/film/friends-with-benefits/,2.5,0
+,,https://letterboxd.com/film/crazy-stupid-love/,4.5,0
+,,https://letterboxd.com/film/harry-potter-and-the-deathly-hallows-part-2/,4.0,0
+,,https://letterboxd.com/film/transformers-dark-of-the-moon/,2.5,0
+,,https://letterboxd.com/film/mr-poppers-penguins/,1.5,0
+,,https://letterboxd.com/film/green-lantern/,1.5,0
+,,https://letterboxd.com/film/cars-2/,2.0,0
+,,https://letterboxd.com/film/kung-fu-panda-2/,3.5,0
+,,https://letterboxd.com/film/x-men-first-class/,4.0,0
+,,https://letterboxd.com/film/drive-2011/,3.5,0
+,,https://letterboxd.com/film/thor/,3.0,0
+,,https://letterboxd.com/film/max-adventures-the-movie/,3.0,0
+,,https://letterboxd.com/film/scream-4/,4.0,0
+,,https://letterboxd.com/film/soul-surfer/,2.5,0
+,,https://letterboxd.com/film/hop/,2.0,0
+,,https://letterboxd.com/film/diary-of-a-wimpy-kid-rodrick-rules/,3.0,0
+,,https://letterboxd.com/film/rio-2011/,4.5,1
+,,https://letterboxd.com/film/rango/,5.0,1
+,,https://letterboxd.com/film/just-go-with-it/,3.5,0
+,,https://letterboxd.com/film/gullivers-travels-2010/,1.0,0
+,,https://letterboxd.com/film/true-grit-2010/,3.0,0
+,,https://letterboxd.com/film/tangled-2010/,5.0,1
+,,https://letterboxd.com/film/love-other-drugs/,1.5,0
+,,https://letterboxd.com/film/harry-potter-and-the-deathly-hallows-part-1/,4.0,0
+,,https://letterboxd.com/film/megamind/,4.0,0
+,,https://letterboxd.com/film/the-social-network/,3.5,0
+,,https://letterboxd.com/film/easy-a/,2.0,0
+,,https://letterboxd.com/film/super-2010/,4.0,0
+,,https://letterboxd.com/film/incendies/,3.0,0
+,,https://letterboxd.com/film/black-swan/,4.0,0
+,,https://letterboxd.com/film/scott-pilgrim-vs-the-world/,3.0,0
+,,https://letterboxd.com/film/inception/,4.0,0
+,,https://letterboxd.com/film/grown-ups/,3.5,0
+,,https://letterboxd.com/film/toy-story-3/,4.5,1
+,,https://letterboxd.com/film/knight-and-day/,2.0,0
+,,https://letterboxd.com/film/the-karate-kid-2010/,4.5,0
+,,https://letterboxd.com/film/despicable-me/,4.0,0
+,,https://letterboxd.com/film/shrek-forever-after/,3.5,0
+,,https://letterboxd.com/film/ip-man-2/,4.5,0
+,,https://letterboxd.com/film/iron-man-2/,3.0,0
+,,https://letterboxd.com/film/diary-of-a-wimpy-kid/,3.0,0
+,,https://letterboxd.com/film/how-to-train-your-dragon/,5.0,1
+,,https://letterboxd.com/film/kick-ass/,4.0,0
+,,https://letterboxd.com/film/shes-out-of-my-league/,2.5,0
+,,https://letterboxd.com/film/shutter-island/,3.5,0
+,,https://letterboxd.com/film/percy-jackson-the-olympians-the-lightning-thief/,2.5,0
+,,https://letterboxd.com/film/barbie-in-a-mermaid-tale/,2.5,0
+,,https://letterboxd.com/film/boy-2010/,4.0,0
+,,https://letterboxd.com/film/tooth-fairy-2010/,0.5,0
+,,https://letterboxd.com/film/avatar/,4.0,0
+,,https://letterboxd.com/film/the-princess-and-the-frog/,3.5,0
+,,https://letterboxd.com/film/3-idiots/,3.5,0
+,,https://letterboxd.com/film/a-christmas-carol-2009/,1.5,0
+,,https://letterboxd.com/film/astro-boy/,2.5,0
+,,https://letterboxd.com/film/fantastic-mr-fox/,4.5,0
+,,https://letterboxd.com/film/zombieland/,3.5,0
+,,https://letterboxd.com/film/cloudy-with-a-chance-of-meatballs/,4.5,1
+,,https://letterboxd.com/film/jennifers-body/,3.5,0
+,,https://letterboxd.com/film/green-lantern-first-flight/,3.5,0
+,,https://letterboxd.com/film/harry-potter-and-the-half-blood-prince/,4.0,0
+,,https://letterboxd.com/film/imagine-that/,2.0,0
+,,https://letterboxd.com/film/transformers-revenge-of-the-fallen/,2.5,0
 The Proposal,2009,https://letterboxd.com/film/the-proposal-2009/,2.5,0
 The Hangover,2009,https://letterboxd.com/film/the-hangover/,3.0,0
 Inglourious Basterds,2009,https://letterboxd.com/film/inglourious-basterds/,4.5,0
 Up,2009,https://letterboxd.com/film/up/,4.5,0
 Star Trek,2009,https://letterboxd.com/film/star-trek/,3.5,0
-X-Men Origins: Wolverine,2009,https://letterboxd.com/film/x-men-origins-wolverine/,2.0,0
-Monsters vs Aliens,2009,https://letterboxd.com/film/monsters-vs-aliens/,1.5,0
-17 Again,2009,https://letterboxd.com/film/17-again/,2.0,0
-Wonder Woman,2009,https://letterboxd.com/film/wonder-woman/,4.5,0
-Watchmen,2009,https://letterboxd.com/film/watchmen/,2.0,0
-The Secret of Kells,2009,https://letterboxd.com/film/the-secret-of-kells/,2.5,0
-Coraline,2009,https://letterboxd.com/film/coraline/,3.5,0
-Confessions of a Shopaholic,2009,https://letterboxd.com/film/confessions-of-a-shopaholic/,1.0,0
-(500) Days of Summer,2009,https://letterboxd.com/film/500-days-of-summer/,4.0,1
-Mary and Max,2009,https://letterboxd.com/film/mary-and-max/,5.0,1
-Paul Blart: Mall Cop,2009,https://letterboxd.com/film/paul-blart-mall-cop/,2.5,0
-Bedtime Stories,2008,https://letterboxd.com/film/bedtime-stories/,0.5,0
-Ip Man,2008,https://letterboxd.com/film/ip-man/,4.0,0
-Yes Man,2008,https://letterboxd.com/film/yes-man/,2.5,0
-Twilight,2008,https://letterboxd.com/film/twilight-2008/,3.0,0
-Bolt,2008,https://letterboxd.com/film/bolt/,3.5,0
-Quantum of Solace,2008,https://letterboxd.com/film/quantum-of-solace/,2.0,0
-Madagascar: Escape 2 Africa,2008,https://letterboxd.com/film/madagascar-escape-2-africa/,1.5,0
-Slumdog Millionaire,2008,https://letterboxd.com/film/slumdog-millionaire/,4.0,0
-The House Bunny,2008,https://letterboxd.com/film/the-house-bunny/,1.5,0
-Fly Me to the Moon,2008,https://letterboxd.com/film/fly-me-to-the-moon/,0.5,0
-Ponyo,2008,https://letterboxd.com/film/ponyo/,4.0,0
-The Dark Knight,2008,https://letterboxd.com/film/the-dark-knight/,4.5,0
-Mamma Mia!,2008,https://letterboxd.com/film/mamma-mia/,3.5,0
-WALL·E,2008,https://letterboxd.com/film/walle/,4.0,0
-Hancock,2008,https://letterboxd.com/film/hancock/,3.0,0
-Get Smart,2008,https://letterboxd.com/film/get-smart/,2.5,0
-The Incredible Hulk,2008,https://letterboxd.com/film/the-incredible-hulk/,2.0,0
-You Don't Mess with the Zohan,2008,https://letterboxd.com/film/you-dont-mess-with-the-zohan/,2.5,0
-"Synecdoche, New York",2008,https://letterboxd.com/film/synecdoche-new-york/,3.5,0
-Indiana Jones and the Kingdom of the Crystal Skull,2008,https://letterboxd.com/film/indiana-jones-and-the-kingdom-of-the-crystal-skull/,2.0,0
-Kung Fu Panda,2008,https://letterboxd.com/film/kung-fu-panda/,5.0,1
-Speed Racer,2008,https://letterboxd.com/film/speed-racer/,3.0,0
-Iron Man,2008,https://letterboxd.com/film/iron-man-2008/,4.0,0
-Forgetting Sarah Marshall,2008,https://letterboxd.com/film/forgetting-sarah-marshall/,4.5,0
-21,2008,https://letterboxd.com/film/21/,2.5,0
-Horton Hears a Who!,2008,https://letterboxd.com/film/horton-hears-a-who-2008/,3.5,0
-Let the Right One In,2008,https://letterboxd.com/film/let-the-right-one-in/,3.5,0
-In Bruges,2008,https://letterboxd.com/film/in-bruges/,4.5,0
-Alvin and the Chipmunks,2007,https://letterboxd.com/film/alvin-and-the-chipmunks/,2.5,0
-Trick 'r Treat,2007,https://letterboxd.com/film/trick-r-treat/,3.5,0
-I Am Legend,2007,https://letterboxd.com/film/i-am-legend/,3.5,0
-The Mist,2007,https://letterboxd.com/film/the-mist/,3.0,0
-Bee Movie,2007,https://letterboxd.com/film/bee-movie/,1.5,0
-There Will Be Blood,2007,https://letterboxd.com/film/there-will-be-blood/,4.5,0
-Lars and the Real Girl,2007,https://letterboxd.com/film/lars-and-the-real-girl/,4.0,0
-The Darjeeling Limited,2007,https://letterboxd.com/film/the-darjeeling-limited/,3.5,0
-Juno,2007,https://letterboxd.com/film/juno/,4.0,0
-[REC],2007,https://letterboxd.com/film/rec/,1.5,0
-Superbad,2007,https://letterboxd.com/film/superbad/,4.0,0
-Hot Rod,2007,https://letterboxd.com/film/hot-rod/,3.5,0
-The Simpsons Movie,2007,https://letterboxd.com/film/the-simpsons-movie/,4.0,0
-Harry Potter and the Order of the Phoenix,2007,https://letterboxd.com/film/harry-potter-and-the-order-of-the-phoenix/,4.0,0
-Transformers,2007,https://letterboxd.com/film/transformers/,3.5,0
-Ratatoing,2007,https://letterboxd.com/film/ratatoing/,2.0,0
-Ratatouille,2007,https://letterboxd.com/film/ratatouille/,5.0,1
-Fantastic Four: Rise of the Silver Surfer,2007,https://letterboxd.com/film/fantastic-four-rise-of-the-silver-surfer/,3.5,0
-Evan Almighty,2007,https://letterboxd.com/film/evan-almighty/,1.0,0
-Surf's Up,2007,https://letterboxd.com/film/surfs-up/,3.0,0
-Death Proof,2007,https://letterboxd.com/film/death-proof/,2.0,0
-No Country for Old Men,2007,https://letterboxd.com/film/no-country-for-old-men/,4.5,0
-Shrek the Third,2007,https://letterboxd.com/film/shrek-the-third/,2.0,0
-28 Weeks Later,2007,https://letterboxd.com/film/28-weeks-later/,1.5,0
-Spider-Man 3,2007,https://letterboxd.com/film/spider-man-3/,3.0,0
-Planet Terror,2007,https://letterboxd.com/film/planet-terror/,1.5,0
-Mr. Bean's Holiday,2007,https://letterboxd.com/film/mr-beans-holiday/,3.0,0
-Zodiac,2007,https://letterboxd.com/film/zodiac/,3.0,0
+,,https://letterboxd.com/film/x-men-origins-wolverine/,2.0,0
+,,https://letterboxd.com/film/monsters-vs-aliens/,1.5,0
+,,https://letterboxd.com/film/17-again/,2.0,0
+,,https://letterboxd.com/film/wonder-woman/,4.5,0
+,,https://letterboxd.com/film/watchmen/,2.0,0
+,,https://letterboxd.com/film/the-secret-of-kells/,2.5,0
+,,https://letterboxd.com/film/coraline/,3.5,0
+,,https://letterboxd.com/film/confessions-of-a-shopaholic/,1.0,0
+,,https://letterboxd.com/film/500-days-of-summer/,4.0,1
+,,https://letterboxd.com/film/mary-and-max/,5.0,1
+,,https://letterboxd.com/film/paul-blart-mall-cop/,2.5,0
+,,https://letterboxd.com/film/bedtime-stories/,0.5,0
+,,https://letterboxd.com/film/ip-man/,4.0,0
+,,https://letterboxd.com/film/yes-man/,2.5,0
+,,https://letterboxd.com/film/twilight-2008/,3.0,0
+,,https://letterboxd.com/film/bolt/,3.5,0
+,,https://letterboxd.com/film/quantum-of-solace/,2.0,0
+,,https://letterboxd.com/film/madagascar-escape-2-africa/,1.5,0
+,,https://letterboxd.com/film/slumdog-millionaire/,4.0,0
+,,https://letterboxd.com/film/the-house-bunny/,1.5,0
+,,https://letterboxd.com/film/fly-me-to-the-moon/,0.5,0
+,,https://letterboxd.com/film/ponyo/,4.0,0
+,,https://letterboxd.com/film/the-dark-knight/,4.5,0
+,,https://letterboxd.com/film/mamma-mia/,3.5,0
+,,https://letterboxd.com/film/walle/,4.0,0
+,,https://letterboxd.com/film/hancock/,3.0,0
+,,https://letterboxd.com/film/get-smart/,2.5,0
+,,https://letterboxd.com/film/the-incredible-hulk/,2.0,0
+,,https://letterboxd.com/film/you-dont-mess-with-the-zohan/,2.5,0
+,,https://letterboxd.com/film/synecdoche-new-york/,3.5,0
+,,https://letterboxd.com/film/indiana-jones-and-the-kingdom-of-the-crystal-skull/,2.0,0
+,,https://letterboxd.com/film/kung-fu-panda/,5.0,1
+,,https://letterboxd.com/film/speed-racer/,3.0,0
+,,https://letterboxd.com/film/iron-man-2008/,4.0,0
+,,https://letterboxd.com/film/forgetting-sarah-marshall/,4.5,0
+,,https://letterboxd.com/film/21/,2.5,0
+,,https://letterboxd.com/film/horton-hears-a-who-2008/,3.5,0
+,,https://letterboxd.com/film/let-the-right-one-in/,3.5,0
+,,https://letterboxd.com/film/in-bruges/,4.5,0
+,,https://letterboxd.com/film/alvin-and-the-chipmunks/,2.5,0
+,,https://letterboxd.com/film/trick-r-treat/,3.5,0
+,,https://letterboxd.com/film/i-am-legend/,3.5,0
+,,https://letterboxd.com/film/the-mist/,3.0,0
+,,https://letterboxd.com/film/bee-movie/,1.5,0
+,,https://letterboxd.com/film/there-will-be-blood/,4.5,0
+,,https://letterboxd.com/film/lars-and-the-real-girl/,4.0,0
+,,https://letterboxd.com/film/the-darjeeling-limited/,3.5,0
+,,https://letterboxd.com/film/juno/,4.0,0
+,,https://letterboxd.com/film/rec/,1.5,0
+,,https://letterboxd.com/film/superbad/,4.0,0
+,,https://letterboxd.com/film/hot-rod/,3.5,0
+,,https://letterboxd.com/film/the-simpsons-movie/,4.0,0
+,,https://letterboxd.com/film/harry-potter-and-the-order-of-the-phoenix/,4.0,0
+,,https://letterboxd.com/film/transformers/,3.5,0
+,,https://letterboxd.com/film/ratatoing/,2.0,0
+,,https://letterboxd.com/film/ratatouille/,5.0,1
+,,https://letterboxd.com/film/fantastic-four-rise-of-the-silver-surfer/,3.5,0
+,,https://letterboxd.com/film/evan-almighty/,1.0,0
+,,https://letterboxd.com/film/surfs-up/,3.0,0
+,,https://letterboxd.com/film/death-proof/,2.0,0
+,,https://letterboxd.com/film/no-country-for-old-men/,4.5,0
+,,https://letterboxd.com/film/shrek-the-third/,2.0,0
+,,https://letterboxd.com/film/28-weeks-later/,1.5,0
+,,https://letterboxd.com/film/spider-man-3/,3.0,0
+,,https://letterboxd.com/film/planet-terror/,1.5,0
+,,https://letterboxd.com/film/mr-beans-holiday/,3.0,0
+,,https://letterboxd.com/film/zodiac/,3.0,0
 Atonement,2007,https://letterboxd.com/film/atonement/,3.0,0
 Hot Fuzz,2007,https://letterboxd.com/film/hot-fuzz/,4.0,0
+Bridge to Terabithia,2007,https://letterboxd.com/film/bridge-to-terabithia/,4.0,0
 Eagle vs Shark,2007,https://letterboxd.com/film/eagle-vs-shark/,4.0,0
 Ghost Rider,2007,https://letterboxd.com/film/ghost-rider/,2.5,0
 Dreamgirls,2006,https://letterboxd.com/film/dreamgirls/,3.0,0
 Night at the Museum,2006,https://letterboxd.com/film/night-at-the-museum/,3.0,0
 The Pursuit of Happyness,2006,https://letterboxd.com/film/the-pursuit-of-happyness/,4.5,0
-The Holiday,2006,https://letterboxd.com/film/the-holiday/,3.0,0
-Casino Royale,2006,https://letterboxd.com/film/casino-royale-2006/,5.0,1
-Flushed Away,2006,https://letterboxd.com/film/flushed-away/,2.5,0
-The Prestige,2006,https://letterboxd.com/film/the-prestige/,4.5,0
-The Departed,2006,https://letterboxd.com/film/the-departed/,3.5,0
-Idiocracy,2006,https://letterboxd.com/film/idiocracy/,2.0,0
-Borat: Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan,2006,https://letterboxd.com/film/borat-cultural-learnings-of-america-for-make-benefit-glorious-nation-of-kazakhstan/,2.0,0
-Pirates of the Caribbean: Dead Man's Chest,2006,https://letterboxd.com/film/pirates-of-the-caribbean-dead-mans-chest/,3.5,0
-Click,2006,https://letterboxd.com/film/click/,2.5,0
-The Devil Wears Prada,2006,https://letterboxd.com/film/the-devil-wears-prada/,3.0,0
-Monster House,2006,https://letterboxd.com/film/monster-house/,3.5,0
-Pan's Labyrinth,2006,https://letterboxd.com/film/pans-labyrinth/,3.0,0
-Mission: Impossible III,2006,https://letterboxd.com/film/mission-impossible-iii/,4.0,0
-Over the Hedge,2006,https://letterboxd.com/film/over-the-hedge/,2.5,0
-The Lives of Others,2006,https://letterboxd.com/film/the-lives-of-others/,4.0,0
-Cars,2006,https://letterboxd.com/film/cars/,2.5,0
-High School Musical,2006,https://letterboxd.com/film/high-school-musical/,2.5,0
-Little Miss Sunshine,2006,https://letterboxd.com/film/little-miss-sunshine/,4.5,0
-Kronk's New Groove,2005,https://letterboxd.com/film/kronks-new-groove/,2.0,0
-Zathura: A Space Adventure,2005,https://letterboxd.com/film/zathura-a-space-adventure/,3.0,0
-Harry Potter and the Goblet of Fire,2005,https://letterboxd.com/film/harry-potter-and-the-goblet-of-fire/,4.0,0
-Chicken Little,2005,https://letterboxd.com/film/chicken-little-2005/,1.5,0
-Pride & Prejudice,2005,https://letterboxd.com/film/pride-prejudice/,3.0,0
-Corpse Bride,2005,https://letterboxd.com/film/corpse-bride/,2.0,0
-Wallace & Gromit: The Curse of the Were-Rabbit,2005,https://letterboxd.com/film/wallace-gromit-the-curse-of-the-were-rabbit/,4.0,0
-Brokeback Mountain,2005,https://letterboxd.com/film/brokeback-mountain/,4.0,0
-Sky High,2005,https://letterboxd.com/film/sky-high-2005/,3.5,0
-Charlie and the Chocolate Factory,2005,https://letterboxd.com/film/charlie-and-the-chocolate-factory/,3.0,0
-Fantastic Four,2005,https://letterboxd.com/film/fantastic-four-2005/,2.0,0
-War of the Worlds,2005,https://letterboxd.com/film/war-of-the-worlds/,1.0,0
-The Adventures of Sharkboy and Lavagirl,2005,https://letterboxd.com/film/the-adventures-of-sharkboy-and-lavagirl/,1.5,0
-Mr. & Mrs. Smith,2005,https://letterboxd.com/film/mr-mrs-smith-2005/,3.0,0
-Batman Begins,2005,https://letterboxd.com/film/batman-begins/,4.0,0
-Madagascar,2005,https://letterboxd.com/film/madagascar/,1.5,0
-Star Wars: Episode III – Revenge of the Sith,2005,https://letterboxd.com/film/star-wars-episode-iii-revenge-of-the-sith/,3.0,0
-Initial D,2005,https://letterboxd.com/film/initial-d/,2.5,0
-The Pacifier,2005,https://letterboxd.com/film/the-pacifier/,2.0,0
-Hitch,2005,https://letterboxd.com/film/hitch-2005/,2.0,0
-Coach Carter,2005,https://letterboxd.com/film/coach-carter/,1.5,0
-Elektra,2005,https://letterboxd.com/film/elektra/,3.0,0
-Spanglish,2004,https://letterboxd.com/film/spanglish/,0.5,0
-The Life Aquatic with Steve Zissou,2004,https://letterboxd.com/film/the-life-aquatic-with-steve-zissou/,3.5,1
-The SpongeBob SquarePants Movie,2004,https://letterboxd.com/film/the-spongebob-squarepants-movie/,3.5,0
-Mulan II,2004,https://letterboxd.com/film/mulan-ii/,2.5,0
-The Incredibles,2004,https://letterboxd.com/film/the-incredibles/,4.5,0
-The Polar Express,2004,https://letterboxd.com/film/the-polar-express/,3.0,0
-Barbie as The Princess & the Pauper,2004,https://letterboxd.com/film/barbie-as-the-princess-and-the-pauper/,2.5,0
-Shark Tale,2004,https://letterboxd.com/film/shark-tale/,4.0,1
-Crash,2004,https://letterboxd.com/film/crash-2004/,1.5,0
-Howl's Moving Castle,2004,https://letterboxd.com/film/howls-moving-castle/,2.5,0
-Catwoman,2004,https://letterboxd.com/film/catwoman/,1.0,0
-Spider-Man 2,2004,https://letterboxd.com/film/spider-man-2/,4.0,0
-White Chicks,2004,https://letterboxd.com/film/white-chicks/,3.0,0
-The Terminal,2004,https://letterboxd.com/film/the-terminal/,3.5,0
-Kill Bill: The Whole Bloody Affair,2004,https://letterboxd.com/film/kill-bill-the-whole-bloody-affair/,4.5,1
-Harry Potter and the Prisoner of Azkaban,2004,https://letterboxd.com/film/harry-potter-and-the-prisoner-of-azkaban/,4.0,0
-The Notebook,2004,https://letterboxd.com/film/the-notebook/,4.5,0
-Shrek 2,2004,https://letterboxd.com/film/shrek-2/,4.5,0
-Mean Girls,2004,https://letterboxd.com/film/mean-girls/,4.0,0
-13 Going on 30,2004,https://letterboxd.com/film/13-going-on-30-3/,1.5,0
-Kill Bill: Vol. 2,2004,https://letterboxd.com/film/kill-bill-vol-2/,4.0,0
-Shaun of the Dead,2004,https://letterboxd.com/film/shaun-of-the-dead/,3.5,0
+,,https://letterboxd.com/film/the-holiday/,3.0,0
+,,https://letterboxd.com/film/casino-royale-2006/,4.5,1
+,,https://letterboxd.com/film/flushed-away/,2.5,0
+,,https://letterboxd.com/film/the-prestige/,4.5,0
+,,https://letterboxd.com/film/the-departed/,3.5,0
+,,https://letterboxd.com/film/idiocracy/,2.0,0
+,,https://letterboxd.com/film/borat-cultural-learnings-of-america-for-make-benefit-glorious-nation-of-kazakhstan/,2.0,0
+,,https://letterboxd.com/film/pirates-of-the-caribbean-dead-mans-chest/,3.5,0
+,,https://letterboxd.com/film/click/,2.5,0
+,,https://letterboxd.com/film/the-devil-wears-prada/,3.0,0
+,,https://letterboxd.com/film/monster-house/,3.5,0
+,,https://letterboxd.com/film/pans-labyrinth/,3.0,0
+,,https://letterboxd.com/film/over-the-hedge/,2.5,0
+,,https://letterboxd.com/film/mission-impossible-iii/,4.0,0
+,,https://letterboxd.com/film/the-lives-of-others/,4.0,0
+,,https://letterboxd.com/film/cars/,2.5,0
+,,https://letterboxd.com/film/high-school-musical/,2.5,0
+,,https://letterboxd.com/film/little-miss-sunshine/,4.5,0
+,,https://letterboxd.com/film/kronks-new-groove/,2.0,0
+,,https://letterboxd.com/film/zathura-a-space-adventure/,3.0,0
+,,https://letterboxd.com/film/harry-potter-and-the-goblet-of-fire/,4.0,0
+,,https://letterboxd.com/film/chicken-little-2005/,1.5,0
+,,https://letterboxd.com/film/corpse-bride/,2.0,0
+,,https://letterboxd.com/film/wallace-gromit-the-curse-of-the-were-rabbit/,4.0,0
+,,https://letterboxd.com/film/brokeback-mountain/,4.0,0
+,,https://letterboxd.com/film/the-40-year-old-virgin/,3.0,0
+,,https://letterboxd.com/film/sky-high-2005/,3.5,0
+,,https://letterboxd.com/film/pride-prejudice/,3.0,0
+,,https://letterboxd.com/film/charlie-and-the-chocolate-factory/,3.0,0
+,,https://letterboxd.com/film/fantastic-four-2005/,2.0,0
+,,https://letterboxd.com/film/war-of-the-worlds/,1.0,0
+,,https://letterboxd.com/film/the-adventures-of-sharkboy-and-lavagirl/,1.5,0
+,,https://letterboxd.com/film/mr-mrs-smith-2005/,3.0,0
+,,https://letterboxd.com/film/batman-begins/,4.0,0
+,,https://letterboxd.com/film/madagascar/,1.5,0
+,,https://letterboxd.com/film/star-wars-episode-iii-revenge-of-the-sith/,3.0,0
+,,https://letterboxd.com/film/initial-d/,2.5,0
+,,https://letterboxd.com/film/the-pacifier/,2.0,0
+,,https://letterboxd.com/film/hitch-2005/,2.0,0
+,,https://letterboxd.com/film/coach-carter/,1.5,0
+,,https://letterboxd.com/film/elektra/,3.0,0
+,,https://letterboxd.com/film/spanglish/,0.5,0
+,,https://letterboxd.com/film/the-life-aquatic-with-steve-zissou/,3.5,1
+,,https://letterboxd.com/film/the-spongebob-squarepants-movie/,3.5,0
+,,https://letterboxd.com/film/mulan-ii/,2.5,0
+,,https://letterboxd.com/film/the-incredibles/,4.5,0
+,,https://letterboxd.com/film/the-polar-express/,3.0,0
+,,https://letterboxd.com/film/barbie-as-the-princess-and-the-pauper/,2.5,0
+,,https://letterboxd.com/film/shark-tale/,4.0,1
+,,https://letterboxd.com/film/crash-2004/,1.5,0
+,,https://letterboxd.com/film/catwoman/,1.0,0
+,,https://letterboxd.com/film/spider-man-2/,4.0,0
+,,https://letterboxd.com/film/white-chicks/,3.0,0
+,,https://letterboxd.com/film/the-terminal/,3.5,0
+,,https://letterboxd.com/film/kill-bill-the-whole-bloody-affair/,4.5,1
+,,https://letterboxd.com/film/harry-potter-and-the-prisoner-of-azkaban/,4.0,0
+,,https://letterboxd.com/film/the-notebook/,4.5,0
+,,https://letterboxd.com/film/shrek-2/,4.5,0
+,,https://letterboxd.com/film/troy/,4.0,0
+,,https://letterboxd.com/film/mean-girls/,4.0,0
+,,https://letterboxd.com/film/howls-moving-castle/,2.5,0
+,,https://letterboxd.com/film/13-going-on-30-3/,1.5,0
+,,https://letterboxd.com/film/kill-bill-vol-2/,4.0,0
+,,https://letterboxd.com/film/shaun-of-the-dead/,3.5,0
 Eternal Sunshine of the Spotless Mind,2004,https://letterboxd.com/film/eternal-sunshine-of-the-spotless-mind/,4.5,1
 The Girl Next Door,2004,https://letterboxd.com/film/the-girl-next-door-2004/,3.0,0
 50 First Dates,2004,https://letterboxd.com/film/50-first-dates/,3.0,0
 Kung Fu Hustle,2004,https://letterboxd.com/film/kung-fu-hustle/,4.5,0
 Before Sunset,2004,https://letterboxd.com/film/before-sunset/,4.0,0
-The Lion King 1½,2004,https://letterboxd.com/film/the-lion-king-3-hakuna-matata/,2.5,0
-Speak,2004,https://letterboxd.com/film/speak/,3.5,0
-Napoleon Dynamite,2004,https://letterboxd.com/film/napoleon-dynamite/,2.0,0
-Big Fish,2003,https://letterboxd.com/film/big-fish/,4.5,0
-The Lord of the Rings: The Return of the King,2003,https://letterboxd.com/film/the-lord-of-the-rings-the-return-of-the-king/,3.5,0
-Oldboy,2003,https://letterboxd.com/film/oldboy/,3.5,0
-Elf,2003,https://letterboxd.com/film/elf/,4.0,0
-Batman: Mystery of the Batwoman,2003,https://letterboxd.com/film/batman-mystery-of-the-batwoman/,3.5,0
-Brother Bear,2003,https://letterboxd.com/film/brother-bear/,2.5,0
-My Girl,2003,https://letterboxd.com/film/my-girl-2003/,4.0,0
-Kill Bill: Vol. 1,2003,https://letterboxd.com/film/kill-bill-vol-1/,4.0,0
-School of Rock,2003,https://letterboxd.com/film/school-of-rock/,3.5,0
-Love Actually,2003,https://letterboxd.com/film/love-actually/,3.5,0
-Lost in Translation,2003,https://letterboxd.com/film/lost-in-translation/,1.5,0
-Pirates of the Caribbean: The Curse of the Black Pearl,2003,https://letterboxd.com/film/pirates-of-the-caribbean-the-curse-of-the-black-pearl/,4.0,0
-Sinbad: Legend of the Seven Seas,2003,https://letterboxd.com/film/sinbad-legend-of-the-seven-seas/,3.0,0
-Hulk,2003,https://letterboxd.com/film/hulk/,1.5,0
-2 Fast 2 Furious,2003,https://letterboxd.com/film/2-fast-2-furious/,2.5,0
-Finding Nemo,2003,https://letterboxd.com/film/finding-nemo/,4.5,0
-Bruce Almighty,2003,https://letterboxd.com/film/bruce-almighty/,3.5,0
-Memories of Murder,2003,https://letterboxd.com/film/memories-of-murder/,4.5,0
-X2,2003,https://letterboxd.com/film/x2/,3.5,0
-Johnny English,2003,https://letterboxd.com/film/johnny-english/,3.5,0
-Anger Management,2003,https://letterboxd.com/film/anger-management/,3.0,0
-Daredevil,2003,https://letterboxd.com/film/daredevil/,3.0,0
-How to Lose a Guy in 10 Days,2003,https://letterboxd.com/film/how-to-lose-a-guy-in-10-days/,3.0,0
-National Security,2003,https://letterboxd.com/film/national-security/,0.5,0
-Hero,2002,https://letterboxd.com/film/hero-2002/,4.5,0
-The Lord of the Rings: The Two Towers,2002,https://letterboxd.com/film/the-lord-of-the-rings-the-two-towers/,4.0,0
-Catch Me If You Can,2002,https://letterboxd.com/film/catch-me-if-you-can-2002/,3.5,0
-Infernal Affairs,2002,https://letterboxd.com/film/infernal-affairs/,3.5,0
-Treasure Planet,2002,https://letterboxd.com/film/treasure-planet/,3.5,0
-Harry Potter and the Chamber of Secrets,2002,https://letterboxd.com/film/harry-potter-and-the-chamber-of-secrets/,4.0,0
-28 Days Later,2002,https://letterboxd.com/film/28-days-later/,3.0,0
-8 Mile,2002,https://letterboxd.com/film/8-mile/,2.5,0
-Men in Black II,2002,https://letterboxd.com/film/men-in-black-ii/,2.5,0
-The Powerpuff Girls Movie,2002,https://letterboxd.com/film/the-powerpuff-girls-movie/,2.5,0
-Minority Report,2002,https://letterboxd.com/film/minority-report/,4.5,0
-Lilo & Stitch,2002,https://letterboxd.com/film/lilo-stitch/,4.5,0
-The Bourne Identity,2002,https://letterboxd.com/film/the-bourne-identity-2002/,3.5,0
-The Pianist,2002,https://letterboxd.com/film/the-pianist/,3.5,0
-Spirit: Stallion of the Cimarron,2002,https://letterboxd.com/film/spirit-stallion-of-the-cimarron/,4.0,0
-Punch-Drunk Love,2002,https://letterboxd.com/film/punch-drunk-love/,3.5,0
-City of God,2002,https://letterboxd.com/film/city-of-god/,4.0,0
-Star Wars: Episode II – Attack of the Clones,2002,https://letterboxd.com/film/star-wars-episode-ii-attack-of-the-clones/,2.0,0
-Insomnia,2002,https://letterboxd.com/film/insomnia-2002/,3.5,0
-Spider-Man,2002,https://letterboxd.com/film/spider-man/,4.0,0
-Panic Room,2002,https://letterboxd.com/film/panic-room/,4.0,0
-Ice Age,2002,https://letterboxd.com/film/ice-age/,1.5,0
-The Lord of the Rings: The Fellowship of the Ring,2001,https://letterboxd.com/film/the-lord-of-the-rings-the-fellowship-of-the-ring/,4.5,0
-Not Another Teen Movie,2001,https://letterboxd.com/film/not-another-teen-movie/,3.5,0
-Ocean's Eleven,2001,https://letterboxd.com/film/oceans-eleven-2001/,2.5,0
-Harry Potter and the Philosopher's Stone,2001,https://letterboxd.com/film/harry-potter-and-the-philosophers-stone/,4.0,0
-"Monsters, Inc.",2001,https://letterboxd.com/film/monsters-inc/,4.5,0
-The Royal Tenenbaums,2001,https://letterboxd.com/film/the-royal-tenenbaums/,3.0,0
-Zoolander,2001,https://letterboxd.com/film/zoolander/,2.5,0
-The Princess Diaries,2001,https://letterboxd.com/film/the-princess-diaries/,3.0,0
-Spirited Away,2001,https://letterboxd.com/film/spirited-away/,2.0,0
-Legally Blonde,2001,https://letterboxd.com/film/legally-blonde/,4.0,0
-Shaolin Soccer,2001,https://letterboxd.com/film/shaolin-soccer/,4.5,1
-The Fast and the Furious,2001,https://letterboxd.com/film/the-fast-and-the-furious-2001/,1.5,0
-Lara Croft: Tomb Raider,2001,https://letterboxd.com/film/lara-croft-tomb-raider/,2.0,0
+,,https://letterboxd.com/film/the-lion-king-3-hakuna-matata/,2.5,0
+,,https://letterboxd.com/film/speak/,3.5,0
+,,https://letterboxd.com/film/saw/,4.5,0
+,,https://letterboxd.com/film/take-out-2004/,2.5,0
+,,https://letterboxd.com/film/napoleon-dynamite/,2.0,0
+,,https://letterboxd.com/film/big-fish/,4.5,0
+,,https://letterboxd.com/film/the-lord-of-the-rings-the-return-of-the-king/,3.5,0
+,,https://letterboxd.com/film/oldboy/,3.5,0
+,,https://letterboxd.com/film/elf/,4.0,0
+,,https://letterboxd.com/film/batman-mystery-of-the-batwoman/,3.5,0
+,,https://letterboxd.com/film/brother-bear/,2.5,0
+,,https://letterboxd.com/film/my-girl-2003/,4.0,0
+,,https://letterboxd.com/film/kill-bill-vol-1/,4.0,0
+,,https://letterboxd.com/film/school-of-rock/,3.5,0
+,,https://letterboxd.com/film/love-actually/,3.5,0
+,,https://letterboxd.com/film/lost-in-translation/,1.5,0
+,,https://letterboxd.com/film/pirates-of-the-caribbean-the-curse-of-the-black-pearl/,4.0,0
+,,https://letterboxd.com/film/sinbad-legend-of-the-seven-seas/,3.0,0
+,,https://letterboxd.com/film/hulk/,1.5,0
+,,https://letterboxd.com/film/2-fast-2-furious/,2.5,0
+,,https://letterboxd.com/film/finding-nemo/,4.5,0
+,,https://letterboxd.com/film/bruce-almighty/,3.5,0
+,,https://letterboxd.com/film/memories-of-murder/,4.5,0
+,,https://letterboxd.com/film/x2/,3.5,0
+,,https://letterboxd.com/film/johnny-english/,3.5,0
+,,https://letterboxd.com/film/anger-management/,3.0,0
+,,https://letterboxd.com/film/daredevil/,3.0,0
+,,https://letterboxd.com/film/how-to-lose-a-guy-in-10-days/,3.0,0
+,,https://letterboxd.com/film/thirteen/,0.5,0
+,,https://letterboxd.com/film/national-security/,0.5,0
+,,https://letterboxd.com/film/hero-2002/,4.5,0
+,,https://letterboxd.com/film/the-lord-of-the-rings-the-two-towers/,4.0,0
+,,https://letterboxd.com/film/catch-me-if-you-can-2002/,3.5,0
+,,https://letterboxd.com/film/infernal-affairs/,3.5,0
+,,https://letterboxd.com/film/treasure-planet/,3.5,0
+,,https://letterboxd.com/film/harry-potter-and-the-chamber-of-secrets/,4.0,0
+,,https://letterboxd.com/film/28-days-later/,3.0,0
+,,https://letterboxd.com/film/8-mile/,2.5,0
+,,https://letterboxd.com/film/men-in-black-ii/,2.5,0
+,,https://letterboxd.com/film/the-powerpuff-girls-movie/,2.5,0
+,,https://letterboxd.com/film/minority-report/,4.5,0
+,,https://letterboxd.com/film/lilo-stitch/,4.5,0
+,,https://letterboxd.com/film/scooby-doo/,2.5,0
+,,https://letterboxd.com/film/the-bourne-identity-2002/,3.5,0
+,,https://letterboxd.com/film/the-pianist/,3.5,0
+,,https://letterboxd.com/film/spirit-stallion-of-the-cimarron/,4.0,0
+,,https://letterboxd.com/film/punch-drunk-love/,3.5,0
+,,https://letterboxd.com/film/city-of-god/,4.0,0
+,,https://letterboxd.com/film/star-wars-episode-ii-attack-of-the-clones/,2.0,0
+,,https://letterboxd.com/film/insomnia-2002/,3.5,0
+,,https://letterboxd.com/film/spider-man/,4.0,0
+,,https://letterboxd.com/film/panic-room/,4.0,0
+,,https://letterboxd.com/film/resident-evil/,2.0,0
+,,https://letterboxd.com/film/ice-age/,1.5,0
+,,https://letterboxd.com/film/the-lord-of-the-rings-the-fellowship-of-the-ring/,4.5,0
+,,https://letterboxd.com/film/not-another-teen-movie/,3.5,0
+,,https://letterboxd.com/film/oceans-eleven-2001/,2.5,0
+,,https://letterboxd.com/film/harry-potter-and-the-philosophers-stone/,4.0,0
+,,https://letterboxd.com/film/monsters-inc/,4.5,0
+,,https://letterboxd.com/film/the-royal-tenenbaums/,3.0,0
+,,https://letterboxd.com/film/zoolander/,2.5,0
+,,https://letterboxd.com/film/the-princess-diaries/,3.0,0
+,,https://letterboxd.com/film/spirited-away/,2.0,0
+,,https://letterboxd.com/film/legally-blonde/,4.0,0
+,,https://letterboxd.com/film/shaolin-soccer/,4.5,1
+,,https://letterboxd.com/film/the-fast-and-the-furious-2001/,1.5,0
+,,https://letterboxd.com/film/lara-croft-tomb-raider/,2.0,0
 Y Tu Mamá También,2001,https://letterboxd.com/film/y-tu-mama-tambien/,3.5,0
 Atlantis: The Lost Empire,2001,https://letterboxd.com/film/atlantis-the-lost-empire/,4.0,0
 Mulholland Drive,2001,https://letterboxd.com/film/mulholland-drive/,2.5,0
 Amélie,2001,https://letterboxd.com/film/amelie/,4.0,0
 Shrek,2001,https://letterboxd.com/film/shrek/,4.5,0
-Donnie Darko,2001,https://letterboxd.com/film/donnie-darko/,3.5,0
-Battle Royale,2000,https://letterboxd.com/film/battle-royale/,2.5,0
-Batman Beyond: Return of the Joker,2000,https://letterboxd.com/film/batman-beyond-return-of-the-joker/,4.0,0
-The Emperor's New Groove,2000,https://letterboxd.com/film/the-emperors-new-groove/,4.0,0
-Cast Away,2000,https://letterboxd.com/film/cast-away/,4.0,0
-The 6th Day,2000,https://letterboxd.com/film/the-6th-day/,2.0,0
-How the Grinch Stole Christmas,2000,https://letterboxd.com/film/how-the-grinch-stole-christmas-2000/,2.0,0
-Charlie's Angels,2000,https://letterboxd.com/film/charlies-angels/,2.5,0
-Memento,2000,https://letterboxd.com/film/memento/,5.0,1
-Snatch,2000,https://letterboxd.com/film/snatch/,2.5,0
-Buzz Lightyear of Star Command: The Adventure Begins,2000,https://letterboxd.com/film/buzz-lightyear-of-star-command-the-adventure-begins/,3.0,0
-X-Men,2000,https://letterboxd.com/film/x-men/,3.5,0
-Scary Movie,2000,https://letterboxd.com/film/scary-movie-2000/,3.5,0
-Chicken Run,2000,https://letterboxd.com/film/chicken-run/,4.5,1
-Mission: Impossible II,2000,https://letterboxd.com/film/mission-impossible-ii/,3.0,0
-"Crouching Tiger, Hidden Dragon",2000,https://letterboxd.com/film/crouching-tiger-hidden-dragon/,4.0,0
-Yi Yi,2000,https://letterboxd.com/film/yi-yi/,3.0,0
-"O Brother, Where Art Thou?",2000,https://letterboxd.com/film/o-brother-where-art-thou/,2.5,0
-Gladiator,2000,https://letterboxd.com/film/gladiator-2000/,3.0,0
-The Road to El Dorado,2000,https://letterboxd.com/film/the-road-to-el-dorado/,3.5,0
-Final Destination,2000,https://letterboxd.com/film/final-destination/,3.0,0
-Erin Brockovich,2000,https://letterboxd.com/film/erin-brockovich/,4.0,0
-Scream 3,2000,https://letterboxd.com/film/scream-3/,3.5,0
-American Psycho,2000,https://letterboxd.com/film/american-psycho/,2.0,0
-Man on the Moon,1999,https://letterboxd.com/film/man-on-the-moon/,3.0,0
-Magnolia,1999,https://letterboxd.com/film/magnolia/,2.5,0
-"Girl, Interrupted",1999,https://letterboxd.com/film/girl-interrupted/,3.5,0
-The Green Mile,1999,https://letterboxd.com/film/the-green-mile/,4.5,0
-Toy Story 2,1999,https://letterboxd.com/film/toy-story-2/,4.5,0
-But I'm a Cheerleader,1999,https://letterboxd.com/film/but-im-a-cheerleader/,2.5,0
-Fight Club,1999,https://letterboxd.com/film/fight-club/,2.5,0
-American Beauty,1999,https://letterboxd.com/film/american-beauty/,3.5,0
-The Sixth Sense,1999,https://letterboxd.com/film/the-sixth-sense/,3.5,0
-The Iron Giant,1999,https://letterboxd.com/film/the-iron-giant/,4.0,0
-Eyes Wide Shut,1999,https://letterboxd.com/film/eyes-wide-shut/,4.0,0
-American Pie,1999,https://letterboxd.com/film/american-pie/,4.0,0
-Tarzan,1999,https://letterboxd.com/film/tarzan/,4.0,0
-Star Wars: Episode I – The Phantom Menace,1999,https://letterboxd.com/film/star-wars-episode-i-the-phantom-menace/,3.0,0
-Notting Hill,1999,https://letterboxd.com/film/notting-hill/,4.5,1
-10 Things I Hate About You,1999,https://letterboxd.com/film/10-things-i-hate-about-you/,4.0,0
-The Matrix,1999,https://letterboxd.com/film/the-matrix/,3.0,0
-Kaun?,1999,https://letterboxd.com/film/kaun/,4.5,0
-Office Space,1999,https://letterboxd.com/film/office-space/,3.0,0
-The Blair Witch Project,1999,https://letterboxd.com/film/the-blair-witch-project/,3.5,0
-The Prince of Egypt,1998,https://letterboxd.com/film/the-prince-of-egypt/,3.0,0
-A Bug's Life,1998,https://letterboxd.com/film/a-bugs-life/,4.0,0
-Antz,1998,https://letterboxd.com/film/antz/,3.0,0
-Rushmore,1998,https://letterboxd.com/film/rushmore/,3.0,0
-Blade,1998,https://letterboxd.com/film/blade/,2.0,0
-The Parent Trap,1998,https://letterboxd.com/film/the-parent-trap-1998/,3.5,0
-Saving Private Ryan,1998,https://letterboxd.com/film/saving-private-ryan/,4.0,0
-There's Something About Mary,1998,https://letterboxd.com/film/theres-something-about-mary/,2.0,0
-Mulan,1998,https://letterboxd.com/film/mulan/,4.0,0
-The Truman Show,1998,https://letterboxd.com/film/the-truman-show/,5.0,1
-Following,1998,https://letterboxd.com/film/following/,3.5,0
-Batman & Mr. Freeze: SubZero,1998,https://letterboxd.com/film/batman-mr-freeze-subzero/,4.0,0
-Buffalo '66,1998,https://letterboxd.com/film/buffalo-66/,4.0,0
-The Big Lebowski,1998,https://letterboxd.com/film/the-big-lebowski/,4.5,1
-Home Alone 3,1997,https://letterboxd.com/film/home-alone-3/,1.0,0
-Scream 2,1997,https://letterboxd.com/film/scream-2/,4.5,0
-Jackie Brown,1997,https://letterboxd.com/film/jackie-brown/,4.0,0
-Good Will Hunting,1997,https://letterboxd.com/film/good-will-hunting/,4.0,0
-Geri's Game,1997,https://letterboxd.com/film/geris-game/,5.0,1
+,,https://letterboxd.com/film/donnie-darko/,3.5,0
+,,https://letterboxd.com/film/battle-royale/,2.5,0
+,,https://letterboxd.com/film/batman-beyond-return-of-the-joker/,4.0,0
+,,https://letterboxd.com/film/the-emperors-new-groove/,4.0,0
+,,https://letterboxd.com/film/cast-away/,4.0,0
+,,https://letterboxd.com/film/the-6th-day/,2.0,0
+,,https://letterboxd.com/film/how-the-grinch-stole-christmas-2000/,2.0,0
+,,https://letterboxd.com/film/charlies-angels/,2.5,0
+,,https://letterboxd.com/film/memento/,5.0,1
+,,https://letterboxd.com/film/snatch/,2.5,0
+,,https://letterboxd.com/film/buzz-lightyear-of-star-command-the-adventure-begins/,3.0,0
+,,https://letterboxd.com/film/x-men/,3.5,0
+,,https://letterboxd.com/film/scary-movie-2000/,3.5,0
+,,https://letterboxd.com/film/chicken-run/,4.5,1
+,,https://letterboxd.com/film/in-the-mood-for-love/,4.0,0
+,,https://letterboxd.com/film/mission-impossible-ii/,3.0,0
+,,https://letterboxd.com/film/crouching-tiger-hidden-dragon/,4.0,0
+,,https://letterboxd.com/film/yi-yi/,3.0,0
+,,https://letterboxd.com/film/o-brother-where-art-thou/,2.5,0
+,,https://letterboxd.com/film/gladiator-2000/,3.0,0
+,,https://letterboxd.com/film/the-road-to-el-dorado/,3.5,0
+,,https://letterboxd.com/film/final-destination/,3.0,0
+,,https://letterboxd.com/film/erin-brockovich/,4.0,0
+,,https://letterboxd.com/film/scream-3/,3.5,0
+,,https://letterboxd.com/film/american-psycho/,2.0,0
+,,https://letterboxd.com/film/man-on-the-moon/,3.0,0
+,,https://letterboxd.com/film/magnolia/,2.5,0
+,,https://letterboxd.com/film/girl-interrupted/,3.5,0
+,,https://letterboxd.com/film/the-green-mile/,4.5,0
+,,https://letterboxd.com/film/toy-story-2/,4.5,0
+,,https://letterboxd.com/film/but-im-a-cheerleader/,2.5,0
+,,https://letterboxd.com/film/fight-club/,2.5,0
+,,https://letterboxd.com/film/american-beauty/,3.5,0
+,,https://letterboxd.com/film/mystery-men/,3.0,0
+,,https://letterboxd.com/film/the-sixth-sense/,3.5,0
+,,https://letterboxd.com/film/the-iron-giant/,4.0,0
+,,https://letterboxd.com/film/eyes-wide-shut/,4.0,0
+,,https://letterboxd.com/film/american-pie/,4.0,0
+,,https://letterboxd.com/film/tarzan/,4.0,0
+,,https://letterboxd.com/film/star-wars-episode-i-the-phantom-menace/,3.0,0
+,,https://letterboxd.com/film/notting-hill/,4.5,1
+,,https://letterboxd.com/film/10-things-i-hate-about-you/,4.0,0
+,,https://letterboxd.com/film/the-matrix/,3.0,0
+,,https://letterboxd.com/film/kaun/,4.5,0
+,,https://letterboxd.com/film/office-space/,3.0,0
+,,https://letterboxd.com/film/the-blair-witch-project/,3.5,0
+,,https://letterboxd.com/film/youve-got-mail/,3.0,0
+,,https://letterboxd.com/film/the-prince-of-egypt/,3.0,0
+,,https://letterboxd.com/film/a-bugs-life/,4.0,0
+,,https://letterboxd.com/film/antz/,3.0,0
+,,https://letterboxd.com/film/rushmore/,3.0,0
+,,https://letterboxd.com/film/blade/,2.0,0
+,,https://letterboxd.com/film/the-parent-trap-1998/,3.5,0
+,,https://letterboxd.com/film/saving-private-ryan/,4.0,0
+,,https://letterboxd.com/film/theres-something-about-mary/,2.0,0
+,,https://letterboxd.com/film/mulan/,4.0,0
+,,https://letterboxd.com/film/the-truman-show/,5.0,1
+,,https://letterboxd.com/film/the-celebration/,1.5,0
+,,https://letterboxd.com/film/following/,3.5,0
+,,https://letterboxd.com/film/batman-mr-freeze-subzero/,4.0,0
+,,https://letterboxd.com/film/buffalo-66/,4.0,0
+,,https://letterboxd.com/film/the-big-lebowski/,4.5,1
+,,https://letterboxd.com/film/home-alone-3/,1.0,0
+,,https://letterboxd.com/film/scream-2/,4.5,0
+,,https://letterboxd.com/film/jackie-brown/,4.0,0
+,,https://letterboxd.com/film/good-will-hunting/,4.0,0
+,,https://letterboxd.com/film/geris-game/,5.0,1
 Titanic,1997,https://letterboxd.com/film/titanic-1997/,3.0,0
 I Know What You Did Last Summer,1997,https://letterboxd.com/film/i-know-what-you-did-last-summer/,4.0,0
 Boogie Nights,1997,https://letterboxd.com/film/boogie-nights/,3.0,0
 Perfect Blue,1997,https://letterboxd.com/film/perfect-blue/,4.0,0
-Princess Mononoke,1997,https://letterboxd.com/film/princess-mononoke/,4.5,0
-Bean,1997,https://letterboxd.com/film/bean/,3.0,0
-Face/Off,1997,https://letterboxd.com/film/face-off/,2.0,0
-Men in Black,1997,https://letterboxd.com/film/men-in-black/,3.5,0
-Hercules,1997,https://letterboxd.com/film/hercules-1997/,5.0,1
-L.A. Confidential,1997,https://letterboxd.com/film/la-confidential/,2.0,0
-Funny Games,1997,https://letterboxd.com/film/funny-games/,3.5,0
-Austin Powers: International Man of Mystery,1997,https://letterboxd.com/film/austin-powers-international-man-of-mystery/,2.0,0
-Liar Liar,1997,https://letterboxd.com/film/liar-liar/,3.5,0
-The God of Cookery,1996,https://letterboxd.com/film/the-god-of-cookery/,2.0,0
-Scream,1996,https://letterboxd.com/film/scream/,5.0,1
-Matilda,1996,https://letterboxd.com/film/matilda/,4.0,0
-Phenomenon,1996,https://letterboxd.com/film/phenomenon/,2.0,0
-The Nutty Professor,1996,https://letterboxd.com/film/the-nutty-professor-1996/,2.0,0
-Independence Day,1996,https://letterboxd.com/film/independence-day/,2.5,0
-The Hunchback of Notre Dame,1996,https://letterboxd.com/film/the-hunchback-of-notre-dame-1996/,4.0,0
-The Cable Guy,1996,https://letterboxd.com/film/the-cable-guy/,1.5,0
-Mission: Impossible,1996,https://letterboxd.com/film/mission-impossible/,3.5,0
-Fargo,1996,https://letterboxd.com/film/fargo/,3.0,0
-The Birdcage,1996,https://letterboxd.com/film/the-birdcage/,4.5,0
-Trainspotting,1996,https://letterboxd.com/film/trainspotting/,3.5,1
-Bottle Rocket,1996,https://letterboxd.com/film/bottle-rocket-1996/,2.0,0
-Happy Gilmore,1996,https://letterboxd.com/film/happy-gilmore/,1.5,0
-From Dusk Till Dawn,1996,https://letterboxd.com/film/from-dusk-till-dawn/,3.5,0
-Jumanji,1995,https://letterboxd.com/film/jumanji/,2.0,0
-Heat,1995,https://letterboxd.com/film/heat-1995/,3.0,0
-Toy Story,1995,https://letterboxd.com/film/toy-story/,4.5,0
-Ace Ventura: When Nature Calls,1995,https://letterboxd.com/film/ace-ventura-when-nature-calls/,2.5,0
-Four Rooms,1995,https://letterboxd.com/film/four-rooms/,2.5,0
-Se7en,1995,https://letterboxd.com/film/se7en/,4.5,0
-Fallen Angels,1995,https://letterboxd.com/film/fallen-angels/,1.0,0
-Whisper of the Heart,1995,https://letterboxd.com/film/whisper-of-the-heart/,2.5,0
-Clueless,1995,https://letterboxd.com/film/clueless/,3.0,0
-Pocahontas,1995,https://letterboxd.com/film/pocahontas/,2.5,0
-La Haine,1995,https://letterboxd.com/film/la-haine/,1.5,0
-Friday,1995,https://letterboxd.com/film/friday/,3.0,0
-A Goofy Movie,1995,https://letterboxd.com/film/a-goofy-movie/,3.5,0
-A Chinese Odyssey Part Two: Cinderella,1995,https://letterboxd.com/film/a-chinese-odyssey-part-two-cinderella/,2.0,0
-The Usual Suspects,1995,https://letterboxd.com/film/the-usual-suspects/,2.5,0
-A Chinese Odyssey Part One: Pandora's Box,1995,https://letterboxd.com/film/a-chinese-odyssey-part-one-pandoras-box/,2.0,0
-Before Sunrise,1995,https://letterboxd.com/film/before-sunrise/,4.5,0
-Ri¢hie Ri¢h,1994,https://letterboxd.com/film/rihie-rih/,2.0,0
-Dumb and Dumber,1994,https://letterboxd.com/film/dumb-and-dumber/,3.5,0
-The Santa Clause,1994,https://letterboxd.com/film/the-santa-clause/,2.5,0
-From Beijing with Love,1994,https://letterboxd.com/film/from-beijing-with-love/,3.5,0
-Ed Wood,1994,https://letterboxd.com/film/ed-wood/,4.0,0
-Léon: The Professional,1994,https://letterboxd.com/film/leon-the-professional/,4.5,1
-The Shawshank Redemption,1994,https://letterboxd.com/film/the-shawshank-redemption/,4.5,0
-The Mask,1994,https://letterboxd.com/film/the-mask-1994/,3.5,0
-Forrest Gump,1994,https://letterboxd.com/film/forrest-gump/,3.5,0
-The Lion King,1994,https://letterboxd.com/film/the-lion-king/,4.5,0
-Speed,1994,https://letterboxd.com/film/speed/,4.5,0
-Pulp Fiction,1994,https://letterboxd.com/film/pulp-fiction/,5.0,1
-Eat Drink Man Woman,1994,https://letterboxd.com/film/eat-drink-man-woman/,1.5,0
-Fear City: A Family-Style Comedy,1994,https://letterboxd.com/film/fear-city-a-family-style-comedy/,2.0,0
-Love on Delivery,1994,https://letterboxd.com/film/love-on-delivery/,4.5,1
-Ace Ventura: Pet Detective,1994,https://letterboxd.com/film/ace-ventura-pet-detective/,3.0,0
-Batman: Mask of the Phantasm,1993,https://letterboxd.com/film/batman-mask-of-the-phantasm/,3.5,0
-Schindler's List,1993,https://letterboxd.com/film/schindlers-list/,3.5,0
-Mrs. Doubtfire,1993,https://letterboxd.com/film/mrs-doubtfire/,4.5,0
-Addams Family Values,1993,https://letterboxd.com/film/addams-family-values/,3.5,0
-The Three Musketeers,1993,https://letterboxd.com/film/the-three-musketeers-1993/,1.5,0
-Carlito's Way,1993,https://letterboxd.com/film/carlitos-way/,3.5,0
-The Nightmare Before Christmas,1993,https://letterboxd.com/film/the-nightmare-before-christmas/,3.5,0
-True Romance,1993,https://letterboxd.com/film/true-romance/,3.5,0
-Flirting Scholar,1993,https://letterboxd.com/film/flirting-scholar/,3.5,0
+,,https://letterboxd.com/film/princess-mononoke/,4.5,0
+,,https://letterboxd.com/film/bean/,3.0,0
+,,https://letterboxd.com/film/face-off/,2.0,0
+,,https://letterboxd.com/film/men-in-black/,3.5,0
+,,https://letterboxd.com/film/hercules-1997/,5.0,1
+,,https://letterboxd.com/film/taste-of-cherry/,3.5,0
+,,https://letterboxd.com/film/la-confidential/,2.0,0
+,,https://letterboxd.com/film/funny-games/,3.5,0
+,,https://letterboxd.com/film/austin-powers-international-man-of-mystery/,2.0,0
+,,https://letterboxd.com/film/liar-liar/,3.5,0
+,,https://letterboxd.com/film/the-god-of-cookery/,2.0,0
+,,https://letterboxd.com/film/scream/,4.5,1
+,,https://letterboxd.com/film/comrades-almost-a-love-story/,4.0,0
+,,https://letterboxd.com/film/matilda/,4.0,0
+,,https://letterboxd.com/film/phenomenon/,2.0,0
+,,https://letterboxd.com/film/the-nutty-professor-1996/,2.0,0
+,,https://letterboxd.com/film/independence-day/,2.5,0
+,,https://letterboxd.com/film/the-hunchback-of-notre-dame-1996/,4.0,0
+,,https://letterboxd.com/film/the-cable-guy/,1.5,0
+,,https://letterboxd.com/film/mission-impossible/,3.5,0
+,,https://letterboxd.com/film/fargo/,3.0,0
+,,https://letterboxd.com/film/the-birdcage/,4.5,0
+,,https://letterboxd.com/film/trainspotting/,3.5,1
+,,https://letterboxd.com/film/bottle-rocket-1996/,2.0,0
+,,https://letterboxd.com/film/happy-gilmore/,1.5,0
+,,https://letterboxd.com/film/from-dusk-till-dawn/,3.5,0
+,,https://letterboxd.com/film/jumanji/,2.0,0
+,,https://letterboxd.com/film/heat-1995/,3.0,0
+,,https://letterboxd.com/film/toy-story/,4.5,0
+,,https://letterboxd.com/film/ace-ventura-when-nature-calls/,2.5,0
+,,https://letterboxd.com/film/four-rooms/,2.5,0
+,,https://letterboxd.com/film/se7en/,4.5,0
+,,https://letterboxd.com/film/fallen-angels/,1.0,0
+,,https://letterboxd.com/film/whisper-of-the-heart/,2.5,0
+,,https://letterboxd.com/film/clueless/,3.0,0
+,,https://letterboxd.com/film/pocahontas/,2.5,0
+,,https://letterboxd.com/film/la-haine/,1.5,0
+,,https://letterboxd.com/film/friday/,3.0,0
+,,https://letterboxd.com/film/a-goofy-movie/,3.5,0
+,,https://letterboxd.com/film/a-chinese-odyssey-part-two-cinderella/,2.0,0
+,,https://letterboxd.com/film/the-usual-suspects/,2.5,0
+,,https://letterboxd.com/film/a-chinese-odyssey-part-one-pandoras-box/,2.0,0
+,,https://letterboxd.com/film/before-sunrise/,4.5,0
+,,https://letterboxd.com/film/rihie-rih/,2.0,0
+,,https://letterboxd.com/film/dumb-and-dumber/,3.5,0
+,,https://letterboxd.com/film/the-santa-clause/,2.5,0
+,,https://letterboxd.com/film/from-beijing-with-love/,3.5,0
+,,https://letterboxd.com/film/ed-wood/,4.0,0
+,,https://letterboxd.com/film/leon-the-professional/,4.5,1
+,,https://letterboxd.com/film/the-shawshank-redemption/,4.5,0
+,,https://letterboxd.com/film/the-mask-1994/,3.5,0
+,,https://letterboxd.com/film/forrest-gump/,3.5,0
+,,https://letterboxd.com/film/the-lion-king/,4.5,0
+,,https://letterboxd.com/film/speed/,4.5,0
+,,https://letterboxd.com/film/pulp-fiction/,5.0,1
+,,https://letterboxd.com/film/eat-drink-man-woman/,1.5,0
+,,https://letterboxd.com/film/fear-city-a-family-style-comedy/,2.0,0
+,,https://letterboxd.com/film/love-on-delivery/,4.5,1
+,,https://letterboxd.com/film/ace-ventura-pet-detective/,3.0,0
+,,https://letterboxd.com/film/batman-mask-of-the-phantasm/,3.5,0
+,,https://letterboxd.com/film/schindlers-list/,3.5,0
+,,https://letterboxd.com/film/mrs-doubtfire/,4.5,0
+,,https://letterboxd.com/film/addams-family-values/,3.5,0
+,,https://letterboxd.com/film/the-three-musketeers-1993/,1.5,0
+,,https://letterboxd.com/film/carlitos-way/,3.5,0
+,,https://letterboxd.com/film/the-nightmare-before-christmas/,3.5,0
+,,https://letterboxd.com/film/true-romance/,3.5,0
+,,https://letterboxd.com/film/flirting-scholar/,3.5,0
 Sleepless in Seattle,1993,https://letterboxd.com/film/sleepless-in-seattle/,3.0,0
 Jurassic Park,1993,https://letterboxd.com/film/jurassic-park/,3.5,0
 Groundhog Day,1993,https://letterboxd.com/film/groundhog-day/,4.0,0
@@ -1165,209 +1235,226 @@ King of Beggars,1992,https://letterboxd.com/film/king-of-beggars/,2.0,0
 The Muppet Christmas Carol,1992,https://letterboxd.com/film/the-muppet-christmas-carol/,3.5,0
 Home Alone 2: Lost in New York,1992,https://letterboxd.com/film/home-alone-2-lost-in-new-york/,4.5,0
 Aladdin,1992,https://letterboxd.com/film/aladdin/,4.5,0
-Tom and Jerry: The Movie,1992,https://letterboxd.com/film/tom-and-jerry-the-movie/,2.5,0
-Death Becomes Her,1992,https://letterboxd.com/film/death-becomes-her/,3.5,0
-Buffy the Vampire Slayer,1992,https://letterboxd.com/film/buffy-the-vampire-slayer/,3.0,0
-Batman Returns,1992,https://letterboxd.com/film/batman-returns/,3.5,0
-Twin Peaks: Fire Walk with Me,1992,https://letterboxd.com/film/twin-peaks-fire-walk-with-me/,1.0,0
-Fight Back to School 2,1992,https://letterboxd.com/film/fight-back-to-school-2/,2.0,0
-Reservoir Dogs,1992,https://letterboxd.com/film/reservoir-dogs/,3.5,0
-My Girl,1991,https://letterboxd.com/film/my-girl/,4.5,0
-The Addams Family,1991,https://letterboxd.com/film/the-addams-family/,3.0,0
-Beauty and the Beast,1991,https://letterboxd.com/film/beauty-and-the-beast-1991/,4.5,0
-Raise the Red Lantern,1991,https://letterboxd.com/film/raise-the-red-lantern/,4.5,0
-Fight Back to School,1991,https://letterboxd.com/film/fight-back-to-school/,2.5,0
-Terminator 2: Judgment Day,1991,https://letterboxd.com/film/terminator-2-judgment-day/,4.0,0
-The Silence of the Lambs,1991,https://letterboxd.com/film/the-silence-of-the-lambs/,4.0,0
-Edward Scissorhands,1990,https://letterboxd.com/film/edward-scissorhands/,4.0,0
-Misery,1990,https://letterboxd.com/film/misery/,4.5,1
-Home Alone,1990,https://letterboxd.com/film/home-alone/,4.5,1
-GoodFellas,1990,https://letterboxd.com/film/goodfellas/,4.0,0
-Dick Tracy,1990,https://letterboxd.com/film/dick-tracy/,2.5,0
-Back to the Future Part III,1990,https://letterboxd.com/film/back-to-the-future-part-iii/,4.5,0
-Pretty Woman,1990,https://letterboxd.com/film/pretty-woman/,3.0,0
-God of Gamblers,1989,https://letterboxd.com/film/god-of-gamblers/,2.0,0
-National Lampoon's Christmas Vacation,1989,https://letterboxd.com/film/national-lampoons-christmas-vacation/,3.0,0
-Back to the Future Part II,1989,https://letterboxd.com/film/back-to-the-future-part-ii/,4.5,0
-The Little Mermaid,1989,https://letterboxd.com/film/the-little-mermaid/,3.5,0
-Uncle Buck,1989,https://letterboxd.com/film/uncle-buck/,3.5,0
-When Harry Met Sally...,1989,https://letterboxd.com/film/when-harry-met-sally/,4.0,0
-"Honey, I Shrunk the Kids",1989,https://letterboxd.com/film/honey-i-shrunk-the-kids/,2.0,0
-Batman,1989,https://letterboxd.com/film/batman-1989/,3.5,0
-Ghostbusters II,1989,https://letterboxd.com/film/ghostbusters-ii/,2.0,0
-Dead Poets Society,1989,https://letterboxd.com/film/dead-poets-society/,5.0,1
-Indiana Jones and the Last Crusade,1989,https://letterboxd.com/film/indiana-jones-and-the-last-crusade/,4.0,0
-Do the Right Thing,1989,https://letterboxd.com/film/do-the-right-thing/,1.5,0
-Dirty Rotten Scoundrels,1988,https://letterboxd.com/film/dirty-rotten-scoundrels/,3.0,0
-Rain Man,1988,https://letterboxd.com/film/rain-man/,4.0,0
-Twins,1988,https://letterboxd.com/film/twins/,2.0,0
-The Naked Gun: From the Files of Police Squad!,1988,https://letterboxd.com/film/the-naked-gun-from-the-files-of-police-squad/,2.0,0
-Elvira: Mistress of the Dark,1988,https://letterboxd.com/film/elvira-mistress-of-the-dark/,2.5,0
-Cinema Paradiso,1988,https://letterboxd.com/film/cinema-paradiso/,4.0,0
-Earth Girls Are Easy,1988,https://letterboxd.com/film/earth-girls-are-easy/,2.5,0
-Die Hard,1988,https://letterboxd.com/film/die-hard/,3.5,0
-Who Framed Roger Rabbit,1988,https://letterboxd.com/film/who-framed-roger-rabbit/,3.5,0
-Big,1988,https://letterboxd.com/film/big/,3.5,0
-Grave of the Fireflies,1988,https://letterboxd.com/film/grave-of-the-fireflies/,3.5,0
-My Neighbor Totoro,1988,https://letterboxd.com/film/my-neighbor-totoro/,3.5,0
-Beetlejuice,1988,https://letterboxd.com/film/beetlejuice/,3.5,0
-3 Men and a Baby,1987,https://letterboxd.com/film/3-men-and-a-baby/,1.0,0
-"Planes, Trains and Automobiles",1987,https://letterboxd.com/film/planes-trains-and-automobiles/,4.5,1
-The Princess Bride,1987,https://letterboxd.com/film/the-princess-bride/,4.5,0
-Hellraiser,1987,https://letterboxd.com/film/hellraiser/,2.0,0
-Full Metal Jacket,1987,https://letterboxd.com/film/full-metal-jacket/,4.0,0
-Stand by Me,1986,https://letterboxd.com/film/stand-by-me/,3.0,0
-Aliens,1986,https://letterboxd.com/film/aliens/,4.0,0
-The Great Mouse Detective,1986,https://letterboxd.com/film/the-great-mouse-detective/,4.0,0
-Ferris Bueller's Day Off,1986,https://letterboxd.com/film/ferris-buellers-day-off/,5.0,1
-Top Gun,1986,https://letterboxd.com/film/top-gun/,2.0,0
-Police Story,1985,https://letterboxd.com/film/police-story/,2.0,0
-Clue,1985,https://letterboxd.com/film/clue/,3.5,0
-After Hours,1985,https://letterboxd.com/film/after-hours/,2.0,0
-Back to the Future,1985,https://letterboxd.com/film/back-to-the-future/,5.0,1
-The Breakfast Club,1985,https://letterboxd.com/film/the-breakfast-club/,4.5,0
-Phenomena,1985,https://letterboxd.com/film/phenomena/,1.5,0
-"Silent Night, Deadly Night",1984,https://letterboxd.com/film/silent-night-deadly-night/,2.5,0
+,,https://letterboxd.com/film/tom-and-jerry-the-movie/,2.5,0
+,,https://letterboxd.com/film/death-becomes-her/,3.5,0
+,,https://letterboxd.com/film/buffy-the-vampire-slayer/,3.0,0
+,,https://letterboxd.com/film/batman-returns/,3.5,0
+,,https://letterboxd.com/film/twin-peaks-fire-walk-with-me/,1.0,0
+,,https://letterboxd.com/film/fight-back-to-school-2/,2.0,0
+,,https://letterboxd.com/film/reservoir-dogs/,3.5,0
+,,https://letterboxd.com/film/my-girl/,4.5,0
+,,https://letterboxd.com/film/the-addams-family/,3.0,0
+,,https://letterboxd.com/film/beauty-and-the-beast-1991/,4.5,0
+,,https://letterboxd.com/film/raise-the-red-lantern/,4.5,0
+,,https://letterboxd.com/film/fight-back-to-school/,2.5,0
+,,https://letterboxd.com/film/terminator-2-judgment-day/,4.0,0
+,,https://letterboxd.com/film/the-silence-of-the-lambs/,4.0,0
+,,https://letterboxd.com/film/edward-scissorhands/,4.0,0
+,,https://letterboxd.com/film/misery/,4.5,1
+,,https://letterboxd.com/film/home-alone/,4.5,1
+,,https://letterboxd.com/film/goodfellas/,4.0,0
+,,https://letterboxd.com/film/dick-tracy/,2.5,0
+,,https://letterboxd.com/film/back-to-the-future-part-iii/,4.5,0
+,,https://letterboxd.com/film/pretty-woman/,3.0,0
+,,https://letterboxd.com/film/god-of-gamblers/,2.0,0
+,,https://letterboxd.com/film/national-lampoons-christmas-vacation/,3.0,0
+,,https://letterboxd.com/film/back-to-the-future-part-ii/,4.5,0
+,,https://letterboxd.com/film/the-little-mermaid/,3.5,0
+,,https://letterboxd.com/film/uncle-buck/,3.5,0
+,,https://letterboxd.com/film/when-harry-met-sally/,4.0,0
+,,https://letterboxd.com/film/honey-i-shrunk-the-kids/,2.0,0
+,,https://letterboxd.com/film/batman-1989/,3.5,0
+,,https://letterboxd.com/film/ghostbusters-ii/,2.0,0
+,,https://letterboxd.com/film/dead-poets-society/,4.5,1
+,,https://letterboxd.com/film/indiana-jones-and-the-last-crusade/,4.0,0
+,,https://letterboxd.com/film/do-the-right-thing/,1.5,0
+,,https://letterboxd.com/film/dirty-rotten-scoundrels/,3.0,0
+,,https://letterboxd.com/film/rain-man/,4.0,0
+,,https://letterboxd.com/film/twins/,2.0,0
+,,https://letterboxd.com/film/the-naked-gun-from-the-files-of-police-squad/,2.0,0
+,,https://letterboxd.com/film/elvira-mistress-of-the-dark/,2.5,0
+,,https://letterboxd.com/film/cinema-paradiso/,4.0,0
+,,https://letterboxd.com/film/earth-girls-are-easy/,2.5,0
+,,https://letterboxd.com/film/die-hard/,3.5,0
+,,https://letterboxd.com/film/who-framed-roger-rabbit/,3.5,0
+,,https://letterboxd.com/film/big/,3.5,0
+,,https://letterboxd.com/film/grave-of-the-fireflies/,3.5,0
+,,https://letterboxd.com/film/my-neighbor-totoro/,3.5,0
+,,https://letterboxd.com/film/beetlejuice/,3.5,0
+,,https://letterboxd.com/film/planes-trains-and-automobiles/,4.5,1
+,,https://letterboxd.com/film/3-men-and-a-baby/,1.0,0
+,,https://letterboxd.com/film/the-princess-bride/,4.5,0
+,,https://letterboxd.com/film/hellraiser/,2.0,0
+,,https://letterboxd.com/film/full-metal-jacket/,4.0,0
+,,https://letterboxd.com/film/predator/,1.0,0
+,,https://letterboxd.com/film/stand-by-me/,3.0,0
+,,https://letterboxd.com/film/aliens/,4.0,0
+,,https://letterboxd.com/film/the-great-mouse-detective/,4.0,0
+,,https://letterboxd.com/film/ferris-buellers-day-off/,4.5,1
+,,https://letterboxd.com/film/top-gun/,2.0,0
+,,https://letterboxd.com/film/police-story/,3.0,0
+,,https://letterboxd.com/film/clue/,3.5,0
+,,https://letterboxd.com/film/after-hours/,2.0,0
+,,https://letterboxd.com/film/weird-science/,2.0,0
+,,https://letterboxd.com/film/back-to-the-future/,5.0,1
+,,https://letterboxd.com/film/the-breakfast-club/,4.5,0
+,,https://letterboxd.com/film/phenomena/,1.5,0
+,,https://letterboxd.com/film/silent-night-deadly-night/,2.5,0
 A Nightmare on Elm Street,1984,https://letterboxd.com/film/a-nightmare-on-elm-street/,3.5,0
 The Terminator,1984,https://letterboxd.com/film/the-terminator/,3.5,0
+Amadeus,1984,https://letterboxd.com/film/amadeus/,5.0,1
 Supergirl,1984,https://letterboxd.com/film/supergirl/,2.5,0
-Ghostbusters,1984,https://letterboxd.com/film/ghostbusters/,3.0,0
 Gremlins,1984,https://letterboxd.com/film/gremlins/,3.5,0
+Ghostbusters,1984,https://letterboxd.com/film/ghostbusters/,3.0,0
 "Paris, Texas",1984,https://letterboxd.com/film/paris-texas/,3.5,0
-Indiana Jones and the Temple of Doom,1984,https://letterboxd.com/film/indiana-jones-and-the-temple-of-doom/,3.5,0
 Sixteen Candles,1984,https://letterboxd.com/film/sixteen-candles/,2.5,0
+Indiana Jones and the Temple of Doom,1984,https://letterboxd.com/film/indiana-jones-and-the-temple-of-doom/,3.5,0
 Police Academy,1984,https://letterboxd.com/film/police-academy/,2.5,0
-A Christmas Story,1983,https://letterboxd.com/film/a-christmas-story-1983/,3.0,0
-Return of the Jedi,1983,https://letterboxd.com/film/return-of-the-jedi/,4.0,0
-The King of Comedy,1982,https://letterboxd.com/film/the-king-of-comedy/,4.0,0
-Blade Runner,1982,https://letterboxd.com/film/blade-runner/,2.5,0
-The Thing,1982,https://letterboxd.com/film/the-thing/,3.0,0
-E.T. the Extra-Terrestrial,1982,https://letterboxd.com/film/et-the-extra-terrestrial/,3.5,0
-Blow Out,1981,https://letterboxd.com/film/blow-out/,4.0,0
-Raiders of the Lost Ark,1981,https://letterboxd.com/film/raiders-of-the-lost-ark/,3.0,0
-Possession,1981,https://letterboxd.com/film/possession/,0.5,0
-Raging Bull,1980,https://letterboxd.com/film/raging-bull/,3.5,0
-The Elephant Man,1980,https://letterboxd.com/film/the-elephant-man/,4.5,0
-Airplane!,1980,https://letterboxd.com/film/airplane/,3.5,0
-The Shining,1980,https://letterboxd.com/film/the-shining/,3.5,0
-The Empire Strikes Back,1980,https://letterboxd.com/film/the-empire-strikes-back/,4.0,0
-Life of Brian,1979,https://letterboxd.com/film/life-of-brian/,4.0,0
-Alien,1979,https://letterboxd.com/film/alien/,3.5,0
-Apocalypse Now,1979,https://letterboxd.com/film/apocalypse-now/,4.0,0
-Superman,1978,https://letterboxd.com/film/superman/,3.5,0
-Halloween,1978,https://letterboxd.com/film/halloween-1978/,2.5,0
-Piranha,1978,https://letterboxd.com/film/piranha/,2.5,0
-Grease,1978,https://letterboxd.com/film/grease/,2.5,0
-Close Encounters of the Third Kind,1977,https://letterboxd.com/film/close-encounters-of-the-third-kind/,3.0,0
-Star Wars,1977,https://letterboxd.com/film/star-wars/,3.5,0
-Network,1976,https://letterboxd.com/film/network/,1.5,0
-Taxi Driver,1976,https://letterboxd.com/film/taxi-driver/,3.0,0
-Barry Lyndon,1975,https://letterboxd.com/film/barry-lyndon/,4.0,0
-One Flew Over the Cuckoo's Nest,1975,https://letterboxd.com/film/one-flew-over-the-cuckoos-nest/,4.0,0
-Dog Day Afternoon,1975,https://letterboxd.com/film/dog-day-afternoon/,4.0,0
-The Rocky Horror Picture Show,1975,https://letterboxd.com/film/the-rocky-horror-picture-show/,2.0,0
-Jaws,1975,https://letterboxd.com/film/jaws/,3.5,0
-Monty Python and the Holy Grail,1975,https://letterboxd.com/film/monty-python-and-the-holy-grail/,3.5,0
-Deep Red,1975,https://letterboxd.com/film/deep-red/,3.5,0
-The Texas Chain Saw Massacre,1974,https://letterboxd.com/film/the-texas-chain-saw-massacre/,4.0,0
-Chinatown,1974,https://letterboxd.com/film/chinatown/,4.0,0
-The Conversation,1974,https://letterboxd.com/film/the-conversation/,1.5,0
-The Exorcist,1973,https://letterboxd.com/film/the-exorcist/,2.0,0
-Lady Snowblood,1973,https://letterboxd.com/film/lady-snowblood/,2.0,0
-Don't Look Now,1973,https://letterboxd.com/film/dont-look-now/,1.5,0
-Fantastic Planet,1973,https://letterboxd.com/film/fantastic-planet/,3.5,0
-Paper Moon,1973,https://letterboxd.com/film/paper-moon/,4.0,0
-The Long Goodbye,1973,https://letterboxd.com/film/the-long-goodbye/,1.0,0
-The Godfather,1972,https://letterboxd.com/film/the-godfather/,2.5,0
-"What's Up, Doc?",1972,https://letterboxd.com/film/whats-up-doc-1972/,4.0,0
-A Clockwork Orange,1971,https://letterboxd.com/film/a-clockwork-orange/,4.0,0
-The Private Life of Sherlock Holmes,1970,https://letterboxd.com/film/the-private-life-of-sherlock-holmes/,2.5,0
-The Bird with the Crystal Plumage,1970,https://letterboxd.com/film/the-bird-with-the-crystal-plumage/,4.0,0
-Barbarella,1968,https://letterboxd.com/film/barbarella/,2.5,0
-Rosemary's Baby,1968,https://letterboxd.com/film/rosemarys-baby/,4.0,0
-2001: A Space Odyssey,1968,https://letterboxd.com/film/2001-a-space-odyssey/,3.0,0
-Le Samouraï,1967,https://letterboxd.com/film/le-samourai/,2.0,0
-"The Good, the Bad and the Ugly",1966,https://letterboxd.com/film/the-good-the-bad-and-the-ugly/,4.5,0
-The Fortune Cookie,1966,https://letterboxd.com/film/the-fortune-cookie/,4.5,0
+,,https://letterboxd.com/film/a-christmas-story-1983/,3.0,0
+,,https://letterboxd.com/film/return-of-the-jedi/,4.0,0
+,,https://letterboxd.com/film/the-king-of-comedy/,4.0,0
+,,https://letterboxd.com/film/blade-runner/,2.5,0
+,,https://letterboxd.com/film/the-thing/,3.0,0
+,,https://letterboxd.com/film/et-the-extra-terrestrial/,3.5,0
+,,https://letterboxd.com/film/das-boot/,3.0,0
+,,https://letterboxd.com/film/blow-out/,4.0,0
+,,https://letterboxd.com/film/raiders-of-the-lost-ark/,3.0,0
+,,https://letterboxd.com/film/possession/,0.5,0
+,,https://letterboxd.com/film/raging-bull/,3.5,0
+,,https://letterboxd.com/film/the-elephant-man/,4.5,0
+,,https://letterboxd.com/film/airplane/,3.5,0
+,,https://letterboxd.com/film/the-shining/,3.5,0
+,,https://letterboxd.com/film/the-empire-strikes-back/,4.0,0
+,,https://letterboxd.com/film/life-of-brian/,4.0,0
+,,https://letterboxd.com/film/alien/,3.5,0
+,,https://letterboxd.com/film/apocalypse-now/,4.0,0
+,,https://letterboxd.com/film/superman/,3.5,0
+,,https://letterboxd.com/film/halloween-1978/,2.5,0
+,,https://letterboxd.com/film/autumn-sonata/,3.5,0
+,,https://letterboxd.com/film/dawn-of-the-dead/,1.5,0
+,,https://letterboxd.com/film/piranha/,2.5,0
+,,https://letterboxd.com/film/grease/,2.5,0
+,,https://letterboxd.com/film/close-encounters-of-the-third-kind/,3.0,0
+,,https://letterboxd.com/film/star-wars/,3.5,0
+,,https://letterboxd.com/film/annie-hall/,3.5,0
+,,https://letterboxd.com/film/rocky/,2.5,0
+,,https://letterboxd.com/film/network/,1.5,0
+,,https://letterboxd.com/film/taxi-driver/,3.0,0
+,,https://letterboxd.com/film/barry-lyndon/,4.0,0
+,,https://letterboxd.com/film/one-flew-over-the-cuckoos-nest/,4.0,0
+,,https://letterboxd.com/film/dog-day-afternoon/,4.0,0
+,,https://letterboxd.com/film/the-rocky-horror-picture-show/,2.0,0
+,,https://letterboxd.com/film/jaws/,3.5,0
+,,https://letterboxd.com/film/monty-python-and-the-holy-grail/,3.5,0
+,,https://letterboxd.com/film/deep-red/,3.5,0
+,,https://letterboxd.com/film/the-front-page-1974/,2.5,0
+,,https://letterboxd.com/film/the-texas-chain-saw-massacre/,4.0,0
+,,https://letterboxd.com/film/chinatown/,4.0,0
+,,https://letterboxd.com/film/the-conversation/,1.5,0
+,,https://letterboxd.com/film/the-exorcist/,2.0,0
+,,https://letterboxd.com/film/lady-snowblood/,2.0,0
+,,https://letterboxd.com/film/dont-look-now/,1.5,0
+,,https://letterboxd.com/film/fantastic-planet/,3.5,0
+,,https://letterboxd.com/film/paper-moon/,4.0,0
+,,https://letterboxd.com/film/the-long-goodbye/,1.0,0
+,,https://letterboxd.com/film/the-godfather/,2.5,0
+,,https://letterboxd.com/film/whats-up-doc-1972/,4.0,0
+,,https://letterboxd.com/film/a-clockwork-orange/,4.0,0
+,,https://letterboxd.com/film/the-last-picture-show/,2.0,0
+,,https://letterboxd.com/film/the-private-life-of-sherlock-holmes/,2.5,0
+,,https://letterboxd.com/film/the-bird-with-the-crystal-plumage/,4.0,0
+,,https://letterboxd.com/film/barbarella/,2.5,0
+,,https://letterboxd.com/film/night-of-the-living-dead/,3.0,0
+,,https://letterboxd.com/film/rosemarys-baby/,4.0,0
+,,https://letterboxd.com/film/2001-a-space-odyssey/,3.0,0
+,,https://letterboxd.com/film/the-graduate/,4.0,0
+,,https://letterboxd.com/film/le-samourai/,2.0,0
+,,https://letterboxd.com/film/the-good-the-bad-and-the-ugly/,4.5,1
+,,https://letterboxd.com/film/the-fortune-cookie/,4.5,0
+,,https://letterboxd.com/film/whos-afraid-of-virginia-woolf/,2.5,0
 For a Few Dollars More,1965,https://letterboxd.com/film/for-a-few-dollars-more/,4.0,0
 Fail Safe,1964,https://letterboxd.com/film/fail-safe/,4.0,0
 A Fistful of Dollars,1964,https://letterboxd.com/film/a-fistful-of-dollars/,3.5,0
 Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb,1964,https://letterboxd.com/film/dr-strangelove-or-how-i-learned-to-stop-worrying-and-love-the-bomb/,5.0,1
 Charade,1963,https://letterboxd.com/film/charade/,3.0,0
-The Birds,1963,https://letterboxd.com/film/the-birds/,3.0,0
-High and Low,1963,https://letterboxd.com/film/high-and-low/,4.5,0
-Irma la Douce,1963,https://letterboxd.com/film/irma-la-douce/,4.5,1
-To Kill a Mockingbird,1962,https://letterboxd.com/film/to-kill-a-mockingbird/,2.0,0
-Lolita,1962,https://letterboxd.com/film/lolita/,4.0,1
-The Children's Hour,1961,https://letterboxd.com/film/the-childrens-hour/,3.0,0
-"One, Two, Three",1961,https://letterboxd.com/film/one-two-three/,4.0,0
-Breakfast at Tiffany's,1961,https://letterboxd.com/film/breakfast-at-tiffanys/,3.5,0
-Spartacus,1960,https://letterboxd.com/film/spartacus/,3.5,0
-Psycho,1960,https://letterboxd.com/film/psycho/,4.5,1
-The Apartment,1960,https://letterboxd.com/film/the-apartment/,5.0,1
-Le Trou,1960,https://letterboxd.com/film/le-trou/,4.5,1
-North by Northwest,1959,https://letterboxd.com/film/north-by-northwest/,3.0,0
-Anatomy of a Murder,1959,https://letterboxd.com/film/anatomy-of-a-murder/,4.0,0
-Some Like It Hot,1959,https://letterboxd.com/film/some-like-it-hot/,4.5,0
-Vertigo,1958,https://letterboxd.com/film/vertigo/,4.0,0
-Witness for the Prosecution,1957,https://letterboxd.com/film/witness-for-the-prosecution-1957/,5.0,1
-Paths of Glory,1957,https://letterboxd.com/film/paths-of-glory/,4.5,0
-Sweet Smell of Success,1957,https://letterboxd.com/film/sweet-smell-of-success/,3.0,0
-Love in the Afternoon,1957,https://letterboxd.com/film/love-in-the-afternoon/,1.5,0
-Nights of Cabiria,1957,https://letterboxd.com/film/nights-of-cabiria/,2.5,0
-12 Angry Men,1957,https://letterboxd.com/film/12-angry-men/,5.0,1
-The Seventh Seal,1957,https://letterboxd.com/film/the-seventh-seal/,2.0,0
-A Man Escaped,1956,https://letterboxd.com/film/a-man-escaped/,3.0,0
-The Killing,1956,https://letterboxd.com/film/the-killing/,2.5,0
-The Man Who Knew Too Much,1956,https://letterboxd.com/film/the-man-who-knew-too-much-1956/,3.0,0
-All That Heaven Allows,1955,https://letterboxd.com/film/all-that-heaven-allows/,3.0,0
-To Catch a Thief,1955,https://letterboxd.com/film/to-catch-a-thief/,3.5,0
-The Night of the Hunter,1955,https://letterboxd.com/film/the-night-of-the-hunter/,4.5,1
-The Seven Year Itch,1955,https://letterboxd.com/film/the-seven-year-itch/,4.0,0
-Sabrina,1954,https://letterboxd.com/film/sabrina/,4.0,0
-Rear Window,1954,https://letterboxd.com/film/rear-window/,5.0,1
-Dial M for Murder,1954,https://letterboxd.com/film/dial-m-for-murder/,5.0,1
-The Big Heat,1953,https://letterboxd.com/film/the-big-heat/,2.0,0
-Roman Holiday,1953,https://letterboxd.com/film/roman-holiday/,3.5,0
-Stalag 17,1953,https://letterboxd.com/film/stalag-17/,3.5,0
-Peter Pan,1953,https://letterboxd.com/film/peter-pan/,2.0,0
-Singin' in the Rain,1952,https://letterboxd.com/film/singin-in-the-rain/,3.5,0
-Alice in Wonderland,1951,https://letterboxd.com/film/alice-in-wonderland-1951/,2.0,0
-Strangers on a Train,1951,https://letterboxd.com/film/strangers-on-a-train/,4.0,0
-Ace in the Hole,1951,https://letterboxd.com/film/ace-in-the-hole/,4.0,0
-Harvey,1950,https://letterboxd.com/film/harvey/,3.5,0
-All About Eve,1950,https://letterboxd.com/film/all-about-eve/,3.0,0
-Sunset Boulevard,1950,https://letterboxd.com/film/sunset-boulevard/,4.0,0
-In a Lonely Place,1950,https://letterboxd.com/film/in-a-lonely-place/,3.0,0
-Cinderella,1950,https://letterboxd.com/film/cinderella/,2.5,0
-The Third Man,1949,https://letterboxd.com/film/the-third-man/,1.5,0
-The Red Shoes,1948,https://letterboxd.com/film/the-red-shoes/,2.5,0
-Rope,1948,https://letterboxd.com/film/rope/,4.0,0
-It's a Wonderful Life,1946,https://letterboxd.com/film/its-a-wonderful-life/,4.5,1
-A Matter of Life and Death,1946,https://letterboxd.com/film/a-matter-of-life-and-death/,3.5,0
-The Killers,1946,https://letterboxd.com/film/the-killers/,1.5,0
-Notorious,1946,https://letterboxd.com/film/notorious/,4.0,0
-Gilda,1946,https://letterboxd.com/film/gilda/,3.5,0
-Scarlet Street,1945,https://letterboxd.com/film/scarlet-street/,4.0,0
-The Lost Weekend,1945,https://letterboxd.com/film/the-lost-weekend/,3.5,0
-Brief Encounter,1945,https://letterboxd.com/film/brief-encounter/,3.5,0
-Double Indemnity,1944,https://letterboxd.com/film/double-indemnity/,4.5,0
-Gaslight,1944,https://letterboxd.com/film/gaslight-1944/,4.0,0
-Shadow of a Doubt,1943,https://letterboxd.com/film/shadow-of-a-doubt/,3.5,0
-Casablanca,1942,https://letterboxd.com/film/casablanca/,3.0,0
-To Be or Not to Be,1942,https://letterboxd.com/film/to-be-or-not-to-be/,4.5,0
-Ball of Fire,1941,https://letterboxd.com/film/ball-of-fire/,3.0,0
-Dumbo,1941,https://letterboxd.com/film/dumbo/,2.5,0
+,,https://letterboxd.com/film/the-birds/,3.0,0
+,,https://letterboxd.com/film/high-and-low/,4.5,0
+,,https://letterboxd.com/film/irma-la-douce/,4.5,1
+,,https://letterboxd.com/film/to-kill-a-mockingbird/,2.0,0
+,,https://letterboxd.com/film/lawrence-of-arabia/,2.0,0
+,,https://letterboxd.com/film/lolita/,4.0,1
+,,https://letterboxd.com/film/the-childrens-hour/,3.0,0
+,,https://letterboxd.com/film/one-two-three/,4.0,0
+,,https://letterboxd.com/film/breakfast-at-tiffanys/,3.5,0
+,,https://letterboxd.com/film/spartacus/,3.5,0
+,,https://letterboxd.com/film/psycho/,4.5,1
+,,https://letterboxd.com/film/the-apartment/,5.0,1
+,,https://letterboxd.com/film/le-trou/,4.5,1
+,,https://letterboxd.com/film/north-by-northwest/,3.0,0
+,,https://letterboxd.com/film/anatomy-of-a-murder/,4.0,0
+,,https://letterboxd.com/film/some-like-it-hot/,4.5,0
+,,https://letterboxd.com/film/vertigo/,4.0,0
+,,https://letterboxd.com/film/witness-for-the-prosecution-1957/,5.0,1
+,,https://letterboxd.com/film/paths-of-glory/,4.5,0
+,,https://letterboxd.com/film/sweet-smell-of-success/,3.0,0
+,,https://letterboxd.com/film/love-in-the-afternoon/,1.5,0
+,,https://letterboxd.com/film/nights-of-cabiria/,2.5,0
+,,https://letterboxd.com/film/12-angry-men/,5.0,1
+,,https://letterboxd.com/film/the-seventh-seal/,2.0,0
+,,https://letterboxd.com/film/a-man-escaped/,3.0,0
+,,https://letterboxd.com/film/the-killing/,2.5,0
+,,https://letterboxd.com/film/the-man-who-knew-too-much-1956/,3.0,0
+,,https://letterboxd.com/film/all-that-heaven-allows/,3.0,0
+,,https://letterboxd.com/film/to-catch-a-thief/,3.5,0
+,,https://letterboxd.com/film/the-night-of-the-hunter/,4.5,1
+,,https://letterboxd.com/film/the-seven-year-itch/,4.0,0
+,,https://letterboxd.com/film/sabrina/,4.0,0
+,,https://letterboxd.com/film/rear-window/,5.0,1
+,,https://letterboxd.com/film/seven-samurai/,3.0,0
+,,https://letterboxd.com/film/dial-m-for-murder/,5.0,1
+,,https://letterboxd.com/film/the-big-heat/,2.0,0
+,,https://letterboxd.com/film/roman-holiday/,3.5,0
+,,https://letterboxd.com/film/stalag-17/,3.5,0
+,,https://letterboxd.com/film/peter-pan/,2.0,0
+,,https://letterboxd.com/film/singin-in-the-rain/,3.5,0
+,,https://letterboxd.com/film/alice-in-wonderland-1951/,2.0,0
+,,https://letterboxd.com/film/strangers-on-a-train/,4.0,0
+,,https://letterboxd.com/film/ace-in-the-hole/,4.0,0
+,,https://letterboxd.com/film/harvey/,3.5,0
+,,https://letterboxd.com/film/all-about-eve/,3.0,0
+,,https://letterboxd.com/film/sunset-boulevard/,4.0,0
+,,https://letterboxd.com/film/in-a-lonely-place/,3.0,0
+,,https://letterboxd.com/film/cinderella/,2.5,0
+,,https://letterboxd.com/film/the-third-man/,1.5,0
+,,https://letterboxd.com/film/the-red-shoes/,2.5,0
+,,https://letterboxd.com/film/rope/,4.0,0
+,,https://letterboxd.com/film/its-a-wonderful-life/,4.5,1
+,,https://letterboxd.com/film/a-matter-of-life-and-death/,3.5,0
+,,https://letterboxd.com/film/the-killers/,1.5,0
+,,https://letterboxd.com/film/notorious/,4.0,0
+,,https://letterboxd.com/film/gilda/,3.5,0
+,,https://letterboxd.com/film/scarlet-street/,4.0,0
+,,https://letterboxd.com/film/the-lost-weekend/,3.5,0
+,,https://letterboxd.com/film/brief-encounter/,3.5,0
+,,https://letterboxd.com/film/arsenic-and-old-lace/,2.5,0
+,,https://letterboxd.com/film/double-indemnity/,4.5,0
+,,https://letterboxd.com/film/gaslight-1944/,4.0,0
+,,https://letterboxd.com/film/shadow-of-a-doubt/,3.5,0
+,,https://letterboxd.com/film/casablanca/,3.0,0
+,,https://letterboxd.com/film/to-be-or-not-to-be/,4.5,0
+,,https://letterboxd.com/film/ball-of-fire/,3.0,0
+,,https://letterboxd.com/film/dumbo/,2.5,0
 Citizen Kane,1941,https://letterboxd.com/film/citizen-kane/,2.0,0
 The Philadelphia Story,1940,https://letterboxd.com/film/the-philadelphia-story/,2.5,0
 Rebecca,1940,https://letterboxd.com/film/rebecca/,4.0,0
 Pinocchio,1940,https://letterboxd.com/film/pinocchio/,2.0,0
 His Girl Friday,1940,https://letterboxd.com/film/his-girl-friday/,3.0,0
-The Shop Around the Corner,1940,https://letterboxd.com/film/the-shop-around-the-corner/,5.0,1
+The Shop Around the Corner,1940,https://letterboxd.com/film/the-shop-around-the-corner/,4.5,1
 Ninotchka,1939,https://letterboxd.com/film/ninotchka/,3.5,0
 Mr. Smith Goes to Washington,1939,https://letterboxd.com/film/mr-smith-goes-to-washington/,4.0,0
 The Wizard of Oz,1939,https://letterboxd.com/film/the-wizard-of-oz-1939/,3.0,0
 Snow White and the Seven Dwarfs,1937,https://letterboxd.com/film/snow-white-and-the-seven-dwarfs/,2.5,0
+Make Way for Tomorrow,1937,https://letterboxd.com/film/make-way-for-tomorrow/,3.5,0
 It Happened One Night,1934,https://letterboxd.com/film/it-happened-one-night/,5.0,1
 Trouble in Paradise,1932,https://letterboxd.com/film/trouble-in-paradise/,4.5,0
 M,1931,https://letterboxd.com/film/m/,4.5,0
