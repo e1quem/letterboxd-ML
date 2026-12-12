@@ -83,7 +83,7 @@ In [Figure 4](#figure-4), we observe that neither performance nor hit rate incre
   <img src=out/figures/FIG5.svg width="500">
 </p>
 
-Using a parity plot [Figure 6](#figure-6), we notice the positive trend in predicted non-rounded ratings, which consistently overestimates low ratings and underestimates high ratings, reflecting the behavior of a rather mean-reverting model. It is interesting to note the shorter tails for the 3.5 and 4.0 ratings, which are to be expected since these are among the most frequent ratings assigned by users in our sample ([Figure 7](#figure-7)). It is however surprising to observe such large tails for the 3.0 ratings, which is the second most frequent rating in the dataset, and the rather short tails of the 4.5 rating, which is almost as frequent as the 2.5 and 5.0 ratings. This once again suggests that frequency does not correlate with accuracy, but rather with rating type: "good" (3.5, 4.0) and "really good" (4.5) movies seem easier to predict than "excellent" (5.0) or "terrible" ones (0.5, 1.0, 1.5).
+Using a parity plot [Figure 6](#figure-6), we notice a trend in non-rounded prediction: the model consistently overestimates low ratings and underestimates high ratings, reflecting the behavior of a rather mean-reverting model. "Good" (3.5, 4.0) and "really good" (4.5) movies seem easier to predict than "excellent" (5.0) or "terrible" ones (0.5, 1.0, 1.5), reflecting the distribution of ratings assigned by users in our sample ([Figure 7](#figure-7)).
 
 <p align="center">
   <a id="figure-6"></a><img src="out/figures/FIG6.svg" width="350">
