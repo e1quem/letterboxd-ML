@@ -74,6 +74,8 @@ To assess the performance of our model, we use user-weighted and observation-wei
   <a id="figure-4"></a><img src="out/figures/FIG4.svg" width="350">
 </p>
 
+<br>
+
 In [Figure 4](#figure-4), we observe that neither performance nor hit rate increases with sample size, indicating that our model performance does not necessarily improve with scale, but relies on other factors, such as user rating style or consistency. To test this hypothesis, we compare user rating-distribution metrics, such as skewness, kurtosis, extreme frequency $(len(0.5)+len(5.0))/len(ratings)$, and entropy [Figure 5](#figure-5) (we exclude the profile of murielcampos, an outlier). We notice that negative excess kurtosis and high entropy are correlated with higher R². The entropy factor probably helps our model to leave its mean-reverting habit: it is easier to spot trends when extreme ratings are more frequent. Negative kurtosis translates the same idea: when ratings are more spread out, the model performs better. However, the relative frequency of extreme ratings and the skewness of ratings do not play a significant role in improving the model's performance.
 
 <a id="figure-5"></a>
