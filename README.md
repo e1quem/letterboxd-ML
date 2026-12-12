@@ -105,7 +105,7 @@ Using a parity plot [Figure 6](#figure-6), we notice the positive trend in predi
 
 ## IV. User example
 
-With 4,280 hours of watchtime, kurstboy — the number one most popular Letterboxd user — is a perfect case study. [Figure 10](#figure-10) gives a brief visual summary of his movie-watching habits. [Figure 11](#figure-11) underlines the correlation between the numeric variables used by the model for this user.
+With 4,280 hours of watchtime, kurstboy — the number one most popular Letterboxd user — is a perfect case study. [Figure 10](#figure-10) gives a brief visual summary of his movie-watching habits.
 
 <a id="figure-10"></a>
 <p align="center">
