@@ -400,7 +400,7 @@ def plot_user_distribution_metrics_vs_r2(obs_df: pd.DataFrame, perf_df: pd.DataF
         _style_single_axis(ax)
         ax.yaxis.set_major_formatter(FuncFormatter(format_metric_ticks))
 
-    fig.suptitle("Figure 5: User rating distribution characteristics against performance", x=0.07, y=0.970, ha="left", fontsize=16, fontweight="bold")
+    fig.suptitle("Figure 5: User rating distribution characteristics against fit", x=0.07, y=0.970, ha="left", fontsize=16, fontweight="bold")
     fig.tight_layout(rect=(0, 0, 1, 0.97))
     return _save_figure(fig, "FIG5.svg")
 
