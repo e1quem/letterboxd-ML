@@ -3,23 +3,27 @@
 Missing movie metadata is added to metadata.csv.
 """
 
-from scripts.utils import get_driver, parse_number, compute_stats, kill_chrome
+import json
+import re
+import urllib.parse
+from pathlib import Path
+
+import pandas as pd
+from bs4 import BeautifulSoup
+from selenium.common.exceptions import TimeoutException
+from selenium.webdriver.common.by import By
 from selenium.webdriver.support import expected_conditions as EC
 from selenium.webdriver.support.ui import WebDriverWait
-from selenium.webdriver.common.by import By
-from selenium.common.exceptions import TimeoutException
-from bs4 import BeautifulSoup
 from tqdm import tqdm
-from pathlib import Path
-import json
-import urllib.parse
-import pandas as pd
-import re
-import random
-import time
 
+from scripts.utils import compute_stats, get_driver, parse_number
 
+BASE_URL = "https://letterboxd.com"
 TQDM_FORMAT = "{desc}: {n_fmt}/{total_fmt} [{elapsed}<{remaining}, {rate_fmt}]"
+RATING_BARS = dict(zip(
+    ('0.5', '1.0', '1.5', '2.0', '2.5', '3.0', '3.5', '4.0', '4.5', '5.0'),
+    ('½', '1', '1½', '2', '2½', '3', '3½', '4', '4½', '5'),
+))
 _not_found_urls = set()
 
 
@@ -57,110 +61,110 @@ def json_duration(value):
     return int(match.group(1) or 0) * 60 + int(match.group(2) or 0) if match else None
 
 
-def scrape_letterboxd_user(driver, pseudo):
-    base_url = "https://letterboxd.com"
-    current_url = f"{base_url}/{pseudo}/films/rated/.5-5/"
-    films_urls = []
+def _text_names(soup, selector, fallback, separator=None):
+    names = [
+        element.get_text(separator, strip=True) if separator else element.text.strip()
+        for element in soup.select(selector)
+    ]
+    return names or json_names(fallback)
+
+
+def _put_names(movie_data, prefix, names, limit):
+    for index in range(limit):
+        movie_data[f"{prefix}_{index + 1}"] = (
+            names[index] if index < len(names) else ""
+        )
+
+
+def _crew_names(crew_tab, role, limit):
+    if crew_tab is None:
+        return []
+    for header in crew_tab.select("h3"):
+        if role.lower() not in header.text.lower():
+            continue
+        names = header.find_next_sibling("div", class_="text-sluglist")
+        if names:
+            return [link.text.strip() for link in names.select("a.text-slug")][:limit]
+    return []
+
+
+def _grid_movie(item, with_ratings):
+    component = item.select_one(".react-component")
+    if not component:
+        return None
+
+    frame = item.select_one("a.frame")
+    title, year = "", ""
+    if frame:
+        raw = frame.get("data-original-title") or frame.get_text(strip=True)
+        if raw and "(" in raw and ")" in raw:
+            title = raw.rsplit("(", 1)[0].strip()
+            year = raw.rsplit("(", 1)[1].replace(")", "").strip()
+        else:
+            title = raw
+
+    movie = {
+        "title": title,
+        "year": year,
+        "url": BASE_URL + component.get("data-item-link", ""),
+    }
+    if with_ratings:
+        rating = item.select_one(".rating")
+        rated_class = next(
+            (name for name in rating.get("class", []) if name.startswith("rated-"))
+            if rating
+            else (),
+            "",
+        )
+        movie["user_rating"] = (
+            str(int(rated_class.split("-")[1]) / 2) if rated_class else ""
+        )
+        movie["user_like"] = int(item.select_one(".like") is not None)
+    return movie
+
+
+def _scrape_grid(driver, pseudo, watchlist=False):
+    """Private watchlists return None; timeouts return an empty list."""
+    page = "watchlist/" if watchlist else "films/rated/.5-5/"
+    current_url = f"{BASE_URL}/{pseudo}/{page}"
+    movies = []
 
     while current_url:
         driver.get(current_url)
+        condition = EC.presence_of_element_located((By.CSS_SELECTOR, "li.griditem"))
+        if watchlist:
+            condition = EC.any_of(
+                condition,
+                EC.presence_of_element_located(
+                    (By.XPATH, "//*[contains(text(), 'classified')]")
+                ),
+            )
         try:
-            WebDriverWait(driver, 5).until(EC.presence_of_element_located((By.CSS_SELECTOR, "li.griditem")))
+            WebDriverWait(driver, 5).until(condition)
         except TimeoutException:
             return []
-        
-        soup = BeautifulSoup(driver.page_source, "html.parser") # tested with lxml: doesn't work
-        items = soup.select("li.griditem")
-        
-        for item in items:
-            component = item.select_one(".react-component")
-            if not component: continue
 
-            frame = item.select_one("a.frame")
-            title, year = "", ""
+        if watchlist and "classified" in driver.page_source.lower():
+            return None
 
-            if frame:
-                raw = frame.get("data-original-title") or frame.get_text(strip=True)
-                if raw and "(" in raw and ")" in raw:
-                    title = raw.rsplit("(", 1)[0].strip()
-                    year = raw.rsplit("(", 1)[1].replace(")", "").strip()
-                else:
-                    title = raw
-                
-            note = ""
-            rating_span = item.select_one(".rating")
-            if rating_span:
-                for cls in rating_span.get("class", []):
-                    if cls.startswith("rated-"):
-                        note = str(int(cls.split("-")[1]) / 2)
-                        break
-            
-            films_urls.append({
-                'title': title,
-                'year': year,   
-                'url': base_url + component.get("data-item-link", ""),
-                'user_rating': note,
-                'user_like': 1 if item.select_one(".like") else 0
-            })
+        soup = BeautifulSoup(driver.page_source, "html.parser")
+        movies.extend(
+            movie
+            for item in soup.select("li.griditem")
+            if (movie := _grid_movie(item, not watchlist))
+        )
+        next_button = soup.select_one(".paginate-nextprev a.next")
+        current_url = BASE_URL + next_button.get("href") if next_button else None
 
-        next_btn = soup.select_one(".paginate-nextprev a.next")
-        current_url = base_url + next_btn.get("href") if next_btn else None
-        #time.sleep(random.uniform(0.1, 0.5))
+    return movies
 
-    return films_urls
+
+def scrape_letterboxd_user(driver, pseudo):
+    return _scrape_grid(driver, pseudo)
 
 
 def scrape_user_wl(driver, pseudo):
-    base_url = "https://letterboxd.com"
-    current_url = f"{base_url}/{pseudo}/watchlist/"
-    films_urls = []
-
-    while current_url:
-        driver.get(current_url)
-        try:
-
-            WebDriverWait(driver, 5).until(
-                EC.any_of(
-                    EC.presence_of_element_located((By.CSS_SELECTOR, "li.griditem")),
-                    EC.presence_of_element_located((By.XPATH, "//*[contains(text(), 'classified')]")) # For private watchlists
-                )
-            )
-
-            if "classified" in driver.page_source.lower():
-                return None
-
-        except TimeoutException:
-            return []
-        
-        soup = BeautifulSoup(driver.page_source, "html.parser")
-        items = soup.select("li.griditem")
-        
-        for item in items:
-            component = item.select_one(".react-component")
-            if not component: continue
-
-            frame = item.select_one("a.frame")
-            title, year = "", ""
-
-            if frame:
-                raw = frame.get("data-original-title") or frame.get_text(strip=True)
-                if raw and "(" in raw and ")" in raw:
-                    title = raw.rsplit("(", 1)[0].strip()
-                    year = raw.rsplit("(", 1)[1].replace(")", "").strip()
-                else:
-                    title = raw
-            
-            films_urls.append({
-                'title': title,
-                'year': year,   
-                'url': base_url + component.get("data-item-link", "")
-            })
-
-        next_btn = soup.select_one(".paginate-nextprev a.next")
-        current_url = base_url + next_btn.get("href") if next_btn else None
-        #time.sleep(random.uniform(0.1, 0.5))
-
-    return films_urls
+    return _scrape_grid(driver, pseudo, watchlist=True)
 
 
 def extract_movie_details(driver, movie_data):
@@ -213,9 +217,7 @@ def extract_movie_details(driver, movie_data):
     except TimeoutException:
         pass
 
-    # Selenium extraction for rating histogram
-    ratings_keys = ['0.5', '1.0', '1.5', '2.0', '2.5', '3.0', '3.5', '4.0', '4.5', '5.0']
-    for k in ratings_keys:
+    for k in RATING_BARS:
         movie_data[f'rating_{k}_count'] = 0
 
     bars = driver.find_elements(By.CSS_SELECTOR, ".rating-histogram .barcolumn")
@@ -227,17 +229,11 @@ def extract_movie_details(driver, movie_data):
             m_count = re.match(r'^([\d,]+)\s', title)
             if m_count:
                 count = int(m_count.group(1).replace(',', ''))
-                if '/rated/½/' in href: movie_data['rating_0.5_count'] = count
-                elif '/rated/1/' in href: movie_data['rating_1.0_count'] = count
-                elif '/rated/1½/' in href: movie_data['rating_1.5_count'] = count
-                elif '/rated/2/' in href: movie_data['rating_2.0_count'] = count
-                elif '/rated/2½/' in href: movie_data['rating_2.5_count'] = count
-                elif '/rated/3/' in href: movie_data['rating_3.0_count'] = count
-                elif '/rated/3½/' in href: movie_data['rating_3.5_count'] = count
-                elif '/rated/4/' in href: movie_data['rating_4.0_count'] = count
-                elif '/rated/4½/' in href: movie_data['rating_4.5_count'] = count
-                elif '/rated/5/' in href: movie_data['rating_5.0_count'] = count
-        except:
+                for rating, marker in RATING_BARS.items():
+                    if f'/rated/{marker}/' in href:
+                        movie_data[f'rating_{rating}_count'] = count
+                        break
+        except Exception:
             continue
 
     soup = BeautifulSoup(driver.page_source, "html.parser")
@@ -255,15 +251,11 @@ def extract_movie_details(driver, movie_data):
     
     stats_list = soup.select_one('.production-statistic-list')
     if stats_list:
-        views_el = stats_list.select_one('.-watches')
-        if views_el and views_el.has_attr('aria-label'):
-            m_views = re.search(r'([\d,]+)', views_el['aria-label'])
-            movie_data['views'] = int(m_views.group(1).replace(',', '')) if m_views else 0
-            
-        likes_el = stats_list.select_one('.-likes')
-        if likes_el and likes_el.has_attr('aria-label'):
-            m_likes = re.search(r'([\d,]+)', likes_el['aria-label'])
-            movie_data['likes'] = int(m_likes.group(1).replace(',', '')) if m_likes else 0
+        for css_class, field in (('.-watches', 'views'), ('.-likes', 'likes')):
+            element = stats_list.select_one(css_class)
+            if element and element.has_attr('aria-label'):
+                match = re.search(r'([\d,]+)', element['aria-label'])
+                movie_data[field] = int(match.group(1).replace(',', '')) if match else 0
 
     fans_el = soup.select_one('a[href$="/fans/"]')
     movie_data['fans'] = parse_number(fans_el.text.replace('fans', '').strip()) if fans_el else None
@@ -282,10 +274,10 @@ def extract_movie_details(driver, movie_data):
     if not movie_data.get('total_ratings'):
         movie_data['total_ratings'] = aggregate.get('ratingCount')
 
-    # Manual computatioon of avg_rating (not present for smaller movies)
+    # Letterboxd omits the public average for some low-activity films.
     if not movie_data.get('avg_rating'):
-        total_score = sum(movie_data.get(f'rating_{k}_count', 0) * float(k) for k in ratings_keys)
-        total_votes = sum(movie_data.get(f'rating_{k}_count', 0) for k in ratings_keys)
+        total_score = sum(movie_data.get(f'rating_{k}_count', 0) * float(k) for k in RATING_BARS)
+        total_votes = sum(movie_data.get(f'rating_{k}_count', 0) for k in RATING_BARS)
         if total_votes > 0:
             movie_data['avg_rating'] = round(total_score / total_votes, 2)
             if not movie_data.get('total_ratings'):
@@ -298,85 +290,44 @@ def extract_movie_details(driver, movie_data):
         if m_mins:
             movie_data['duration_mins'] = int(m_mins.group(1))
 
-    cast_names = [
-        element.text.strip()
-        for element in soup.select('#tab-panel-cast .cast-list a.text-slug')
-    ]
-    if not cast_names:
-        cast_names = json_names(movie.get('actor'))
-    for i in range(5):
-        movie_data[f'actor_{i+1}'] = cast_names[i] if i < len(cast_names) else ""
-
-    studio_names = [
-        element.text.strip()
-        for element in soup.select('a[href^="/studio/"]')
-    ]
-    if not studio_names:
-        studio_names = json_names(movie.get('productionCompany'))
-    for i in range(2):
-        movie_data[f'studio_{i+1}'] = studio_names[i] if i < len(studio_names) else ""
-    
-    country_names = [
-        element.get_text(' ', strip=True)
-        for element in soup.select('a[href^="/films/country/"]')
-    ]
-    if not country_names:
-        country_names = json_names(movie.get('countryOfOrigin'))
+    cast_names = _text_names(
+        soup, '#tab-panel-cast .cast-list a.text-slug', movie.get('actor')
+    )
+    _put_names(movie_data, 'actor', cast_names, 5)
+    studio_names = _text_names(
+        soup, 'a[href^="/studio/"]', movie.get('productionCompany')
+    )
+    _put_names(movie_data, 'studio', studio_names, 2)
     movie_data.pop('country', None)
-    movie_data['country_1'] = country_names[0] if country_names else ""
-    
-    language_names = [
-        element.text.strip()
-        for element in soup.select('a[href^="/films/language/"]')
-    ]
-    if not language_names:
-        language_names = json_names(movie.get('inLanguage'))
+    _put_names(
+        movie_data,
+        'country',
+        _text_names(
+            soup, 'a[href^="/films/country/"]', movie.get('countryOfOrigin'), separator=' '
+        ),
+        1,
+    )
+    language_names = _text_names(
+        soup, 'a[href^="/films/language/"]', movie.get('inLanguage')
+    )
     movie_data['primary_language'] = language_names[0] if language_names else ""
-
-    genre_names = [
-        element.text.strip()
-        for element in soup.select('a[href^="/films/genre/"]')
-    ]
-    if not genre_names:
-        genre_names = json_names(movie.get('genre'))
-    movie_data['genre_1'] = genre_names[0] if genre_names else ""
-
-    # Don't need theme
-    #themes = soup.select('a[href^="/films/theme/"]')
-    #for i in range(2): movie_data[f'theme_{i+1}'] = themes[i].text.strip() if i < len(themes) else ""
-
+    _put_names(
+        movie_data,
+        'genre',
+        _text_names(soup, 'a[href^="/films/genre/"]', movie.get('genre')),
+        1,
+    )
     crew_tab = soup.select_one('#tab-panel-crew')
-    if crew_tab:
-        def get_crew_from_soup(target_soup, role_name, limit):
-            headers = target_soup.select('h3')
-            for h in headers:
-                if role_name.lower() in h.text.lower():
-                    sluglist = h.find_next_sibling('div', class_='text-sluglist')
-                    if sluglist:
-                        return [a.text.strip() for a in sluglist.select('a.text-slug')][:limit]
-            return []
-
-        directors = get_crew_from_soup(crew_tab, 'Director', 3)
-        if not directors:
-            directors = json_names(movie.get('director'))
-        for i in range(3): movie_data[f'director_{i+1}'] = directors[i] if i < len(directors) else ""
-        producers = get_crew_from_soup(crew_tab, 'Producers', 3)
-        for i in range(3): movie_data[f'producer_{i+1}'] = producers[i] if i < len(producers) else ""
-        writers = get_crew_from_soup(crew_tab, 'Writer', 1)
-        for i in range(1): movie_data[f'writer_{i+1}'] = writers[i] if i < len(writers) else ""
-    else:
-        directors = json_names(movie.get('director'))
-        for i in range(3):
-            movie_data[f'director_{i+1}'] = directors[i] if i < len(directors) else ""
-        for column in ['producer_1', 'producer_2', 'producer_3', 'writer_1']:
-            movie_data[column] = ""
+    directors = _crew_names(crew_tab, 'Director', 3) or json_names(movie.get('director'))
+    _put_names(movie_data, 'director', directors, 3)
+    _put_names(movie_data, 'producer', _crew_names(crew_tab, 'Producers', 3), 3)
+    _put_names(movie_data, 'writer', _crew_names(crew_tab, 'Writer', 1), 1)
 
     return compute_stats(movie_data)
 
 
-# For values that are availables but that we missed
 def validate_and_retry(driver, df, max_retries=3):
-    """Vérifie et réessaie les films avec valeurs manquantes"""
+    """Retry films whose required metadata is still missing."""
     if df['url'].isin(_not_found_urls).all():
         return df
 
@@ -405,8 +356,7 @@ def validate_and_retry(driver, df, max_retries=3):
         
         retry_df = pd.DataFrame(retry_results)
         
-        # Mettre à jour les valeurs correctement
-        for idx, row in retry_df.iterrows():
+        for _, row in retry_df.iterrows():
             mask = df['url'] == row['url']
             if mask.any():
                 for column in df.columns:
@@ -423,7 +373,6 @@ def validate_and_retry(driver, df, max_retries=3):
 
 
 if __name__ == "__main__":
-    kill_chrome()
     pseudos_input = input("Letterboxd pseudo(s), séparés par des virgules: ")
     usernames = [pseudo.strip() for pseudo in pseudos_input.split(",") if pseudo.strip()]
     scrape_watchlist = input("Scrape watchlist? [y/n]: ").strip().lower() in {"y", "yes"}
@@ -458,10 +407,15 @@ if __name__ == "__main__":
 
                 if scrape_watchlist:
                     wl = scrape_user_wl(driver, username)
-                    df_watchlist = pd.DataFrame(wl)
                     watchlist_file = f"out/watchlists/{username}.csv"
-                    Path(watchlist_file).parent.mkdir(parents=True, exist_ok=True)
-                    df_watchlist.to_csv(watchlist_file, index=False)
+                    if wl:
+                        df_watchlist = pd.DataFrame(wl)
+                        Path(watchlist_file).parent.mkdir(parents=True, exist_ok=True)
+                        df_watchlist.to_csv(watchlist_file, index=False)
+                    else:
+                        df_watchlist = pd.DataFrame()
+                        Path(watchlist_file).unlink(missing_ok=True)
+                        print(f"{username}: cet utilisateur n'a pas de watchlist")
                 else:
                     df_watchlist = pd.DataFrame()
 
@@ -479,7 +433,7 @@ if __name__ == "__main__":
                 movies_to_scrape = []
                 already_in_base = 0
 
-                for idx, row in df.iterrows():
+                for _, row in df.iterrows():
                     if row['url'] not in existing_urls:
                         movies_to_scrape.append(row.to_dict())
                     else:
@@ -487,7 +441,7 @@ if __name__ == "__main__":
 
                 watchlist_summary = (
                     f", {len(df_watchlist)} watchlist movies saved ({Path(watchlist_file).name})"
-                    if scrape_watchlist
+                    if scrape_watchlist and not df_watchlist.empty
                     else ""
                 )
                 print(
