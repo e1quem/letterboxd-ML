@@ -378,7 +378,7 @@ def plot_overview(user_ratings, metadata):
     ax.grid(axis='x', visible=False)
     sns.despine(ax=ax)
 
-    inner = GridSpecFromSubplotSpec(1, 2, subplot_spec=gs[1, 0])
+    inner = GridSpecFromSubplotSpec(1, 2, subplot_spec=gs[1, 1])
     for i, (column, title) in enumerate([
         ('country_1', 'Top countries'), ('genre_1', 'Top genres')
     ]):
@@ -399,16 +399,16 @@ def plot_overview(user_ratings, metadata):
         )
         ax.set_title(title, loc="left", pad=10, weight="bold")
 
-    ax = fig.add_subplot(gs[1, 1])
+    ax = fig.add_subplot(gs[1, 0])
     sns.histplot(df['user_rating'], bins=10, color=BROOK1_BLUE, edgecolor='white', linewidth=0.6, ax=ax)
     ax.set_title("Ratings distribution", loc="left", pad=10, weight="bold")
     ax.grid(axis='y')
     ax.grid(axis='x', visible=False)
     sns.despine(ax=ax)
 
-    fig.suptitle("Figure 10: User overview", x=0.04, y=0.97, ha="left", fontsize=18, fontweight="bold")
+    fig.suptitle("Figure 9: User overview", x=0.04, y=0.97, ha="left", fontsize=18, fontweight="bold")
     plt.tight_layout(rect=(0, 0, 1, 0.96))
-    output = USER_FIGURE_DIR / 'FIG10.svg'
+    output = USER_FIGURE_DIR / 'FIG9.svg'
     output.parent.mkdir(parents=True, exist_ok=True)
     plt.savefig(output)
     plt.close(fig)
@@ -440,13 +440,13 @@ def plot_correlation(train_x, train_y):
         cbar=True, cbar_kws={'shrink': 0.8, 'ticks': [-1, -0.5, 0, 0.5, 1]},
         square=True,
     )
-    ax.set_title('Figure 11: Movie features correlation matrix', loc='left', pad=20, fontsize=18, weight='bold')
+    ax.set_title('Figure 10: Movie features correlation matrix', loc='left', pad=20, fontsize=18, weight='bold')
     ax.set_xticklabels(ax.get_xticklabels(), rotation=45, ha='right', fontsize=9)
     ax.set_yticklabels(ax.get_yticklabels(), rotation=0, fontsize=9)
     for text in ax.texts:
         text.set_fontsize(7)
     plt.tight_layout()
-    output = USER_FIGURE_DIR / 'FIG11.png'
+    output = USER_FIGURE_DIR / 'FIG10.png'
     plt.savefig(output, dpi=400, bbox_inches='tight')
     plt.close()
     return output
@@ -478,7 +478,7 @@ def plot_rating_outcomes(predictions):
     ax.grid(axis='x', visible=False)
     sns.despine(ax=ax)
     ax.annotate(
-        "Figure 12: Prediction outcomes by observed rating",
+        "Figure 11: Prediction outcomes by observed rating",
         xy=(0, 1), xycoords="axes fraction", xytext=(0, 37),
         textcoords="offset points", fontsize=14, fontweight="bold",
         ha="left", va="bottom",
@@ -491,7 +491,7 @@ def plot_rating_outcomes(predictions):
     )
     ax.legend(loc='upper left')
 
-    output = USER_FIGURE_DIR / 'FIG12.svg'
+    output = USER_FIGURE_DIR / 'FIG11.svg'
     plt.tight_layout()
     plt.savefig(output)
     plt.close(fig)
@@ -512,7 +512,7 @@ def plot_shap(model, train_x, categorical):
     values = explainer.shap_values(Pool(train_x, cat_features=categorical))
     shap.summary_plot(values, display, show=False)
     plt.tight_layout()
-    output = USER_FIGURE_DIR / 'FIG13.png'
+    output = USER_FIGURE_DIR / 'FIG12.png'
     plt.savefig(output, dpi=400, bbox_inches='tight')
     plt.close()
     return output

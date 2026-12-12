@@ -510,10 +510,10 @@ def plot_residual_distribution(df: pd.DataFrame) -> Path:
     ax.set_xlabel("Residual (predicted - observed)")
     ax.set_ylabel("Density")
     _style_single_axis(ax)
-    _add_figure_header(ax, "Figure 9: Residual distribution", len(data))
+    _add_figure_header(ax, "Figure 8: Residual distribution", len(data))
     ax.legend(loc="upper right")
 
-    return _save_figure(fig, "FIG9.svg")
+    return _save_figure(fig, "FIG8.svg")
 
 
 def plot_observed_predicted_histogram(df: pd.DataFrame) -> Path:
@@ -600,18 +600,6 @@ if __name__ == "__main__":
         ylim=(0.4, 5.1),
     )
     print(f"Saved figure: {parity_path}")
-
-    residuals_path = plot_sampled_rating_scatter(
-        df_obs,
-        value_column="residual",
-        y_label="Residual (predicted - observed)",
-        y_tick_formatter=lambda value, _pos: f"{value:.1f}",
-        title="Figure 8: Residuals by observed rating",
-        output_name="FIG8.svg",
-        figsize=(9.0, 4.5),
-        reference=0,
-    )
-    print(f"Saved figure: {residuals_path}")
 
     residual_dist_path = plot_residual_distribution(df_obs)
     print(f"Saved figure: {residual_dist_path}")
