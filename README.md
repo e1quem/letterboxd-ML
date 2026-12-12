@@ -112,11 +112,6 @@ With 4,280 hours of watchtime, kurstboy — the number one most popular Letterbo
   <img src=out/figures/FIG10.svg width="800">
 </p>
 
-<a id="figure-11"></a>
-<p align="center">
-  <img src=out/figures/FIG11.png width="500">
-</p>
-
 After our 5 random splits, our model obtains a 0.664 out-of-sample R² and a 38.58% hit rate: an acceptable result for a model trained on human sentiment-driven data. Out of 2390 predictions, our model forecasts the exact grade correctly for 922 films, and falls within a ±0.5 and ±1.0 error for 2,013 and 2,296 movies, respectively. [Figure 12](#figure-12) underlines performance across rating ranges: the shape of the exact hit distribution broadly follows the skewness of kurstboy's profile towards higher ratings ([Figure 10](#figure-10)). Our model mostly inflates ratings as it mostly overshoots in its predictions until the 3.5 level, and underestimates from there on. Accuracy worsens for low ratings (under 3.0), and the model struggles to distinguish a 4.5 from a 5.0 movie, with this perfect grade being the one where it most frequently fails.
 
 <a id="figure-12"></a>
