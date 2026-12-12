@@ -69,20 +69,12 @@ To assess the performance of our model, we use user-weighted and observation-wei
 
 <br>
 
-<a id="figure-3"></a>
-<p align="center">
-  <img src=out/figures/FIG3.svg width="500">
+<p>
+  <a id="figure-3"></a><img src="out/figures/FIG3.svg" width="350">
+  <a id="figure-4"></a><img src="out/figures/FIG4.svg" width="350">
 </p>
 
-In [Figure 4](#figure-4), we observe that neither performance nor hit rate increases with sample size, indicating that our model performance does not necessarily improve with scale, but relies on other factors, such as user rating style or consistency.
-
-
-<a id="figure-4"></a>
-<p align="center">
-  <img src=out/figures/FIG4.svg width="500">
-</p>
-
-To test this hypothesis, we compare user rating-distribution metrics, such as skewness, kurtosis, extreme frequency $(len(0.5)+len(5.0))/len(ratings)$, and entropy [Figure 5](#figure-5) (we exclude the profile of murielcampos, an outlier). We notice that negative excess kurtosis and high entropy are correlated with higher R². However, the relative frequency of extreme ratings and the skewness of ratings do not play a significant role in improving the model's performance.
+In [Figure 4](#figure-4), we observe that neither performance nor hit rate increases with sample size, indicating that our model performance does not necessarily improve with scale, but relies on other factors, such as user rating style or consistency. To test this hypothesis, we compare user rating-distribution metrics, such as skewness, kurtosis, extreme frequency $(len(0.5)+len(5.0))/len(ratings)$, and entropy [Figure 5](#figure-5) (we exclude the profile of murielcampos, an outlier). We notice that negative excess kurtosis and high entropy are correlated with higher R². However, the relative frequency of extreme ratings and the skewness of ratings do not play a significant role in improving the model's performance.
 
 <a id="figure-5"></a>
 <p align="center">
@@ -91,26 +83,16 @@ To test this hypothesis, we compare user rating-distribution metrics, such as sk
 
 Using a parity plot [Figure 6](#figure-6), we notice the positive trend in predicted non-rounded ratings, which consistently overestimates low ratings and underestimates high ratings, reflecting the behavior of a rather mean-reverting model. It is interesting to note the shorter tails for the 3.5 and 4.0 ratings, which are to be expected since these are among the most frequent ratings assigned by users in our sample [Figure 7](#figure-7). It is however surprising to observe such large tails for the 3.0 ratings, which is the second most frequent rating in the dataset, and the rather short tails of the 4.5 rating, which is almost as frequent as the 2.5 and 5.0 ratings. This once again suggests that frequency does not correlate with accuracy, but rather with rating type: "good" (3.5, 4.0) and "really good" (4.5) movies seem easier to predict than "excellent" (5.0) or "terrible" ones (0.5, 1.0, 1.5).
 
-<a id="figure-6"></a>
-<p align="center">
-  <img src=out/figures/FIG6.svg width="500">
-</p>
-
-<a id="figure-7"></a>
-<p align="center">
-  <img src=out/figures/FIG7.svg width="500">
+<p>
+  <a id="figure-6"></a><img src="out/figures/FIG6.svg" width="350">
+  <a id="figure-7"></a><img src="out/figures/FIG7.svg" width="350">
 </p>
 
 [Figure 8](#figure-8) further emphasizes the mean-reverting behavior of our model with a residual analysis that reflects our previous finding. Overall, the residual distribution is slightly negatively skewed.
 
-<a id="figure-8"></a>
-<p align="center">
-  <img src=out/figures/FIG8.svg width="500">
-</p>
-
-<a id="figure-9"></a>
-<p align="center">
-  <img src=out/figures/FIG9.svg width="500">
+<p>
+  <a id="figure-8"></a><img src="out/figures/FIG8.svg" width="350">
+  <a id="figure-9"></a><img src="out/figures/FIG9.svg" width="350">
 </p>
 
 
