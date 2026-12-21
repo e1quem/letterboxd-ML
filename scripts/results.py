@@ -400,7 +400,7 @@ def plot_user_distribution_metrics_vs_r2(obs_df: pd.DataFrame, perf_df: pd.DataF
         _style_single_axis(ax)
         ax.yaxis.set_major_formatter(FuncFormatter(format_metric_ticks))
 
-    fig.suptitle("Figure 5: User rating distribution characteristics against fit", x=0.07, y=0.970, ha="left", fontsize=16, fontweight="bold")
+    fig.suptitle("Figure 3: User rating distribution characteristics against fit", x=0.07, y=0.970, ha="left", fontsize=16, fontweight="bold")
     fig.tight_layout(rect=(0, 0, 1, 0.97))
     return _save_figure(fig, "FIG5.svg")
 
@@ -539,7 +539,7 @@ def plot_observed_predicted_histogram(df: pd.DataFrame) -> Path:
     ax.set_ylabel("Count")
     ax.xaxis.set_major_formatter(FuncFormatter(format_metric_ticks))
     _style_single_axis(ax)
-    _add_figure_header(ax, "Figure 7: Empirical rating distribution", len(data))
+    _add_figure_header(ax, "Figure 5: Empirical rating distribution", len(data))
 
     return _save_figure(fig, "FIG7.svg")
 
@@ -572,7 +572,7 @@ if __name__ == "__main__":
         x_column="observations",
         x_label="Observations",
         x_tick_formatter=format_integer_ticks,
-        title="Figure 4: Performance by sample size",
+        title="Figure 2: Performance by sample size",
         output_name="FIG4.svg",
         frame_legend=True,
     )
@@ -583,7 +583,7 @@ if __name__ == "__main__":
         x_column="std_diff",
         x_label="std_diff",
         x_tick_formatter=lambda value, _pos: f"{value:.3f}",
-        title="Figure 3: Performance by standard deviation gap",
+        title="Figure 1: Performance by standard deviation gap",
         output_name="FIG3.svg",
     )
     print(f"Saved figure: {std_diff_path}")
@@ -593,7 +593,7 @@ if __name__ == "__main__":
         value_column="predicted_rating",
         y_label="Predicted rating",
         y_tick_formatter=format_metric_ticks,
-        title="Figure 6: Predictions against observed ratings",
+        title="Figure 4: Predictions against observed ratings",
         output_name="FIG6.svg",
         figsize=(9.0, 4.5),
         reference=None,

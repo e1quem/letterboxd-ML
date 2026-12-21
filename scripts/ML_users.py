@@ -478,7 +478,7 @@ def plot_rating_outcomes(predictions):
     ax.grid(axis='x', visible=False)
     sns.despine(ax=ax)
     ax.annotate(
-        "Figure 11: Prediction outcomes by observed rating",
+        "Figure 6: Prediction outcomes by observed rating",
         xy=(0, 1), xycoords="axes fraction", xytext=(0, 37),
         textcoords="offset points", fontsize=14, fontweight="bold",
         ha="left", va="bottom",
