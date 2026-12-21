@@ -22,10 +22,10 @@ We extract user's history and movie metadata from Letterboxd through web-scrapin
 
 We only fetch the first five actors and the main writer of the film. We also compute metrics, such as ```rating_std_dev```, ```rating_ratio``` (ratings-to-view ratio) and ```like_view_ratio``` (like-to-views ratio). This metadata scraping is time-consuming (~1.3 sec/movie) to stay within Cloudflare restrictions. We do not use TMDB's API since going through Letterboxd scraping remains mandatory in order to obtain platform-specific metrics. When a movie's metadata has been extracted once, we store it in ```metadata.csv``` to avoid scraping it twice: the more users are added to the database, the fewer movies need to be scraped.
 
-Our sample focuses on the [50 most popular Letterboxd users](https://letterboxd.com/members/popular/) (cinema critics, writers, podcasters and influencers) whose popularity is defined as the total amount of likes they obtained on their film reviews. Our combined sample tallies 2.6M followers and 137,584 rated movies, of which many overlap: there are 34,908 individual entries [Figure 1](#figure-1).
+Our sample focuses on the [50 most popular Letterboxd users](https://letterboxd.com/members/popular/) (cinema critics, writers, podcasters and influencers) whose popularity is defined as the total amount of likes they obtained on their film reviews. Our combined sample tallies 2.6M followers and 137,584 rated movies, of which many overlap: there are 34,908 individual entries [Table 1](#table-1).
 
-<a id="figure-1"></a>
-**Figure 1: Sample characteristics** (N = 50 users)
+<a id="table-1"></a>
+**Table 1: Sample characteristics** (N = 50 users)
 | Measure | Total | Mean | Min | Max |
 |---|---:|---:|---:|---:|
 | Rated movies | 137,584 | 2,751.680 | 395 | 10,746 |
@@ -40,10 +40,10 @@ We apply our model to each user, with five random 80/20 splits. Our CatBoost reg
 
 ## III. Overall results
 
-To assess the performance of our model, we use user-weighted and observation-weighted averages ([Figure 2](#figure-2)). Across 137,545 rating forecasts, we obtain a 0.544 mean R², above 0.40 and 0.60 for respectively 84% and 44% of users. Our exact half-star hit rate is 34.9%, while predictions fall within a ±0.5 and ±1.0 rating increment in respectively 78.5% and 93.9% of cases. The ```std_diff``` variable measures the difference between the observed user rating standard deviation and the predicted rating standard deviation. Our model is most often more conservative than observed ratings, hence a lower ```std_diff``` indicates more variance in its predictions, while a high value denotes mean-reverting behavior. [Figure 1](#figure-3) precisely underlines this result, showing higher performance associated with a lower standard-deviation difference.
+To assess the performance of our model, we use user-weighted and observation-weighted averages ([Table 2](#table-2)). Across 137,545 rating forecasts, we obtain a 0.544 mean R², above 0.40 and 0.60 for respectively 84% and 44% of users. Our exact half-star hit rate is 34.9%, while predictions fall within a ±0.5 and ±1.0 rating increment in respectively 78.5% and 93.9% of cases. The ```std_diff``` variable measures the difference between the observed user rating standard deviation and the predicted rating standard deviation. Our model is most often more conservative than observed ratings, hence a lower ```std_diff``` indicates more variance in its predictions, while a high value denotes mean-reverting behavior. [Figure 1](#figure-1) precisely underlines this result, showing higher performance associated with a lower standard-deviation difference.
 
-<a id="figure-2"></a>
-**Figure 2: Performance aggregates** (N = 50 users; 137,438 observations)
+<a id="table-2"></a>
+**Table 2: Performance aggregates** (N = 50 users; 137,438 observations)
 
 **User-weighted**
 
@@ -70,35 +70,35 @@ To assess the performance of our model, we use user-weighted and observation-wei
 <br>
 
 <p align="center">
-  <a id="figure-3"></a><img src="out/figures/FIG3.svg" width="400">
-  <a id="figure-4"></a><img src="out/figures/FIG4.svg" width="400">
+  <a id="figure-1"></a><img src="out/figures/FIG3.svg" width="400">
+  <a id="figure-2"></a><img src="out/figures/FIG4.svg" width="400">
 </p>
 
 <br>
 
-In [Figure 2](#figure-4), we observe that neither performance nor hit rate increases with sample size, indicating that our model performance does not necessarily improve with scale, but relies on other factors, such as user rating style or consistency. To test this hypothesis, we compare user rating-distribution metrics, such as skewness, kurtosis, extreme frequency $(len(0.5)+len(5.0))/len(ratings)$, and entropy ([Figure 3](#figure-5)) (we exclude the profile of murielcampos, an outlier). We notice that negative excess kurtosis and high entropy are correlated with higher R². The entropy factor probably helps our model to leave its mean-reverting habit: it is easier to spot trends when extreme ratings are more frequent. Negative kurtosis translates the same idea: when ratings are more spread out, the model performs better. However, the relative frequency of extreme ratings and the skewness of ratings do not play a significant role in improving the model's performance.
+In [Figure 2](#figure-2), we observe that neither performance nor hit rate increases with sample size, indicating that our model performance does not necessarily improve with scale, but relies on other factors, such as user rating style or consistency. To test this hypothesis, we compare user rating-distribution metrics, such as skewness, kurtosis, extreme frequency $(len(0.5)+len(5.0))/len(ratings)$, and entropy ([Figure 3](#figure-3)) (we exclude the profile of murielcampos, an outlier). We notice that negative excess kurtosis and high entropy are correlated with higher R². The entropy factor probably helps our model to leave its mean-reverting habit: it is easier to spot trends when extreme ratings are more frequent. Negative kurtosis translates the same idea: when ratings are more spread out, the model performs better. However, the relative frequency of extreme ratings and the skewness of ratings do not play a significant role in improving the model's performance.
 
-<a id="figure-5"></a>
+<a id="figure-3"></a>
 <p align="center">
   <img src=out/figures/FIG5.svg width="700">
 </p>
 
-Using a parity plot [Figure 4](#figure-6), we notice a trend in non-rounded prediction: the model consistently overestimates low ratings and underestimates high ratings, reflecting the behavior of a rather mean-reverting model. "Good" (3.5, 4.0) and "really good" (4.5) movies seem easier to predict than "excellent" (5.0) or "terrible" ones (0.5, 1.0, 1.5), reflecting the distribution of ratings assigned by users in our sample ([Figure 5](#figure-7)).
+Using a parity plot [Figure 4](#figure-4), we notice a trend in non-rounded prediction: the model consistently overestimates low ratings and underestimates high ratings, reflecting the behavior of a rather mean-reverting model. "Good" (3.5, 4.0) and "really good" (4.5) movies seem easier to predict than "excellent" (5.0) or "terrible" ones (0.5, 1.0, 1.5), reflecting the distribution of ratings assigned by users in our sample ([Figure 5](#figure-5)).
 
 <p align="center">
-  <a id="figure-6"></a><img src="out/figures/FIG6.svg" width="400">
-  <a id="figure-7"></a><img src="out/figures/FIG7.svg" width="400">
+  <a id="figure-4"></a><img src="out/figures/FIG6.svg" width="400">
+  <a id="figure-5"></a><img src="out/figures/FIG7.svg" width="400">
 </p>
 
 ## IV. User example
 
-With 4,280 hours of watchtime, kurstboy — the number one most popular Letterboxd user — is a perfect case study. His ratings are stable across release decades, and his rating distribution is slightly skewed, his most popular grade being 4.0, followed by 3.5 and 4.5. After our 5 random splits, our model obtains a 0.664 out-of-sample R² and a 38.58% hit rate: an acceptable result for a model trained on human sentiment-driven data. Out of 2390 predictions, our model forecasts the exact grade correctly for 922 films, and falls within a ±0.5 and ±1.0 error for 2,013 and 2,296 movies, respectively. [Figure 6](#figure-11) underlines performance across rating ranges: the shape of the exact hit distribution broadly follows the skewness of kurstboy's profile towards higher ratings ([Figure 9](#figure-9)). Our model mostly inflates ratings as it mostly overshoots in its predictions until the 3.5 level, and underestimates from there on. Accuracy worsens for low ratings (under 3.0), and the model struggles to distinguish a 4.5 from a 5.0 movie, with this perfect grade being the one where it most frequently fails.
+With 4,280 hours of watchtime, kurstboy — the number one most popular Letterboxd user — is a perfect case study. His ratings are stable across release decades, and his rating distribution is slightly skewed, his most popular grade being 4.0, followed by 3.5 and 4.5. After our 5 random splits, our model obtains a 0.664 out-of-sample R² and a 38.58% hit rate: an acceptable result for a model trained on human sentiment-driven data. Out of 2390 predictions, our model forecasts the exact grade correctly for 922 films, and falls within a ±0.5 and ±1.0 error for 2,013 and 2,296 movies, respectively. [Figure 6](#figure-6) underlines performance across rating ranges: the shape of the exact hit distribution broadly follows the skewness of kurstboy's profile towards higher ratings. Our model mostly inflates ratings as it mostly overshoots in its predictions until the 3.5 level, and underestimates from there on. Accuracy worsens for low ratings (under 3.0), and the model struggles to distinguish a 4.5 from a 5.0 movie, with this perfect grade being the one where it most frequently fails.
 
-<a id="figure-10"></a>
+<a id="figure-6"></a>
 <p align="center">
   <img src=out/figures/FIG11.svg width="700">
 </p>
 
-The weights of top features are summarized in [Figure 12: SHAP feature importance](out/figures/FIG12.png): we observe that other users ratings, amount of extreme ratings, director and genre play an important role in defining this user's preferences.
+The weights of top features are summarized in [SHAP feature importance](out/figures/FIG12.png): we observe that other users ratings, amount of extreme ratings, director and genre play an important role in defining this user's preferences.
 
 Finally, the crucial answer. Letterboxd has a watchlist feature: we can use our model to forecast which movie the user is most likely to enjoy, or despise. For kurstboy's model, *A Brighter Summer Day* (1991) is predicted to have a 5.0 rating, while *Sansho the Bailiff* (1954), *The Ascent* (1977), *The Cranes Are Flying* (1957) and *Margaret* (2011) are forecasted to be 4.5s. On the other hand, he should imperatively avoid watching *Monkey in the Middle* (2014) and *Space Chimps* (2008) for which we forecast a 0.5 and 1.0 rating, respectively. However, he should watch them if his goal is to improve the performance of our algorithm: his ratings on these movies will further help our model to understand what features make a good (bad) movie according to this user.
