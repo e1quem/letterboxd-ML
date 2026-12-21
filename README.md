@@ -92,14 +92,7 @@ Using a parity plot [Figure 6](#figure-6), we notice a trend in non-rounded pred
 
 ## IV. User example
 
-With 4,280 hours of watchtime, kurstboy — the number one most popular Letterboxd user — is a perfect case study. [Figure 9](#figure-9) gives a brief visual summary of his movie-watching habits.
-
-<a id="figure-9"></a>
-<p align="center">
-  <img src=out/figures/FIG9.svg width="800">
-</p>
-
-After our 5 random splits, our model obtains a 0.664 out-of-sample R² and a 38.58% hit rate: an acceptable result for a model trained on human sentiment-driven data. Out of 2390 predictions, our model forecasts the exact grade correctly for 922 films, and falls within a ±0.5 and ±1.0 error for 2,013 and 2,296 movies, respectively. [Figure 11](#figure-11) underlines performance across rating ranges: the shape of the exact hit distribution broadly follows the skewness of kurstboy's profile towards higher ratings ([Figure 9](#figure-9)). Our model mostly inflates ratings as it mostly overshoots in its predictions until the 3.5 level, and underestimates from there on. Accuracy worsens for low ratings (under 3.0), and the model struggles to distinguish a 4.5 from a 5.0 movie, with this perfect grade being the one where it most frequently fails.
+With 4,280 hours of watchtime, kurstboy — the number one most popular Letterboxd user — is a perfect case study. His ratings are stable across release decades, and his rating distribution is slightly skewed, his most popular grade being 4.0, followed by 3.5 and 4.5. After our 5 random splits, our model obtains a 0.664 out-of-sample R² and a 38.58% hit rate: an acceptable result for a model trained on human sentiment-driven data. Out of 2390 predictions, our model forecasts the exact grade correctly for 922 films, and falls within a ±0.5 and ±1.0 error for 2,013 and 2,296 movies, respectively. [Figure 11](#figure-11) underlines performance across rating ranges: the shape of the exact hit distribution broadly follows the skewness of kurstboy's profile towards higher ratings ([Figure 9](#figure-9)). Our model mostly inflates ratings as it mostly overshoots in its predictions until the 3.5 level, and underestimates from there on. Accuracy worsens for low ratings (under 3.0), and the model struggles to distinguish a 4.5 from a 5.0 movie, with this perfect grade being the one where it most frequently fails.
 
 <a id="figure-10"></a>
 <p align="center">
