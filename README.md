@@ -70,8 +70,8 @@ To assess the performance of our model, we use user-weighted and observation-wei
 <br>
 
 <p align="center">
-  <a id="figure-3"></a><img src="out/figures/FIG3.svg" width="350">
-  <a id="figure-4"></a><img src="out/figures/FIG4.svg" width="350">
+  <a id="figure-3"></a><img src="out/figures/FIG3.svg" width="400">
+  <a id="figure-4"></a><img src="out/figures/FIG4.svg" width="400">
 </p>
 
 <br>
@@ -80,7 +80,7 @@ In [Figure 4](#figure-4), we observe that neither performance nor hit rate incre
 
 <a id="figure-5"></a>
 <p align="center">
-  <img src=out/figures/FIG5.svg width="500">
+  <img src=out/figures/FIG5.svg width="700">
 </p>
 
 Using a parity plot [Figure 6](#figure-6), we notice a trend in non-rounded prediction: the model consistently overestimates low ratings and underestimates high ratings, reflecting the behavior of a rather mean-reverting model. "Good" (3.5, 4.0) and "really good" (4.5) movies seem easier to predict than "excellent" (5.0) or "terrible" ones (0.5, 1.0, 1.5), reflecting the distribution of ratings assigned by users in our sample ([Figure 7](#figure-7)).
