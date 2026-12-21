@@ -90,14 +90,6 @@ Using a parity plot [Figure 6](#figure-6), we notice a trend in non-rounded pred
   <a id="figure-7"></a><img src="out/figures/FIG7.svg" width="350">
 </p>
 
-[Figure 8](#figure-8) further emphasizes the mean-reverting behavior of our model with a residual analysis that reflects our previous finding. Overall, the residual distribution is slightly negatively skewed.
-
-<a id="figure-8"></a>
-<p align="center">
-  <img src="out/figures/FIG8.svg" width="500">
-</p>
-
-
 ## IV. User example
 
 With 4,280 hours of watchtime, kurstboy — the number one most popular Letterboxd user — is a perfect case study. [Figure 9](#figure-9) gives a brief visual summary of his movie-watching habits.
